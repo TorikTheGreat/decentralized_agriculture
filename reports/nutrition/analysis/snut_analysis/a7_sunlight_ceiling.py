@@ -37,8 +37,8 @@ import csv, json
 import duckdb
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[2]
-RAW = ROOT / "sources" / "pvgis_2026-10-12" / "raw"
+from repo_paths import SOURCES
+RAW = SOURCES / "pvgis_2026-10-12" / "raw"
 OUT = HERE / "results_a7_sunlight_ceiling.csv"
 OUT_MONTHLY = HERE / "results_a7_monthly_par.csv"
 

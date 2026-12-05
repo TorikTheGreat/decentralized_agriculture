@@ -35,21 +35,21 @@ Before running any analysis, check whether `sources/corrections.md` exists and c
 Check that `sources/ocr/` contains `.txt` files for the sources needed by this section. If missing, run:
 
 ```
-.venv/bin/python utils/extract_text.py
+.venv/bin/python tools/extract_text.py
 ```
 
 For individual files:
 
 ```
-.venv/bin/python utils/extract_text.py --file sources/<filename>.pdf
+.venv/bin/python tools/extract_text.py --file sources/<filename>.pdf
 ```
 
 OCR text is reliable for verifying statistics, quotes, and specific language. PDF images are unreliable for dense text and have produced confident but wrong readings. Both the orchestrator and subagents must use **both** together: OCR text for exact numbers, quotes, and wording; PDF for figures, tables, spatial layout, and visual elements.
 
 ### Step 1 — Orient and build citation map
 
-1. Read the chapter file containing the target section (chapter files live at `whitepaper/chapters/<dir>/<file>.tex` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled).
-2. Read `whitepaper/bibliography.bib`.
+1. Read the chapter file containing the target section (whitepaper chapter files live at `whitepaper/chapters/<dir>/<file>.tex`; technical reports live at `reports/<topic>/` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled).
+2. Read `bibliography/references.bib`.
 3. Locate the target section and extract every citation key it uses.
 4. Check whether `sources/citation_map.md` exists and read it if so.
 5. For each citation key, look it up in the existing map. If all keys are resolved, skip to Step 2.
@@ -82,7 +82,7 @@ For each unique source file, launch an Agent (subagent_type: `general-purpose`) 
 2. The **exact claims** from the section that cite this source (with line numbers and surrounding sentence).
 3. The **complete bibliography entry**. BibTeX entries are brace-delimited structures. Locate the `@type{key,` line with grep, then Read from that line with enough limit to capture the full entry through its closing `}`. Verify the entry ends with `}` before passing it to the subagent.
 4. Instructions to use **both** the OCR text file and the PDF:
-   - **OCR text** (via Read and Grep): for all statistics, quotes, specific wording. If missing, extract first: `.venv/bin/python utils/extract_text.py --file <pdf_path>`.
+   - **OCR text** (via Read and Grep): for all statistics, quotes, specific wording. If missing, extract first: `.venv/bin/python tools/extract_text.py --file <pdf_path>`.
    - **PDF** (via Read): for figures, tables, charts, spatial layout, and visual elements.
    - **Hard rule**: all numerical claims and quoted language must be checked against the OCR text.
 5. Instructions to read the **complete** source — all pages/sections, not just the abstract or introduction. Verification against partial reads is unreliable: a figure may appear only in a later section, a caveat may qualify an abstract-level claim, and the reference list is essential for identifying secondary citations.
@@ -199,7 +199,7 @@ When all items have been processed (Applied or Skipped), update the summary coun
 
 ## Hard constraints
 
-- **Always verify numerical claims and quoted language against the OCR text files** using Grep and Read on `.txt` files. Use PDF for figures, tables, and visual elements. If an OCR text file is missing, run `.venv/bin/python utils/extract_text.py --file <pdf_path>` first.
+- **Always verify numerical claims and quoted language against the OCR text files** using Grep and Read on `.txt` files. Use PDF for figures, tables, and visual elements. If an OCR text file is missing, run `.venv/bin/python tools/extract_text.py --file <pdf_path>` first.
 - Never present old data as current.
 - Never cite a secondary source when the primary is available or findable.
 - Never remove a citation without replacing it with the correct source or removing the unsupported claim.

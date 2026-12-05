@@ -16,7 +16,8 @@ import csv, json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-RAW = HERE.parents[2] / "sources" / "pvgis_2026-10-12" / "raw"
+from repo_paths import SOURCES
+RAW = SOURCES / "pvgis_2026-10-12" / "raw"
 OUT = HERE / "results_a4_pv_land.csv"
 PV_EFF, PACK = 0.20, 0.75
 MJ_PER_KWH = 3.6

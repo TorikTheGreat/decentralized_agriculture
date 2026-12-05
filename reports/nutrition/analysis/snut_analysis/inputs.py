@@ -1,7 +1,7 @@
 """
 Sourced inputs for the nutrition-chapter (SNUT) analyses.
 
-Every constant carries the citation key (whitepaper/bibliography.bib or the
+Every constant carries the citation key (bibliography/references.bib or the
 proposed key in sources/citation_map.md) and a locator. Values were checked
 against the OCR text in sources/ocr/ on 2026-10-12. "ASSUMPTION" marks a
 modelling choice of ours, not a sourced value.

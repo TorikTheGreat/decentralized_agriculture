@@ -37,21 +37,21 @@ Before running any analysis, check whether `sources/corrections.md` exists and c
 Check that `sources/ocr/` contains `.txt` files for the sources needed by this section. If missing, run:
 
 ```
-.venv/bin/python utils/extract_text.py
+.venv/bin/python tools/extract_text.py
 ```
 
 For individual files:
 
 ```
-.venv/bin/python utils/extract_text.py --file sources/<filename>.pdf
+.venv/bin/python tools/extract_text.py --file sources/<filename>.pdf
 ```
 
 OCR text is reliable for verifying statistics, quotes, and specific language. PDF images are unreliable for dense text and have produced confident but wrong readings. Both the orchestrator and subagents must use **both** together: OCR text for exact numbers, quotes, and wording; PDF for figures, tables, spatial layout, and visual elements.
 
 ### Step 1 — Orient
 
-1. Read the chapter file containing the target section (chapter files live at `whitepaper/chapters/<dir>/<file>.tex` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled). Also read `whitepaper/chapters/problem/problem.tex` and `whitepaper/chapters/proposed_solution/solution.tex` for context if the target is in another chapter.
-2. Read `whitepaper/bibliography.bib`.
+1. Read the chapter file containing the target section (whitepaper chapter files live at `whitepaper/chapters/<dir>/<file>.tex`; technical reports live at `reports/<topic>/` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled). Also read `whitepaper/chapters/problem/problem.tex` and `whitepaper/chapters/proposed_solution/solution.tex` for context if the target is in another chapter.
+2. Read `bibliography/references.bib`.
 3. Locate the target section and extract every citation key it uses.
 4. Build a **section outline** — one line per `\subsection` or `\subsubsection` summarizing its argument (e.g., `2.1 Land Use — cropland expansion, deforestation, habitat loss`). This outline is included in every subagent prompt.
 5. Read `sources/citation_map.md`.
@@ -106,7 +106,7 @@ Each subagent receives:
 2. The **section outline** from Step 1.4.
 3. The **full text of the target section**.
 4. Instructions to use **both** the OCR text file and the PDF together:
-   - **OCR text** (via Read and Grep): use for all statistics, quotes, specific wording, and searching for passages. If the OCR text file is missing, the agent should extract it first: `.venv/bin/python utils/extract_text.py --file <pdf_path>`.
+   - **OCR text** (via Read and Grep): use for all statistics, quotes, specific wording, and searching for passages. If the OCR text file is missing, the agent should extract it first: `.venv/bin/python tools/extract_text.py --file <pdf_path>`.
    - **PDF** (via Read): use for figures, tables, charts, spatial layout, and visual elements.
    - **Hard rule**: all numerical claims and quoted language identified for expansion must be read from the OCR text, not from PDF images of dense text.
 5. Instructions to read the **complete** source — all pages/sections.
@@ -265,7 +265,7 @@ Items the user defers are left as `Pending` for future sessions.
 ## Hard constraints
 
 - Run `/verify-section` on the target section first. Expansions build on corrected text.
-- **Always verify numerical claims and quoted language against the OCR text files** in `sources/ocr/` using Grep and Read on the `.txt` files. Use the PDF for figures, tables, and visual elements. If an OCR text file is missing, run `.venv/bin/python utils/extract_text.py --file <pdf_path>` before proceeding.
+- **Always verify numerical claims and quoted language against the OCR text files** in `sources/ocr/` using Grep and Read on the `.txt` files. Use the PDF for figures, tables, and visual elements. If an OCR text file is missing, run `.venv/bin/python tools/extract_text.py --file <pdf_path>` before proceeding.
 - **Web search is a default Phase-1 step, not optional.** Step 1.5 (scout) and Step 3 (deep-dive web-search subagents) must run unless the section's topic is so niche that no productive web search exists — and in that case, document why in the pass notes. Treating expansion as "what can we say with the sources we already have" is a confirmation pass, not an expansion pass.
 - **Verify every web-found candidate via WebFetch** on the abstract or landing page before reporting it. Never propose a paper based on a title alone.
 - Never fabricate paper titles, authors, or DOIs.

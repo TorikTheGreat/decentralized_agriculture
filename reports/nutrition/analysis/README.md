@@ -1,4 +1,4 @@
-# food_data_analysis
+# Nutrition report: data analysis
 
 Data-science support for the nutrition section: deriving **caloric yield per unit area**
 (and, later, micronutrient coverage per area) from primary datasets, rather than citing
@@ -17,7 +17,7 @@ welcome contribution.
 
 ## Rebuild the database
 ```
-.venv/bin/python build_db.py      # -> food_data.duckdb (git-ignored build artifact)
+.venv/bin/python reports/nutrition/analysis/build_db.py   # from the repo root -> food_data.duckdb (git-ignored build artifact)
 ```
 Loads every source CSV into a DuckDB file, namespaced by schema:
 - `faostat.*`   — `all_data_normalized` (4.2M rows: Area, Item, Element, Year, Value) + code lookups (`areacodes`, `elements`, `itemcodes`, `flags`)
@@ -46,6 +46,10 @@ Canonical caloric/protein/fat-yield-per-area analysis lives in `playground/`:
 - **Report:** `playground/nutrition_data_analysis.md` (findings, adversarial verification, caveats, TODOs)
 - **Compute:** `playground/compute_caloric_yield.py` → `results_caloric_yield.csv`
 - **Figures:** `playground/make_figures.py` → `figures/`
-Run with the repo `.venv` (`../../../.venv`), which has duckdb + pandas + matplotlib.
+Run from the repository root with the root `.venv`, which has duckdb, pandas, matplotlib and scipy.
 Key caveat carried in the report: the ranking is **open-field** yield (baseline CEA is measured against),
 NOT a CEA-system footprint.
+
+## Licence
+
+The code in this folder is licensed under the GNU Affero General Public License v3.0 (`LICENSE-CODE` at the repository root). Raw third-party data is not included and remains under its providers' terms (see `data/PROVENANCE.md`).

@@ -125,7 +125,8 @@ for _, row in ce[ce.kcal == 2400].iterrows():
 
 print("\nA4 checks (recompute from raw PVGIS JSON)")
 import json
-raw = HERE.parents[2] / "sources" / "pvgis_2026-10-12" / "raw"
+from repo_paths import SOURCES
+raw = SOURCES / "pvgis_2026-10-12" / "raw"
 check(abs(1502 * 9 / (3200 * 0.75 * 0.20) - 28.2) < 0.1, "van Delden Fig. 4c: 9 lit m2 -> 28.2 m2 land")
 a4 = pd.read_csv(HERE / "results_a4_pv_land.csv")
 stems = {"CR highland (San Jose)": "cr_highland_sanjose_%s_default",

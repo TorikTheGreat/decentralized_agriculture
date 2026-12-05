@@ -100,14 +100,16 @@ def main():
         return r[0] if r else None
 
     def top_yield(item):
-        # best national yield among countries harvesting > AREA_MIN_HA (exclude aggregates: Area Code < 5000)
+        # best national yield among countries harvesting > AREA_MIN_HA (exclude aggregates: Area Code < 5000,
+        # plus code 351 "China", which aggregates China mainland, Hong Kong, Macao and Taiwan and would
+        # otherwise tie with "China, mainland"); ties broken by area name so reruns are deterministic
         r = con.execute("""
           WITH y AS (SELECT "Area Code" ac, Area, Value v FROM faostat.all_data_normalized
-                     WHERE Item=? AND Element='Yield' AND Unit='kg/ha' AND Year=? AND "Area Code" < 5000),
+                     WHERE Item=? AND Element='Yield' AND Unit='kg/ha' AND Year=? AND "Area Code" < 5000 AND "Area Code" <> 351),
                a AS (SELECT "Area Code" ac, Value ha FROM faostat.all_data_normalized
-                     WHERE Item=? AND Element='Area harvested' AND Unit='ha' AND Year=? AND "Area Code" < 5000)
+                     WHERE Item=? AND Element='Area harvested' AND Unit='ha' AND Year=? AND "Area Code" < 5000 AND "Area Code" <> 351)
           SELECT y.Area, y.v FROM y JOIN a ON a.ac=y.ac
-          WHERE a.ha > ? ORDER BY y.v DESC LIMIT 1
+          WHERE a.ha > ? ORDER BY y.v DESC, y.Area LIMIT 1
         """,[item,YEAR,item,YEAR,AREA_MIN_HA]).fetchone()
         return r if r else (None,None)
 

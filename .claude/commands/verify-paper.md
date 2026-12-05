@@ -16,7 +16,7 @@ No arguments needed.
 
 ### Step 1 — Identify sections and build outline
 
-1. Read every chapter file that is compiled in `whitepaper/main.tex` (non-commented `\input` lines; chapter files live at `whitepaper/chapters/<dir>/<file>.tex` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled).
+1. Read every chapter file that is compiled in `whitepaper/main.tex` (non-commented `\input` lines; whitepaper chapter files live at `whitepaper/chapters/<dir>/<file>.tex`, technical reports at `reports/<topic>/` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled).
 2. Extract the full list of `\subsection` and `\subsubsection` headings with their line ranges.
 3. Build a **section outline** — one line per section summarizing its argument (e.g., `2.1 Land Use — cropland expansion, deforestation, habitat loss`). This outline is included in every subagent prompt for cross-section relevance scanning.
 
@@ -32,7 +32,7 @@ Check whether `sources/citation_map.md` exists.
 
 **2b — Diff against current state**
 
-1. Read `whitepaper/bibliography.bib` and collect every entry's key, author surname(s), and year.
+1. Read `bibliography/references.bib` and collect every entry's key, author surname(s), and year.
 2. List all files in `sources/` (excluding `citation_map.md` and `verification_report.md`).
 3. Identify what is new or changed since the last run:
    - **New citation keys**: keys in the bibliography not yet in the map.
@@ -102,7 +102,7 @@ Spawn one subagent per section using the Agent tool. All subagents are independe
 >
 > **Part 1 — Read inputs**
 > 1. Read lines [START]–[END] of `[CHAPTER FILE]`.
-> 2. Read `whitepaper/bibliography.bib` (for bibliography entry verification — do not use for file discovery).
+> 2. Read `bibliography/references.bib` (for bibliography entry verification — do not use for file discovery).
 >
 > ---
 >

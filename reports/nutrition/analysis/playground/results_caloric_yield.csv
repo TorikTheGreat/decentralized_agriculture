@@ -5,7 +5,7 @@ Oil palm fruit,industrial,0.22,fruit->palm oil ~22% (extracted),"Oil, palm",1710
 Maize (corn),clean,1.0,,"Corn grain, yellow",170288,365.0,9.42,4.74,5666,2068,53.4,26.9,Spain,11423,4170
 Potatoes,clean,1.0,,"Potatoes, flesh and skin, raw",170026,77.0,2.05,0.09,22315,1718,45.7,2.0,United States of America,49078,3779
 "Cassava, fresh",clean,1.0,,"Cassava, raw",169985,160.0,1.36,0.28,10256,1641,13.9,2.9,India,36122,5780
-Carrots and turnips,clean,1.0,,"Carrots, raw",170393,41.0,0.93,0.24,35168,1442,32.7,8.4,China,44737,1834
+Carrots and turnips,clean,1.0,,"Carrots, raw",170393,41.0,0.93,0.24,35168,1442,32.7,8.4,"China, mainland",44719,1833
 Bananas,adjusted,0.65,peel removed ~0.65,"Bananas, raw",173944,89.0,1.09,0.33,22786,1318,16.1,4.9,Indonesia,60110,3477
 Avocados,clean,0.73,skin+pit ~27%,"Avocados, raw, all commercial varieties",171705,160.0,2.0,14.66,10483,1224,15.3,112.2,Indonesia,13530,1580
 Wheat,clean,1.0,bread wheat (durum overstates protein),"Wheat, hard red winter",168890,327.0,12.61,1.54,3714,1215,46.8,5.7,Ireland,10430,3411
@@ -21,7 +21,7 @@ Taro,clean,1.0,,"Taro, raw",169308,112.0,1.5,0.2,7516,842,11.3,1.5,Ethiopia,2569
 Spinach,clean,1.0,,"Spinach, raw",168462,23.0,2.86,0.39,35168,809,100.6,13.7,"China, mainland",41909,964
 Oats,clean-ish,0.75,grain incl. hull -> groat ~0.75,Oats (Includes foods for USDA's Food Distribution Program),169705,389.0,16.89,6.9,2766,807,35.0,14.3,United Kingdom of Great Britain and Northern Ireland,6362,1856
 Grapes,clean,1.0,,"Grapes, red or green (European type, such as Thompson seedless), raw",174683,69.0,0.72,0.16,11685,806,8.4,1.9,Egypt,22864,1578
-Cabbages,clean,1.0,,"Cabbage, raw",169975,25.0,1.28,0.1,30531,763,39.1,3.1,China,35695,892
+Cabbages,clean,1.0,,"Cabbage, raw",169975,25.0,1.28,0.1,30531,763,39.1,3.1,"China, mainland",35665,892
 "Onions and shallots, dry (excluding dehydrated)",clean,1.0,,"Onions, raw",170000,40.0,1.1,0.1,18529,741,20.4,1.9,United States of America,58177,2327
 "Coconuts, in shell",adjusted,0.35,whole->meat ~0.35,"Nuts, coconut meat, raw",170169,354.0,3.33,33.49,5803,719,6.8,68.0,Brazil,14477,1794
 "Groundnuts, excluding shelled",adjusted,0.7,in-shell->kernel ~0.70,"Peanuts, virginia, raw",172434,563.0,25.19,48.75,1811,714,31.9,61.8,United States of America,4496,1772

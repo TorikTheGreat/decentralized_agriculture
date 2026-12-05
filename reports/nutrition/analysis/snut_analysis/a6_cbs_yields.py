@@ -13,12 +13,12 @@ import csv, glob
 from pathlib import Path
 import duckdb
 
-ROOT = Path(__file__).resolve().parents[3]
-CSV = glob.glob(str(ROOT / "sources" / "cbs_37738_groenteteelt_2026-10-12" / "*.csv"))[0]
+from repo_paths import SOURCES, ANALYSIS
+CSV = glob.glob(str(SOURCES / "cbs_37738_groenteteelt_2026-10-12" / "*.csv"))[0]
 CROPS = {"Tomaten": "tomato", "Komkommers": "cucumber", "Paprika's": "sweet pepper", "Aubergines": "aubergine"}
 USDA = {"tomato": "Tomatoes, red, ripe, raw, year round average", "cucumber": "Cucumber, with peel, raw",
         "sweet pepper": "Peppers, sweet, red, raw", "aubergine": "Eggplant, raw"}
-con = duckdb.connect(str(ROOT / "whitepaper" / "food_data_analysis" / "food_data.duckdb"), read_only=True)
+con = duckdb.connect(str(ANALYSIS / "food_data.duckdb"), read_only=True)
 def kcal100(desc):
     return con.execute("""SELECT fn.amount FROM usda_sr.food f JOIN usda_sr.food_nutrient fn USING (fdc_id)
                           WHERE f.description = ? AND fn.nutrient_id = 1008""", [desc]).fetchone()[0]

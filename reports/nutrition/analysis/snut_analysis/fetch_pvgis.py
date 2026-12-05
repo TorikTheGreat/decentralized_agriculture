@@ -15,8 +15,8 @@ import json, sys, time, urllib.request
 from datetime import date
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
-OUT = ROOT / "sources" / f"pvgis_{date.today().isoformat()}"
+from repo_paths import SOURCES
+OUT = SOURCES / f"pvgis_{date.today().isoformat()}"
 API = "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc"
 
 # Regional points, not specific sites. Coordinates are city centres.
@@ -51,7 +51,7 @@ def main():
         f"# PVGIS 5.3 PVcalc output, retrieved {date.today().isoformat()}\n\n"
         "Source: European Commission Joint Research Centre, PVGIS 5.3, "
         "https://re.jrc.ec.europa.eu/pvg_tools/en/ (API: " + API + ").\n"
-        "Fetched by whitepaper/food_data_analysis/snut_analysis/fetch_pvgis.py. "
+        "Fetched by reports/nutrition/analysis/snut_analysis/fetch_pvgis.py. "
         "Files are the unmodified JSON responses.\n\n"
         "| File stem | Radiation DB used | Query |\n|---|---|---|\n" + "\n".join(log) + "\n")
 

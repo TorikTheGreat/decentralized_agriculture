@@ -4,17 +4,18 @@ These scripts produce the numbers the nutrition chapter will rest on. All inputs
 
 ## Run
 
+From the repository root, with the root `.venv` (install `requirements.txt` and `reports/nutrition/analysis/requirements.txt`). Scripts find their inputs relative to their own location (`repo_paths.py`), so they can be run from any directory.
+
 ```
-cd whitepaper/food_data_analysis/snut_analysis
-../.venv/bin/python a1_area_energy.py      # calories only: area, electricity, PV land
-../.venv/bin/python a2_nutrient_area_lp.py # open-field nutrient-area LP + Baldi contrast
-../.venv/bin/python a2b_ce_lp.py           # same LP on measured CE yields (5 crops)
-../.venv/bin/python fetch_pvgis.py         # PVGIS 5.3 API -> sources/pvgis_<date>/raw (network)
-../.venv/bin/python a4_pv_land.py          # PV land per person at CR regional points and 52N
-../.venv/bin/python a5_efficiency_emissions.py # lamp-only conversion efficiency; lamp CO2 at grid intensities
-../.venv/bin/python a6_cbs_yields.py        # Dutch greenhouse yields from CBS table 37738, converted to kcal/m2/yr and m2/person (USDA)
-../.venv/bin/python a7_sunlight_ceiling.py   # sunlight-limited potato yield under glass (4 cases); monthly PAR under glass -> results_a7_monthly_par.csv
-../.venv/bin/python a3_verify.py           # independent re-computation; exit 1 on failure
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a1_area_energy.py      # calories only: area, electricity, PV land
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a2_nutrient_area_lp.py # open-field nutrient-area LP + Baldi contrast
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a2b_ce_lp.py           # same LP on measured CE yields (5 crops)
+.venv/bin/python reports/nutrition/analysis/snut_analysis/fetch_pvgis.py         # PVGIS 5.3 API -> sources/pvgis_<date>/raw (network)
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a4_pv_land.py          # PV land per person at CR regional points and 52N
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a5_efficiency_emissions.py # lamp-only conversion efficiency; lamp CO2 at grid intensities
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a6_cbs_yields.py        # Dutch greenhouse yields from CBS table 37738, converted to kcal/m2/yr and m2/person (USDA)
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a7_sunlight_ceiling.py   # sunlight-limited potato yield under glass (4 cases); monthly PAR under glass -> results_a7_monthly_par.csv
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a3_verify.py           # independent re-computation; exit 1 on failure
 ```
 
 The scripts need `../food_data.duckdb` (built by `../build_db.py`), `../playground/results_caloric_yield.csv` and `scipy`.
