@@ -13,6 +13,11 @@
 \usepackage{graphicx}
 \usepackage[colorinlistoftodos]{todonotes}
 \usepackage{hyperref}  
+% Strip PDF metadata: no build date, no TeX/engine banner, no file ID, empty creator/producer.
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=-1
+\pdftrailerid{}
+\hypersetup{pdfcreator={},pdfproducer={},pdfauthor={},pdftitle={},pdfsubject={},pdfkeywords={}}
 \usepackage{xcolor}  
 \usepackage{tcolorbox} 
 \usepackage{gensymb}
@@ -70,11 +75,11 @@ basicstyle=\footnotesize,
 
 \newpage
 
-%\input{chapters/proposed_solution/solution}
+\input{chapters/nutritional/nutritional}
 
 \newpage
 
-%\input{chapters/nutritional/nutritional}
+%\input{chapters/proposed_solution/solution}
 
 \newpage
 

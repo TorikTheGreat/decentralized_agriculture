@@ -11,10 +11,10 @@ Yield-potential equation of zhu2010photosynthesis (Eq. 1, p.238, adapted from Mo
   tau    0.82, greenhouse transmissivity assumed by vandelden2021vf (Fig. 4 caption, p.952).
 
 Cases (efficiency on PAR incident on the crop, i.e. eps_i * eps_c where applicable):
-  theoretical   eps_c 0.094 = 4.6% of total solar = 9.4% of PAR incident on the leaf,
-                after reflection and transmission losses (zhu2010 pp.240, 242, Fig. 2),
-                so no separate eps_i; C3 at 30 C and 387 ppm. Upper bound at those
-                conditions only.
+  theoretical   eps_c 0.094 = 4.6% of total solar = 9.4% of the PAR incident on the leaf
+                (4.6/48.7), a figure that already deducts losses to reflection and
+                transmission (zhu2010 pp.240, 242, Fig. 2), so no separate eps_i; C3 at
+                30 C and 387 ppm. Upper bound at those conditions only.
   NASA chamber  potato edible-biomass radiation use efficiency 0.44 g dry matter per mol
                 PAR (wheeler2008crop Abstract and Table 2, p.711), 1000-1200 ppm CO2,
                 42.2 mol m-2 d-1. Applied directly to solar PAR photons, using 217 kJ per
@@ -40,6 +40,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 RAW = ROOT / "sources" / "pvgis_2026-10-12" / "raw"
 OUT = HERE / "results_a7_sunlight_ceiling.csv"
+OUT_MONTHLY = HERE / "results_a7_monthly_par.csv"
 
 PAR, TAU, MJ_PER_KG, MJ_PER_MOL = 0.487, 0.82, 17.2, 0.217
 EPS_P = 18.4 / 27.2
@@ -86,6 +87,19 @@ def main():
             print(rows[-1])
     with open(OUT, "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+
+    # Monthly mean daily PAR under glass (cited in nutritional.tex sec:nutrition-ceiling):
+    # PVGIS monthly horizontal irradiation H(i)_d (kWh m-2 d-1) x 3.6 x PAR x TAU / MJ_PER_MOL.
+    mrows = []
+    for site, stem in SITES.items():
+        monthly = json.loads((RAW / f"{stem}.json").read_text())["outputs"]["monthly"]["fixed"]
+        for m in monthly:
+            mrows.append(dict(site=site, month=m["month"],
+                              par_mol_m2_d_under_glass=round(m["H(i)_d"] * 3.6 * PAR * TAU / MJ_PER_MOL, 1)))
+        vals = [r["par_mol_m2_d_under_glass"] for r in mrows if r["site"] == site]
+        print(f"{site}: monthly PAR under glass {min(vals)}-{max(vals)} mol m-2 d-1")
+    with open(OUT_MONTHLY, "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(mrows[0])); w.writeheader(); w.writerows(mrows)
 
 
 if __name__ == "__main__":

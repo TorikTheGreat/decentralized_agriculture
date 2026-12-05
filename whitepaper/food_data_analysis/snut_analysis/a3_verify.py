@@ -54,6 +54,15 @@ check(abs(r.CE_kcal_m2_d - 18.4 * kcal_gdm) < 0.1, "a1 potato kcal/m2/d matches 
 check(abs(r.CE_m2_person_2400 - 2400 / (18.4 * kcal_gdm)) < 0.1, "a1 potato m2/person @2400")
 mol_d = 2400 * 42.2 / (18.4 * kcal_gdm)
 check(abs(r["lamp_kWh_person_yr_2400 @2.5"] - mol_d * 365 / (3.6 * 2.5)) < 2, "a1 potato lamp kWh/yr @2.5")
+# The chapter uses 3.0 and 3.7 umol/J (kusuma2020led): check those columns too, for every a1 row.
+for _, row in a1.iterrows():
+    if pd.isna(row.DLI_mol_m2_d) or pd.isna(row.CE_kcal_m2_d):
+        continue
+    md = 2400 * row.DLI_mol_m2_d / row.CE_kcal_m2_d
+    for eff in (3.0, 3.7):
+        # relative tolerance: CE_kcal_m2_d is rounded to 0.1 in the CSV
+        check(abs(row[f"lamp_kWh_person_yr_2400 @{eff}"] / (md * 365 / (3.6 * eff)) - 1) < 0.002,
+              f"a1 {row.source} {row.crop} lamp kWh/yr @{eff} = {row[f'lamp_kWh_person_yr_2400 @{eff}']:.0f}")
 vd = I.VANDELDEN
 check(abs(r["PV_land_m2_person_2400_52N @3.4"] - mol_d * (28.2 / 9 / 14.4) * (3.5 / 3.4)) < 0.2, "a1 potato PV land @3.4")
 check(abs(28.2 / 9 - 3.133) < 0.001, "van Delden 28.2/9 = 3.13 m2 land per lit m2")

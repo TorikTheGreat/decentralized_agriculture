@@ -13,6 +13,7 @@ cd whitepaper/food_data_analysis/snut_analysis
 ../.venv/bin/python a4_pv_land.py          # PV land per person at CR regional points and 52N
 ../.venv/bin/python a5_efficiency_emissions.py # lamp-only conversion efficiency; lamp CO2 at grid intensities
 ../.venv/bin/python a6_cbs_yields.py        # Dutch greenhouse yields from CBS table 37738, converted to kcal/m2/yr and m2/person (USDA)
+../.venv/bin/python a7_sunlight_ceiling.py   # sunlight-limited potato yield under glass (4 cases); monthly PAR under glass -> results_a7_monthly_par.csv
 ../.venv/bin/python a3_verify.py           # independent re-computation; exit 1 on failure
 ```
 
@@ -70,7 +71,7 @@ Lighting only, 2,400 kcal/d, wheeler2008crop yields. Regional points are city ce
 | CR Caribbean lowland, Limón (ERA5) | 1,726 | 1,313 | 157 / 206 m² | 169–174 / 222–229 m² |
 | 52°N Wageningen (SARAH3) | 1,090 | 1,028 | 249 / 264 m² | 267–276 / 284–292 m² |
 
-- Costa Rica receives 1.55–1.65× the horizontal irradiation of 52°N, but the PV system yield is only 1.22–1.35× higher. PVGIS's temperature losses and the gain from tilting at 52°N narrow the gap. The real advantage is therefore smaller than the irradiation ratio suggests.
+- Costa Rica receives 1.55–1.65× the horizontal irradiation of 52°N, but the PV system yield is only 1.28–1.35× higher (SARAH3 at Wageningen; 1.22 with ERA5 there). PVGIS's temperature losses and the gain from tilting at 52°N narrow the gap. The real advantage is therefore smaller than the irradiation ratio suggests.
 - PVGIS gives 3,924 MJ/m²/yr of horizontal irradiation at Wageningen, against van Delden's 3,200. Their figure is about 18% lower, and the source doesn't state where it comes from. That is why the a1 52°N land figures are higher than method A here.
 - At 3.7 µmol/J the PV land for potato calories in Costa Rica (151–206 m²) is below the top-national open-field potato figure (232 m²), and at 52°N (249–264 m²) above it. At 3.0 µmol/J method B gives 241–255 m² in Costa Rica and 325 m² at 52°N.
 - **Caveats:**
@@ -152,3 +153,7 @@ Potato grown all year under glass (82% transmissivity, vandelden2021), no lamps,
 |---|---|---|---|---|
 | Costa Rica (3 points; ~31 mol/m²/d under glass) | 25–26 | 45–48 | 69–73 | 82–87 |
 | 52°N Wageningen (~20 mol/m²/d) | 41 | 74 | 113 | 134 |
+
+Monthly mean PAR under glass (results_a7_monthly_par.csv): Costa Rica 24.3–41.5 mol/m²/d across the three points; 52°N 3.7 (December) to 36.6 (June).
+
+Open check (SN3, 2026-12-04): zhu2010 prints an "Erratum" link beside the sentence giving εc 0.032 on a PAR basis, and its Table 1 Y does not reproduce Eq. 1 with the 0.487 factor. The erratum text has not been obtained; the field-soybean rows depend on the PAR-basis reading.

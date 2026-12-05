@@ -10,8 +10,9 @@ modelling choice of ours, not a sourced value.
 # ---------------------------------------------------------------------------
 # Daily energy requirement scenarios (kcal/person/day)
 # ---------------------------------------------------------------------------
-# faowhounu2004energy Tables 5.4-5.9 (pp.41-46): PAL 1.75 adult examples span
-# roughly 2,100-2,800 kcal/d. rockstrom2025eatlancet Table 1 title (p.1632):
+# faowhounu2004energy: about 2,100 kcal/d for women 18-29.9 y, 55 kg, PAL 1.60
+# (Table 5.7, p.44); about 2,800 kcal/d for men 18-29.9 y, 60 kg (1.69 m, BMI 21),
+# PAL 1.75 (Table 5.4, p.41). rockstrom2025eatlancet Table 1 title (p.1632):
 # reference diet at ~2,400 kcal/d population-level intake.
 KCAL_PER_DAY = {"low": 2100, "central": 2400, "high": 2800}
 
@@ -50,8 +51,8 @@ TIBBITTS = dict(dm=37.5, kcal_m2_d=139, m2_person=20.1, kcal_d=2800, lamp_kW_per
 # ---------------------------------------------------------------------------
 # Lighting electricity
 # ---------------------------------------------------------------------------
-# kusuma2020led: best tested fixtures 2.5-3.0 umol/J (p.8 "current typical values
-# of 2-3"; Table 1); achievable white+red 3.4, blue+red 4.1 (Abstract, p.6);
+# kusuma2020led: best tested fixtures ~3.0 umol/J blue+red, 2.78 white+red, DLC
+# listings 2019 (Table 2, p.7); "current typical values of 2-3" (p.8); achievable white+red 3.4, blue+red 4.1 (Abstract, p.6);
 # theoretical 20% blue/80% red ~5.2 (0.2*3.76 + 0.8*5.52, Fig. 2 caption p.3).
 # wheeler2008crop pp.711-712: HPS-era assumption 20% wall-plug->PAR, i.e.
 # 150 W m-2 PAR ~ 750 umol m-2 s-1 => ~1 umol/J electrical (kept for reference).
