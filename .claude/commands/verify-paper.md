@@ -1,338 +1,128 @@
 # Verify Paper
 
-Run a full citation, narrative, and expansion audit of the entire whitepaper by dispatching one subagent per section in parallel. Each subagent performs both verification and expansion analysis and returns structured findings. The orchestrator aggregates all findings into a corrections table. No edits are made during this command — corrections are applied afterwards using `/verify-section` and `/expand-section`.
+Run a full citation, numbers and narrative audit of a whole document: the whitepaper or one technical report. One subagent reads each cited source in full, two cross-check agents test the numbers and the logic, and the orchestrator adds a document-wide audit. Findings are appended to `sources/corrections.md`. Corrections are then applied in the chosen mode, re-verified, and the document is rebuilt.
+
+The per-source procedure (brief, packets, independence, long sources, books, page numbers, verdicts, privacy) is the one defined in `/verify-section` Step 2; this command applies it to every source of the document at once.
 
 ## Usage
 
 ```
-/verify-paper
+/verify-paper [target] [--draft] [--expand]
 ```
 
-No arguments needed.
+- `target`: `whitepaper` (default) or a report folder such as `reports/nutrition`.
+- `--draft`: correction mode for draft text (as in `/verify-section` Phase 2): clear errors, wrong locators, misattributions and missing caveats are applied directly after self-verification; only genuine decisions go to the user. Without it, no edits are made until the user works through the items (default).
+- `--expand`: also scan for expansion opportunities (gaps, cross-section relevance, temporal staleness), logged as `E` items for `/expand-section`.
+
+State the target and mode to the user before starting.
+
+Example: `/verify-paper reports/nutrition --draft`
 
 ---
 
 ## Orchestrator workflow
 
-### Step 1 — Identify sections and build outline
+### Step 0 — Identify the document
 
-1. Read every chapter file that is compiled in `whitepaper/main.tex` (non-commented `\input` lines; whitepaper chapter files live at `whitepaper/chapters/<dir>/<file>.tex`, technical reports at `reports/<topic>/` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled).
-2. Extract the full list of `\subsection` and `\subsubsection` headings with their line ranges.
-3. Build a **section outline** — one line per section summarizing its argument (e.g., `2.1 Land Use — cropland expansion, deforestation, habitat loss`). This outline is included in every subagent prompt for cross-section relevance scanning.
+- **Whitepaper**: the compiled chapters are the non-commented `\input` lines of `whitepaper/main.tex`; chapter files live at `whitepaper/chapters/<dir>/<file>.tex`.
+- **Report**: `reports/<topic>/main.tex` compiles `reports/<topic>/<topic>.tex`; its analysis code, if any, is in `reports/<topic>/analysis/`.
 
-### Step 2 — Build and persist the citation map
+Read the whole document. Extract every `\section`, `\subsection` and `\subsubsection` heading with its line range, and write a **document outline**: one line per section summarising its argument. Choose a pass ID (e.g. the next free `SN<n>` for the nutrition report, `WP<n>` for the whitepaper) and create the folder `sources/<pass-id>_verify_<date>/` with `packets/` and `reports/` inside.
 
-The citation map is stored as `sources/citation_map.md`. On every run, load any existing map and update it incrementally — do not rebuild from scratch.
+### Step 1 — OCR text and citation map
 
-**2a — Load existing map (if present)**
+1. Ensure every source has an OCR text file in `sources/ocr/` (`.venv/bin/python tools/extract_text.py --file sources/<file>.pdf`).
+2. Extract every citation key used in the document.
+3. Load `sources/citation_map.md` if present and update it incrementally: new keys, new files, previously unresolved keys.
+   - **Pass 1, filename matching**: compare author surname and year against filenames.
+   - **Pass 2, metadata**: for files with uninformative names, read the first page to extract title, authors and year. **Privacy**: strip download stamps, addresses, institution names, e-mails and usernames before printing anything; if one is exposed, do not repeat it and tell the user.
+4. Keys still unresolved are "Not available locally": they are flagged, never verified from memory. Data-set citations (e.g. FAOSTAT, USDA, PVGIS) are checked by the numbers agent, not by a source agent.
 
-Check whether `sources/citation_map.md` exists.
-- If it does, read it. Extract the set of citation keys and filenames already recorded.
-- If it does not, start with an empty map.
+### Step 2 — Brief and packets
 
-**2b — Diff against current state**
+1. Write the brief to `sources/<pass-id>_verify_<date>/BRIEF.md`, containing everything `/verify-section` Step 2b requires of a source agent: read the whole source (OCR text plus PDF images), the checks (factual, temporal, attribution, scope, denominators, caveats, disconfirming evidence, wording), printed versus PDF pages, recomputation of derived figures, bibliography check, funding and conflicts of interest, privacy, the report format with `EVIDENCE FOR GREP` and `SECTIONS READ`, and the final message format. Add the document outline, so agents can judge cross-section relevance.
+2. Write one packet per source to `packets/`: file paths, OCR line count, bibliography entry, and every line of the document that cites the source, with line numbers. A source cited in several sections gets **one** packet covering all its citing lines.
+3. **Long sources** (more than about 90,000 words) get several packets by OCR line range, each marked with its assigned part. **Books** are read chapter-only only with the user's approval for that specific book; the approved chapters go in the packet and in the bib entry's `annotation`.
 
-1. Read `bibliography/references.bib` and collect every entry's key, author surname(s), and year.
-2. List all files in `sources/` (excluding `citation_map.md` and `verification_report.md`).
-3. Identify what is new or changed since the last run:
-   - **New citation keys**: keys in the bibliography not yet in the map.
-   - **New files**: files in `sources/` not yet referenced in the map.
-   - **Previously unresolved citations**: keys marked "Not found" — re-attempt if new files were added.
+### Step 3 — Dispatch
 
-If none of these conditions are true, the map is current — skip to Step 3.
+Launch, in parallel (all Agent calls in one message where possible):
 
-**2c — Pass 1: filename matching (no file reads)**
+- **One source agent per packet.** Do not group several sources into one agent. The only exception is pairing very short sources (a few pages each), and only with the user's approval for that run.
+- **Numbers agent** (if the document has analysis code or computed figures): re-runs the scripts and their independent check scripts; compares every number labelled "our calculation" or "our arithmetic", every number in the document's tables and every computed result in the text against the result files, reporting every mismatch including rounding; checks that any methods text describes what the code does.
+- **Logic agent**: internal contradictions, statements made stale by later edits, conclusions stronger than the numbers, unsupported specific claims, unstated assumptions the results depend on, wrong cross-references.
+- **With `--expand`**: each source agent also reports, in a separate section of its report, findings beyond what is cited that would strengthen any section of the outline, and time-sensitive findings in sources older than ten years.
 
-For each new or re-attempted citation key, match by comparing author surname and year against filenames. Classify each into:
-- **Matched**: resolved via filename
-- **Ambiguous file**: uninformative name (e.g., `main.pdf`, `paper.pdf`, arXiv ID)
-- **Unresolved citation**: no file matched
+**Independence.** No agent reads `sources/corrections.md`, earlier verification reports or tallies. Each agent writes only its own report.
 
-**2d — Pass 2: metadata resolver subagent (only if ambiguous files remain)**
+### Step 4 — Collect, confirm, check completeness
 
-If ambiguous files exist and unresolved citations remain, spawn a single metadata resolver subagent:
+1. A report from an agent that stopped before finishing, or whose `SECTIONS READ` is incomplete, is **partial**: re-dispatch that packet, and never use a partial report's verdicts.
+2. **Grep-confirm every non-OK finding** against the OCR text, including those that will only be logged. If the grep contradicts the agent, re-read the passage and resolve it.
+3. Resolve cross-source issues no single agent could see (e.g. figures from two sources combined with incompatible denominators).
 
-> You are resolving the identity of PDF files with uninformative filenames. For each file listed below, read its first page and extract: title, author surname(s), and year of publication. Return a table and nothing else.
->
-> Files to resolve:
-> - `sources/[AMBIGUOUS_FILE_1]`
-> - ...
->
-> Return format:
-> ```
-> | Filename | Title (truncated) | Authors | Year |
-> |---|---|---|---|
-> | main.pdf | Seed industry consolidation... | Howard | 2009 |
-> ```
+### Step 5 — Document-wide audit
 
-Wait for the resolver to return, then match extracted metadata against unresolved keys.
+Read the whole document and evaluate:
 
-**2e — Write the updated map**
+- **5a Argumentative arc**: does each section build on the earlier ones? Flag sections that need information from later sections.
+- **5b Redundancy**: statistics or arguments that appear in more than one section; choose the natural home and flag the others for `\ref{}`.
+- **5c Terminology**: terms used inconsistently, defined twice, or not defined at first use.
+- **5d Thesis connectivity**: one sentence per section on how it serves the document's purpose (for the whitepaper, the central thesis; for a report, its stated purpose); flag weak links.
+- **5e Scope discipline**: tangents, solution content in context chapters, discussion the argument does not need.
+- **5f Citation consistency**: the same source cited with inconsistent framing in different sections.
+- **5g Statistic consistency across documents**: grep the document's key percentages, counts and named quantities across the whole whitepaper and all reports (`whitepaper/chapters/`, `reports/*/*.tex`), in both directions: where other documents quote this one, and where this one quotes them. Flag different values, denominators or framings.
 
-Merge new and updated rows into the existing map and overwrite `sources/citation_map.md`.
+### Step 6 — Append findings to the corrections log
 
-Any key still unresolved is marked "Not found" — subagents must not verify those claims from memory.
-
-This map is injected into every section subagent prompt. Section subagents do not perform their own file discovery.
-
-### Step 3 — Dispatch subagents in parallel
-
-Spawn one subagent per section using the Agent tool. All subagents are independent and must be launched in a single message (parallel dispatch). Pass each subagent a complete, self-contained prompt using the template below.
-
-**Subagent prompt template:**
-
-> You are performing a citation, narrative, and expansion audit of a section of an academic LaTeX whitepaper. Do not make any edits to any file. Your only job is to read, verify, and report findings.
->
-> **Your section:** `[SECTION HEADING]` (lines [START]–[END] of `[CHAPTER FILE]`)
->
-> **Section outline** (for cross-section relevance scanning):
-> ```
-> [one line per section from Step 1.3]
-> ```
->
-> **Citation map** (do not perform your own file discovery — use this table):
->
-> | Citation key | File to read |
-> |---|---|
-> | [KEY] | sources/[FILENAME] |
-> | [KEY] | **Not available locally** |
-> | ... | ... |
->
-> ---
->
-> **Part 1 — Read inputs**
-> 1. Read lines [START]–[END] of `[CHAPTER FILE]`.
-> 2. Read `bibliography/references.bib` (for bibliography entry verification — do not use for file discovery).
->
-> ---
->
-> **Part 2 — Verification** (primary task — be thorough)
->
-> For each citation key found in your section:
-> 1. Look up the file in the citation map and read it from `sources/`. Also read the corresponding OCR text file in `sources/ocr/` (same stem, `.txt` extension). Use **both**: OCR text for statistics, quotes, and specific wording; PDF for figures, tables, and visual elements. **Hard rule**: all numerical claims and quoted language must be checked against the OCR text. If "Not available locally", flag and skip source verification.
-> 2. Read the **complete** source, not just the abstract or cited section.
-> 3. Check:
->    - **Factual accuracy**: does the statistic or claim match what the source actually says?
->    - **Temporal accuracy**: is old data presented as current?
->    - **Attribution level**: is this the primary source, or is the source citing another? Flag secondary citations.
->    - **Scope accuracy**: does the text accurately represent the source's scope and caveats?
->    - **Denominator/base consistency**: when multiple statistics from the same source are cited, verify they share the same denominator or reference base.
->    - **Caveats preservation**: are the source's own limitations, uncertainty ranges, or qualifications reflected?
->    - **Disconfirming evidence**: after finding the supporting passage, continue reading for statements that qualify, contradict, or limit the claim. Confirm absence of disconfirming evidence by reading, not by assumption.
-> 4. Check the bibliography entry: author, year, title, journal, DOI — flag errors.
->
-> **Part 3 — Narrative review**
->
-> Review the section for structural issues:
-> - **Scope relevance**: does every paragraph serve the paper's thesis — that industrial agriculture causes ecological/social harms addressable by open-source controlled-environment production? Flag content outside scope.
-> - **Consecutive citations**: flag blocks citing the same source one-by-one that could be consolidated.
-> - **Redundancy**: flag statistics or findings that appear to repeat content from another section.
-> - **Unsupported claims**: flag specific empirical claims with no citation.
-> - **Unclear terminology**: flag technical terms without definition, or defined more than once.
-> - **Logical flow**: flag non-sequiturs or argumentative gaps.
->
-> **Part 4 — Expansion scan** (secondary task — do not let this compromise Part 2)
->
-> While reading sources for verification, also note:
-> - **Target section gaps**: findings in the sources — beyond what's already cited — that would strengthen this section's argument.
-> - **Cross-section relevance**: findings that could strengthen sections *other than* this one (use the section outline above to identify targets).
-> - **Temporal staleness**: for sources older than 10 years, flag whether cited findings are time-sensitive (counts, rates, market shares — likely changed) or time-stable (constants, historical events, foundational theory). Flag time-sensitive findings that may need supplementing.
->
-> ---
->
-> **Part 5 — Return findings**
->
-> Return a structured report in this exact format:
->
-> ```
-> SECTION: [heading]
-> STATUS: [CLEAN | ISSUES FOUND]
->
-> CITATION ERRORS:
-> [numbered list, or "None"]
->
-> BIBLIOGRAPHY ERRORS:
-> [numbered list, or "None"]
->
-> NARRATIVE ISSUES:
-> [numbered list, or "None"]
->
-> EXPANSION OPPORTUNITIES:
-> [numbered list with gap description and suggested source/search direction, or "None"]
->
-> CROSS-SECTION RELEVANCE:
-> [numbered list: finding with locator → Section X.Y — reason, or "None"]
->
-> TEMPORAL STALENESS FLAGS:
-> [numbered list, or "None"]
-> ```
->
-> Do not make any edits. Do not propose fixes. Only report.
-
-### Step 4 — Aggregate findings
-
-Once all subagents have returned, compile their reports into a single master findings document saved to `sources/verification_report.md`. Structure it as:
+**Never overwrite `sources/corrections.md`.** Append a section for this pass:
 
 ```markdown
-# Whitepaper Verification Report
-Generated: [date]
+## <PASS-ID>: <document> verification (<date>)
 
-## Summary
-- Sections analysed: [N]
-- Sections clean: [N]
-- Sections with issues: [N]
-- Verification items: [N citation errors / N bibliography errors / N narrative issues]
-- Expansion items: [N expansion opportunities / N cross-section findings / N temporal flags]
-
-## Findings by section
-
-### [Section heading]
-[subagent report pasted verbatim]
-
-### [Section heading]
-...
-```
-
-### Step 5 — Paper-wide narrative audit
-
-After aggregating section-level findings, the orchestrator performs a holistic narrative review. This catches issues invisible to section subagents because they require seeing the full paper at once.
-
-Read every compiled chapter file in full and evaluate:
-
-**5a — Argumentative arc**
-
-Does the paper build a coherent, cumulative case? Each section should introduce a new dimension of the problem or deepen an earlier one. Flag any section that feels out of sequence — where a reader would need information from a later section to understand an earlier one.
-
-**5b — Cross-section redundancy**
-
-Identify any statistic, finding, or argument that appears in more than one section. Determine the natural home for each and flag others for `\ref{}` cross-references.
-
-**5c — Terminology consistency**
-
-Check that key terms are used consistently. Flag synonyms or variant phrasings for concepts already named elsewhere, or terms redefined with different scope.
-
-**5d — Thesis connectivity**
-
-For each section, state in one sentence how it connects to the paper's central thesis. Flag any section where this connection is absent, implicit, or requires inference the text does not support.
-
-**5e — Scope discipline**
-
-Flag passages that do not serve the argument: tangents into problems CEA cannot address without necessary context; extended discussion of other solutions; defensive arguments against positions the paper does not face.
-
-**5f — Cross-section citation consistency**
-
-Check whether any source is cited in multiple sections with inconsistent framing — e.g., a figure cited as "approximately 30%" in one section and "nearly a third" in another. Flag cases where two sections cite the same source for claims that are in tension.
-
-**5g — Cross-section statistic consistency**
-
-Grep the full paper for key percentages, counts, and named quantities. Flag any that appear in multiple sections with different values or different denominators.
-
-Compile paper-wide findings into a separate section of the verification report:
-
-```markdown
-## Paper-wide narrative audit
-
-### Argumentative arc
-[findings or "No issues"]
-
-### Cross-section redundancy
-[numbered list or "None detected"]
-
-### Terminology consistency
-[numbered list or "No issues"]
-
-### Thesis connectivity
-[section-by-section one-liner, flagging weak links]
-
-### Scope discipline
-[numbered list or "No issues"]
-
-### Cross-section citation consistency
-[numbered list or "No issues"]
-
-### Cross-section statistic consistency
-[numbered list or "No issues"]
-```
-
-### Step 6 — Write corrections table
-
-After aggregating all findings (section-level and paper-wide), write `sources/corrections.md` — a persistent checklist designed to be worked through across multiple sessions.
-
-**Format:**
-
-```markdown
-# Corrections Table
-Generated: [date]
-Last updated: [date]
-
-## Summary
-- Total items: [N]
-- Pending: [N] | Applied: [N] | Skipped: [N]
-- Verification items: [N] (→ /verify-section)
-- Expansion items: [N] (→ /expand-section)
-
-## Section: [heading]
+Scope, agents run, sources read (and any partial or unread parts), script outcomes, mode.
 
 | # | Category | Type | Severity | Status | Summary |
 |---|----------|------|----------|--------|---------|
-| 1 | Citation | Verify | Major | Pending | [one-line summary] |
-| 2 | Expansion | Expand | Minor | Pending | [one-line summary] |
+| <PASS-ID>-C1 | Citation | Verify | Major | Pending | [one-line summary] |
 
-### S[section#]-C1. [short title]
-**Status:** Pending
-**Category:** Citation | Bibliography | Narrative
-**Type:** Verify
+### <PASS-ID>-C1. [short title]
+**Status:** Pending | Applied
+**Category:** Citation | Bibliography | Narrative | Numbers
+**Type:** Verify | Expand
 **Severity:** Major | Minor
-**Lines:** [chapter file, line numbers]
+**Lines:** [file, line numbers]
 **Current text:**
 > [exact quoted text]
 **Issue:** [full description, including what the source actually says]
-**Source locator:** [page/section/table reference in the source PDF]
-
----
-
-### S[section#]-E1. [short title]
-**Status:** Pending
-**Category:** Expansion | Cross-section | Temporal
-**Type:** Expand
-**Lines:** [line numbers, or "New content"]
-**Gap:** [one-sentence description of the argumentative gap]
-**Suggested source:** [local file, search query, or named source]
-
----
-
-### PW-1. [short title]
-**Status:** Pending
-**Category:** [from paper-wide audit]
-**Type:** Verify | Expand
-...
+**Source locator:** [page/section/table in the source; OCR line of the evidence]
+**Applied change:** [draft mode only: what was changed]
 ```
 
-**Rules for the corrections table:**
-- Use stable IDs: `S[section#]-C[N]` for verification items, `S[section#]-E[N]` for expansion items, `PW-[N]` for paper-wide items.
-- The **Type** field indicates which command to use: `Verify` → `/verify-section`, `Expand` → `/expand-section`.
-- All items start as `Pending`.
-- Do NOT include proposed fixes — those are generated interactively during `/verify-section` and `/expand-section`.
-- The table overview provides a scannable summary; the detailed entries contain everything needed to generate a fix later.
+Use `C` for citation and bibliography items, `N` for narrative and numbers items, `E` for expansion items (with `--expand`), `PW` for document-wide audit items. **Every secondary citation flagged by an agent gets an entry.** Every finding gets a full entry, not just a table row. Update the summary counts at the top of the log.
 
-This file replaces `sources/verification_report.md` — do not write both.
+### Step 7 — Corrections
 
-### Step 7 — Present to user
+- **Default mode**: make no edits. Present the summary to the user and work through the items with `/verify-section` (one at a time, with approval) and `/expand-section`.
+- **Draft mode**: apply clear errors, wrong locators, misattributions and missing caveats directly, each with a pinpoint locator and self-verified against the source exactly as in `/verify-section` Phase 2 (no "plausibly true" content; confirm the edit landed; re-read the paragraph afterwards). Mark them Applied with the change described. Bring only genuine decisions to the user (base-case or modelling choices, scope, conflicting sources). Do not polish prose or apply length cuts; list them for the user.
 
-Print the summary counts (verification items and expansion items by category and severity). List sections with pending items and their counts. Tell the user:
+### Step 8 — Re-verify and finish
 
-- Run `/verify-section [section]` to work through citation, bibliography, and narrative corrections.
-- Run `/expand-section [section]` to work through expansion opportunities, cross-section findings, and temporal staleness flags.
-- Recommend completing verification before expansion for each section.
+1. **Re-verify the changed passages** with fresh agents under the same brief (only the changed lines and their sources), plus the numbers agent if any computed result changed.
+2. **Build** the document (`pdflatex main; biber main.bcf; pdflatex main; pdflatex main` in its folder) and check the log for undefined references or citations and overfull boxes.
+3. **Re-run** the analysis check scripts if inputs or results changed.
+4. **Report to the user**: counts by category and severity, corrections applied, open decisions, items needing sources not held, partial reads, and the commit commands (named paths only, never `sources/`).
 
 ---
 
 ## Hard constraints
 
-- Subagents must not edit any file.
-- All section subagents must be dispatched in a single parallel message, not sequentially.
-- The orchestrator must not attempt corrections itself — its only output is the corrections table and summary.
-- Subagents must not perform their own file discovery. They use only the citation map injected by the orchestrator.
-- Citations marked "Not available locally" must be flagged as such — never verified from model memory.
-- The corrections table (`sources/corrections.md`) is the single source of truth for outstanding work.
-- Subagents must use **both** OCR text files and PDFs. All numerical claims and quoted language must be checked against the OCR text.
+- One agent per source (or per part of a long source); no grouping without the user's approval for the run.
+- Every source read in full; books chapter-only only with per-book approval.
+- Agents never edit files other than their own report; agents never read earlier findings.
+- Every number and quotation checked against the OCR text; PDF images for figures, tables and damaged text.
+- Citations not available locally are flagged, never verified from memory. Web results are leads only, never content.
+- Every non-OK finding grep-confirmed by the orchestrator before it is applied or logged.
+- `sources/corrections.md` is appended to, never overwritten; it is the single log of outstanding work.
+- No personal data from sources is reproduced anywhere.
+- Never commit or push; give the user explicit commands staging named paths.

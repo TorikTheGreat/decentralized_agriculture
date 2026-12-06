@@ -51,6 +51,18 @@ calcium 950 mg (EFSA),F,4,2400,area,infeasible,,,,,,
 calcium 950 mg (EFSA),F,4,2400,light,infeasible,,,,,,
 "calcium 950 mg, iron 10%",F,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
 "calcium 950 mg, iron 10%",F,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
+folate 50% lost,F,1,2400,area,18.88,388.8,13/16,folate,34.58,21.9,13.32
+folate 50% lost,F,1,2400,light,18.88,388.8,13/16,folate,34.58,21.9,13.32
+vitamin A 1:6/1:12,F,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
+vitamin A 1:6/1:12,F,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
+folate 50% lost,F,2,2400,area,infeasible,,,,,,
+folate 50% lost,F,2,2400,light,infeasible,,,,,,
+vitamin A 1:6/1:12,F,2,2400,area,infeasible,,,,,,
+vitamin A 1:6/1:12,F,2,2400,light,infeasible,,,,,,
+folate 50% lost,F,4,2400,area,infeasible,,,,,,
+folate 50% lost,F,4,2400,light,infeasible,,,,,,
+vitamin A 1:6/1:12,F,4,2400,area,infeasible,,,,,,
+vitamin A 1:6/1:12,F,4,2400,light,infeasible,,,,,,
 2100 kcal,F,3,2100,area,infeasible,,,,,,
 2100 kcal,F,3,2100,light,infeasible,,,,,,
 2800 kcal,F,3,2800,area,infeasible,,,,,,
@@ -111,6 +123,18 @@ calcium 950 mg (EFSA),M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.6
 calcium 950 mg (EFSA),M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
 "calcium 950 mg, iron 10%",M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
 "calcium 950 mg, iron 10%",M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
+folate 50% lost,M,1,2400,area,18.88,388.8,13/16,folate,34.58,21.9,13.32
+folate 50% lost,M,1,2400,light,18.88,388.8,13/16,folate,34.58,21.9,13.32
+vitamin A 1:6/1:12,M,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
+vitamin A 1:6/1:12,M,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
+folate 50% lost,M,2,2400,area,44.74,2017.1,12/13/16/20,vitE;folate;zinc,179.39,113.62,69.09
+folate 50% lost,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
+vitamin A 1:6/1:12,M,2,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
+vitamin A 1:6/1:12,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
+folate 50% lost,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
+folate 50% lost,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
+vitamin A 1:6/1:12,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
+vitamin A 1:6/1:12,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
 2100 kcal,M,3,2100,area,44.08,2135.8,12/13/16/20,vitE;zinc,189.96,120.31,73.16
 2100 kcal,M,3,2100,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
 2800 kcal,M,3,2800,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87

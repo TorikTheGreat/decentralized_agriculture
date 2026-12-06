@@ -162,7 +162,8 @@ def load(con):
     return crops
 
 
-def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", unlisted=None, calcium=None):
+def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", unlisted=None, calcium=None,
+             folate_factor=1.0):
     """Return (names, supply matrix per m2 per year, requirement per year).
     protein_form "FAO2013": total protein >= R and digestible AA_j >= pattern_j R (DIAAS rule);
     "WHO2007": digestible protein >= R and digestible AA_j >= pattern_j R (PD-CAAS rule:
@@ -184,6 +185,8 @@ def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", u
     targets = TIER1 if tier == 1 else MICRO
     for n in targets:
         vec = [c["kg_m2_yr"] * (vitA_RE(c["p"], vitA) if n == "vitA_RE" else c["p"][n]) for c in crops]
+        if n == "folate":  # share of raw-food folate retained (faowho2004vitmin pp.289, 326)
+            vec = [v * folate_factor for v in vec]
         add(n, vec, req[n] * 365.0)
     if tier >= 2:
         R = req["protein"]  # g per day
@@ -263,14 +266,17 @@ def main():
     con = duckdb.connect(str(DB), read_only=True)
     crops = load(con)
     con.close()
-    vitA = I.VITA_FACTORS["RE 1:6/1:12 (Annex)"]
+    # Base case 1:14 / 1:28, recommended for mixed vegetable diets (faowho2004vitmin p.26);
+    # the Annex factors 1:6 / 1:12 are run as an alternative (decided 2026-12-06).
+    vitA = I.VITA_FACTORS["1:14/1:28 (p.26)"]
     print("A8  crops (fresh kg/m2/yr, DLI, photoperiod, kcal/m2/d):")
     for c in crops:
         kcal_d = c["kg_m2_yr"] * c["p"]["kcal"] / 365.0
         print(f"  {c['crop']:<20}{c['kg_m2_yr']:7.1f}{c['dli']:7.1f}{c['photo']:4d} h{kcal_d:7.0f}"
               f"  water {c['water']:.0f}%  AA missing: {c['aa_missing'] or '-'}")
 
-    base = dict(kcal=2400, iron="iron_5", zinc="zinc_low", limits=BASE_LIMITS, pform="FAO2013", unl=None, ca=None)
+    base = dict(kcal=2400, iron="iron_5", zinc="zinc_low", limits=BASE_LIMITS, pform="FAO2013", unl=None, ca=None,
+                fol=1.0, va=vitA)
     scen = []
     for sex in ["F", "M"]:
         for tier in [1, 2, 3, 4]:
@@ -283,14 +289,17 @@ def main():
                      dict(base, name="protein WHO 2007 form", sex=sex, tier=tier, pform="WHO2007"),
                      dict(base, name="calcium 950 mg (EFSA)", sex=sex, tier=tier, ca=950),
                      dict(base, name="calcium 950 mg, iron 10%", sex=sex, tier=tier, ca=950, iron="iron_10")]
+        for tier in [1, 2, 4]:
+            scen += [dict(base, name="folate 50% lost", sex=sex, tier=tier, fol=0.5),
+                     dict(base, name="vitamin A 1:6/1:12", sex=sex, tier=tier, va=I.VITA_FACTORS["RE 1:6/1:12 (Annex)"])]
         for tier in [3, 4]:
             for k in [2100, 2800]:
                 scen.append(dict(base, name=f"{k} kcal", sex=sex, tier=tier, kcal=k))
 
     out, mix = [], []
     for s in scen:
-        names, S, b = rows_for(crops, s["sex"], s["tier"], s["kcal"], s["iron"], s["zinc"], vitA,
-                               s["pform"], s["unl"], s["ca"])
+        names, S, b = rows_for(crops, s["sex"], s["tier"], s["kcal"], s["iron"], s["zinc"], s["va"],
+                               s["pform"], s["unl"], s["ca"], s["fol"])
         for obj in ["area", "light"]:
             r = minimise(crops, names, S, b, obj, LIMITS[s["limits"]], s["kcal"])
             row = dict(scenario=s["name"], sex=s["sex"], tier=s["tier"], kcal=s["kcal"], objective=obj)

@@ -1,14 +1,17 @@
 # Verify Section
 
-Systematically verify the citations and narrative of a single LaTeX section against source PDFs, then propose corrections one at a time for approval. This command focuses on **accuracy and correctness** — for expansion opportunities, use `/expand-section`.
+Systematically verify the citations and narrative of a single LaTeX section against source PDFs, then correct what is wrong: one item at a time with approval (default), or, in draft mode, by applying clear errors directly and bringing only decisions to the user. This command focuses on **accuracy and correctness** — for expansion opportunities, use `/expand-section`. For a whole document, use `/verify-paper`.
 
 ## Usage
 
 ```
-/verify-section <section-name-or-number> [--fresh]
+/verify-section <section-name-or-number> [--fresh] [--draft]
 ```
 
-Example: `/verify-section 2.6.6` or `/verify-section "Structural drivers"` or `/verify-section 2.10 --fresh`
+Example: `/verify-section 2.6.6` or `/verify-section "Structural drivers"` or `/verify-section 2.10 --fresh --draft`
+
+- `--fresh`: re-run the analysis even if pending items exist.
+- `--draft`: correction mode for draft text (see Phase 2). State the mode to the user before Phase 1 starts.
 
 ---
 
@@ -44,11 +47,13 @@ For individual files:
 .venv/bin/python tools/extract_text.py --file sources/<filename>.pdf
 ```
 
+**Privacy:** PDFs and OCR text can carry download stamps, IP addresses, institution names, e-mail addresses and usernames. Never print, quote or reproduce them, including when the orchestrator inspects a new file's first page to identify it (strip such lines before printing). If one is exposed anyway, do not repeat it and tell the user.
+
 OCR text is reliable for verifying statistics, quotes, and specific language. PDF images are unreliable for dense text and have produced confident but wrong readings. Both the orchestrator and subagents must use **both** together: OCR text for exact numbers, quotes, and wording; PDF for figures, tables, spatial layout, and visual elements.
 
 ### Step 1 — Orient and build citation map
 
-1. Read the chapter file containing the target section (whitepaper chapter files live at `whitepaper/chapters/<dir>/<file>.tex`; technical reports live at `reports/<topic>/` (e.g. `problem/problem.tex`, `background/background.tex`, `nutritional/nutritional.tex`, `proposed_solution/solution.tex`); `whitepaper/main.tex` shows which are compiled).
+1. Read the file containing the target section. Whitepaper chapters live at `whitepaper/chapters/<dir>/<file>.tex` (e.g. `problem/problem.tex`, `background/background.tex`, `proposed_solution/solution.tex`; `whitepaper/main.tex` shows which are compiled). Technical reports live at `reports/<topic>/<topic>.tex` (e.g. `reports/nutrition/nutrition.tex`, compiled by `reports/nutrition/main.tex`).
 2. Read `bibliography/references.bib`.
 3. Locate the target section and extract every citation key it uses.
 4. Check whether `sources/citation_map.md` exists and read it if so.
@@ -68,7 +73,11 @@ OCR text is reliable for verifying statistics, quotes, and specific language. PD
 
 ### Step 2 — Verify each citation (delegated to subagents)
 
-Delegate verification to **one subagent per unique source file**, running in parallel.
+Delegate verification to **one subagent per unique source file**, running in parallel. Do not group several sources into one agent: more context per agent means shallower reading. The only exception is pairing very short sources (a few pages each), and only with the user's approval for that run.
+
+**Brief and packets.** Write the instructions below once, to a brief file in a dated folder (e.g. `sources/<pass-id>_verify_<date>/BRIEF.md`), and write one packet file per source (file paths, OCR line count, bibliography entry, every line of the target that cites it, with line numbers). Each agent gets the brief path, its packet path and its report path. Every agent then works from identical instructions, and the pass can be audited and re-run.
+
+**Independence.** Agents must not read `sources/corrections.md`, `sources/citation_map.md` beyond what the packet gives, or any earlier verification report. A fresh pass that can see old findings tends to confirm them.
 
 #### 2a. Group claims by source
 
@@ -86,6 +95,9 @@ For each unique source file, launch an Agent (subagent_type: `general-purpose`) 
    - **PDF** (via Read): for figures, tables, charts, spatial layout, and visual elements.
    - **Hard rule**: all numerical claims and quoted language must be checked against the OCR text.
 5. Instructions to read the **complete** source — all pages/sections, not just the abstract or introduction. Verification against partial reads is unreliable: a figure may appear only in a later section, a caveat may qualify an abstract-level claim, and the reference list is essential for identifying secondary citations.
+   - **Long sources** (more than about 90,000 words): split the source across several agents by OCR line range. Each reads its whole part, and marks claims whose locator falls outside its part as "OUTSIDE PART" without judging them. Never direct an agent to "the most likely relevant sections" instead.
+   - **Books**: chapter-only reading is allowed only with the user's approval for that specific book (ask each time; record the approved chapters in the bib entry's `annotation`). The agent reads the approved chapters in full, plus any page a claim cites, and lists everything it did not read.
+   - **Page numbers**: the agent states, per source, how printed page numbers relate to PDF pages (e.g. printed = PDF − 19) and gives printed pages in every locator. Wrong page locators are among the most common errors found.
 6. Instructions to check each claim for:
    - **Factual accuracy**: does the statistic, finding, or claim match what the source actually says?
    - **Temporal accuracy**: is the data presented with the correct tense and time period? Do not present old data as current. If a source is from 2009 and the situation has materially changed since, flag it.
@@ -94,7 +106,10 @@ For each unique source file, launch an Agent (subagent_type: `general-purpose`) 
    - **Denominator/base consistency**: when multiple statistics from the same source are cited, verify they share the same denominator or reference base. Numbers from different contexts within a paper can be individually accurate but misleading when combined.
    - **Caveats preservation**: check whether the source's own limitations, uncertainty ranges, or qualifications are reflected. A finding presented by the source as a lower bound, modelled estimate, or range should not appear as settled fact.
    - **Disconfirming evidence**: after locating the supporting passage, continue reading the surrounding section and actively look for statements that qualify, contradict, or limit the claim. Report any such passages. The absence of disconfirming evidence must be confirmed by reading, not assumed.
-7. Instructions to check the bibliography entry: author, year, title, journal/publisher, DOI.
+7. Instructions to check the bibliography entry: author, year, title, journal/publisher, DOI. If the PDF does not print the DOI, the orchestrator checks it against Crossref (send only the DOI or the title, never personal data) and marks the field unconfirmed otherwise.
+   - **Derived figures**: recompute every figure labelled "our arithmetic" or "our calculation" that is built from this source's numbers, and report any mismatch.
+   - **Funding and conflicts of interest**: one line per source. A conflict of interest triggers a search for independent corroboration, not automatic exclusion.
+   - **Privacy**: never reproduce download stamps, addresses, e-mails or usernames; write "watermark present".
 8. Instructions to return a **structured report** in this format for each claim:
    ```
    CLAIM: [exact text from section]
@@ -105,17 +120,26 @@ For each unique source file, launch an Agent (subagent_type: `general-purpose`) 
    BIB CHECK: OK | [specific error]
    SECTIONS READ: [list of all sections, pages, or page ranges consulted in the source]
    ```
-   The `SECTIONS READ` field is mandatory. If it shows the agent consulted only the abstract or a single section of a multi-section source, the orchestrator must re-dispatch that agent with explicit instructions to read the missing sections before trusting its verdicts.
+   Each report also ends with `FUNDING/COI` and `EVIDENCE FOR GREP` lines (a short exact string from the OCR text plus its line number for every non-OK verdict).
 
-Launch subagents for independent sources **in parallel** (multiple Agent calls in the same message). For very large sources (>100 pages), direct the agent to the most likely relevant sections while still requiring it to check surrounding content for disconfirming evidence.
+   The `SECTIONS READ` field is mandatory. If it shows the agent consulted only the abstract or a single section of a multi-section source, the orchestrator must re-dispatch that agent with explicit instructions to read the missing sections before trusting its verdicts. A report from an agent that was stopped before finishing, or whose `SECTIONS READ` is incomplete, is **partial**: mark it so and do not use its verdicts.
 
-#### 2c. Collect and synthesize results
+Launch subagents for independent sources **in parallel** (multiple Agent calls in the same message).
+
+#### 2c. Cross-check agents
+
+Launch two more agents alongside the source agents, under the same independence rule:
+
+- **Numbers agent**: if the target's numbers come from analysis code (e.g. `reports/<topic>/analysis/`), re-run the scripts and their independent check scripts, then compare every number labelled "our calculation" or "our arithmetic", every number in the target's tables and every computed result in the text against the result files, reporting every mismatch including rounding. It also checks that any methods text describes what the code actually does.
+- **Logic agent**: internal contradictions (a number, assumption or definition stated differently in two places), statements made stale by later edits, conclusions stronger than the numbers, unsupported specific claims, unstated assumptions the results depend on, and wrong cross-references.
+
+#### 2d. Collect and synthesize results
 
 After all subagents return, collect their structured reports. Resolve any cross-source issues (e.g., claims combining figures from two sources with incompatible denominators) that individual agents could not detect in isolation.
 
 ### Step 3 — Orchestrator spot-check
 
-For each non-OK verdict from a subagent that would drive a text change, the orchestrator must **independently verify** the subagent's key claim before accepting it. Grep the OCR text file for the specific number, phrase, or passage the subagent cites as evidence. If the grep result contradicts the subagent's report, re-read the relevant passage directly and resolve the discrepancy.
+For **every** non-OK verdict from a subagent, including those that will only be logged, the orchestrator must **independently verify** the subagent's key claim before accepting it. Logged findings feed the user's later decisions; a misreading must not survive just because it did not drive an edit. Grep the OCR text file for the specific number, phrase, or passage the subagent cites as evidence. If the grep result contradicts the subagent's report, re-read the relevant passage directly and resolve the discrepancy.
 
 Do not propose corrections based on unverified subagent claims. This step is cheap (one grep per finding) and catches confident-but-wrong subagent readings that have occurred in past verifications.
 
@@ -132,7 +156,7 @@ Review the section for structural issues:
 
 ### Step 5 — Cross-section consistency check
 
-Extract specific percentages, counts, and named quantities that are cited with a source in this section (e.g., "94%", "287 species", "50%"). Grep for each across all chapter files in `whitepaper/chapters/` outside the target section. Ignore generic numbers (e.g., "two", "first") that could appear in unrelated contexts. Flag any that appear in other sections with different values, different denominators, or inconsistent framing. This catches contradictions invisible to section-level verification.
+Extract specific percentages, counts, and named quantities that are cited with a source in this section (e.g., "94%", "287 species", "50%"). Grep for each across all whitepaper chapters (`whitepaper/chapters/`) and all technical reports (`reports/*/*.tex`) outside the target section. Check both directions: where other documents quote the target, and where the target quotes them. Ignore generic numbers (e.g., "two", "first") that could appear in unrelated contexts. Flag any that appear in other sections with different values, different denominators, or inconsistent framing. This catches contradictions invisible to section-level verification.
 
 ### Step 6 — Compile findings
 
@@ -144,7 +168,9 @@ Produce a numbered findings list in three categories:
 
 **Every secondary citation flagged by a subagent must appear in this list as an attribution issue.** Do not filter out secondary citations based on perceived severity or "standard practice." The user decides which to pursue and which to accept — not the orchestrator.
 
-Present this list to the user before making any changes.
+Present this list to the user before making any changes (default mode). In draft mode, present it together with the corrections already applied.
+
+Every finding gets a full entry in the format below, in both modes; one-line table rows alone are not enough.
 
 Write findings to `sources/corrections.md`. Use stable IDs: `S[section#]-C[N]` for citation/bibliography errors, `S[section#]-N[N]` for narrative issues. Each entry uses this format:
 
@@ -170,9 +196,11 @@ Include a summary table at the section level:
 
 ---
 
-## Phase 2 — Correction (interactive, one at a time)
+## Phase 2 — Correction
 
-Work through citation errors, bibliography errors, and narrative issues one at a time. Skip expansion items (`S*-E*`) — those are handled by `/expand-section`.
+**Default mode (interactive, one at a time).** Work through citation errors, bibliography errors, and narrative issues one at a time, as below. Skip expansion items (`S*-E*`) — those are handled by `/expand-section`.
+
+**Draft mode (`--draft`).** For draft text that the user will rewrite, apply directly, without per-item approval: factual errors, wrong locators, misattributions (add or fix `% SECONDARY` notes), and missing caveats that the source states. Each correction still goes through steps 3, 4, 7 and 8 below (pinpoint locator, self-verification against the source, confirm the edit landed, post-rewrite check), and is logged as Applied with what changed. Bring to the user only genuine decisions: modelling or base-case choices, scope (what to include or exclude), and anything where the sources conflict. Do not polish prose or apply length cuts; list them for the user's rewrite.
 
 1. State the issue clearly, referencing its ID (e.g., `S2.10-C1`).
 2. Show the **current text** and the **proposed replacement**.
@@ -197,6 +225,15 @@ When all items have been processed (Applied or Skipped), update the summary coun
 
 ---
 
+## Phase 3 — Re-verify and finish
+
+1. **Re-verify the changed passages.** Fresh agents, under the same brief and independence rule, check only the passages changed in Phase 2 against their sources, plus a numbers check if any computed result changed. Corrections are new text and can carry new errors.
+2. **Build.** Rebuild the document's PDF (`pdflatex; biber main.bcf; pdflatex; pdflatex` from the document's folder) and check the log for undefined references or citations and overfull boxes.
+3. **Checks.** Re-run the analysis check scripts if any input or result changed.
+4. **Report** to the user: corrections applied, items logged, open decisions, and anything that could not be verified (sources not held, partial reports).
+
+---
+
 ## Hard constraints
 
 - **Always verify numerical claims and quoted language against the OCR text files** using Grep and Read on `.txt` files. Use PDF for figures, tables, and visual elements. If an OCR text file is missing, run `.venv/bin/python tools/extract_text.py --file <pdf_path>` first.
@@ -205,3 +242,6 @@ When all items have been processed (Applied or Skipped), update the summary coun
 - Never remove a citation without replacing it with the correct source or removing the unsupported claim.
 - Always verify the edit was actually written to the file before moving on.
 - Always update `sources/corrections.md` after each item is processed.
+- Never commit or push; the user commits. Give explicit commands that stage named paths only, never `sources/`.
+- Never use web search results as content: they are leads only, used after the user obtains the full source and it is read in full.
+- Never reproduce personal data found in sources (stamps, addresses, e-mails, usernames).
