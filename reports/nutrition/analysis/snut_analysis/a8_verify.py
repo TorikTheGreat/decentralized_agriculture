@@ -26,9 +26,12 @@ Y = {
     "sweet potato": ("Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
                      1644 / 120, "DM", 48.384),                                         # hill1992
     "wheat": ("Wheat, hard red winter", 11.3, "DM", 67.0),                              # wheeler2008 T2
+    "baby kale": ("Kale, raw", 4060 / 21, "FW", 12.672),                                 # zauli2024ejhs 4.06 kg/21 d
+    "pak choi": ("Cabbage, chinese (pak-choi), raw", 2200 / 32, "FW", 18.9),             # susilo2025 50 g x 44 /32 d
 }
 GROUP = {"lettuce": "veg", "dwarf tomato": "veg", "soybean": "leg", "peanut (low light)": "nut",
-         "peanut (high light)": "nut", "potato": "tub", "sweet potato": "tub", "wheat": "grain"}
+         "peanut (high light)": "nut", "potato": "tub", "sweet potato": "tub", "wheat": "grain",
+         "baby kale": "veg", "pak choi": "veg"}
 CAP_G = {"veg": 600, "tub": 100, "leg": 150, "nut": 75}
 IDS = {"kcal": 1008, "protein": 1003, "water": 1051, "folate": 1177, "vitC": 1162, "vitK": 1185,
        "calcium": 1087, "iron": 1089, "zinc": 1095}
@@ -73,11 +76,11 @@ def main():
         checks = ["folate", "vitC", "vitK"]
         if int(tier) >= 2:
             checks.append("protein")
-            if "calcium 750" not in scen:
-                checks.append("calcium")
+            checks.append("calcium")
         for n in checks:
-            if sup[n] < req[sex][n] * 0.999:
-                print("REQ FAIL", key, n, round(sup[n], 1), req[sex][n]); fails += 1
+            need = 950 if (n == "calcium" and "calcium 950" in scen) else req[sex][n]
+            if sup[n] < need * 0.999:
+                print("REQ FAIL", key, n, round(sup[n], 1), need); fails += 1
         if int(tier) >= 3:
             share = 0.5 if tier == "3" else 1.0
             if sup["kcal"] < share * float(kcal) * 0.999:
@@ -85,8 +88,8 @@ def main():
         # lamp electricity, Eq. 2 with delivery factor
         mol = sum(a * Y[k][3] for k, a in m.items())
         r = res[key]
-        for col, e, d in [("MWh @3.0 x0.6", 3.0, 0.6), ("MWh @3.7 x0.8", 3.7, 0.8)]:
-            mwh = mol * 365 / (3.6 * e * d) / 1000
+        for col, ed in [("MWh @1.14", 1.14), ("MWh @2.96", 2.96)]:
+            mwh = mol * 365 / (3.6 * ed) / 1000
             if abs(mwh - float(r[col])) > 0.01 + 0.001 * mwh:
                 print("ENERGY FAIL", key, col, round(mwh, 2), r[col]); fails += 1
     print(f"a8_verify: {len(mix)} solutions checked, {fails} failures")

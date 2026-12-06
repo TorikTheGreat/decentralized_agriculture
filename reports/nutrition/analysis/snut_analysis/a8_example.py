@@ -71,6 +71,14 @@ CROPS = [
          usda="Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)", basis="DM", y=1644 / 120, dli=960 * 14 * 3600 / 1e6,
          photo=14, temp="28/22", co2="ambient", light="fluorescent + incandescent",
          note="storage roots, 120 d; attribution inconsistent in source (Table 1 'This Report', Table 3 ref 11); edge treatment not stated"),
+    dict(crop="baby kale", src="zauli2024ejhs", loc="pp.3-4 (methods, results); energy p.4",
+         usda="Kale, raw", basis="FW", y=4060 / 21, dli=220 * 16 * 3600 / 1e6, photo=16,
+         temp="24/21", co2="850", light="LED (red-blue, some with white)",
+         note="baby leaf, 21 d from sowing (no nursery), 1,950 plants/m2, best spectra; yield = leaf FW per plant x density; one cycle; USDA mature-kale composition"),
+    dict(crop="pak choi", src="susilo2025pakchoi", loc="pp.2-3 (methods); p.14",
+         usda="Cabbage, chinese (pak-choi), raw", basis="FW", y=50 * 44 / 32, dli=18.9, photo=21,
+         temp="24", co2="800", light="red-white LED",
+         note="'Hybrid Special', 50 g FW/plant at DLI 18.9 (21 h), 44 plants/m2 as stated (inconsistent with 33 plants on 1.04 m2), 32 d from sowing incl. 11-d nursery (area not stated)"),
     dict(crop="wheat", src="wheeler2008crop", loc="Table 2 p.711",
          usda="Wheat, hard red winter", basis="DM", y=11.3, dli=67.0, photo=20,
          temp="see source", co2="1000-1200", light="HPS",
@@ -86,7 +94,7 @@ PATTERN = dict(His=16, Ile=30, Leu=61, Lys=48, SAA=23, AAA=41, Thr=25, Trp=6.6, 
 # True faecal protein digestibility per food, applied to every amino acid (FAO 2013
 # interim rule, fao2013protein p.5 and p.37). Source: who2007protein Ch. 6, Table 5,
 # p.96 (values measured in humans, taken by WHO from FAO/WHO 1991: SECONDARY; raw or
-# cooked not stated). Table 5 has no potato, sweet potato, lettuce or tomato: for these
+# cooked not stated). Table 5 has no potato, sweet potato, lettuce, tomato, kale or pak choi: for these
 # we assign the lowest value in the table (corn, cereal, 70%) as a conservative
 # assumption (OUR CHOICE), with 85% as a sensitivity case.
 UNLISTED_DIG = 0.70
@@ -96,6 +104,7 @@ DIGESTIBILITY = {
     "peanut (high light)": 0.94,
     "wheat": 0.86,                 # "Wheat, whole"
     "lettuce": None, "dwarf tomato": None, "potato": None, "sweet potato": None,
+    "baby kale": None, "pak choi": None,
 }
 
 # Food groups and intake upper limits (fresh g per day). Base set: rockstrom2025eatlancet
@@ -104,7 +113,7 @@ DIGESTIBILITY = {
 # their share of energy (20-50%; upper end used). Appendix 1 (eatlancet appendix,
 # Table DP1 p.24) gives a vegan EXAMPLE without ranges, inside these ranges; only the
 # tuber limit (app. p.15) and the grain-energy ceiling carry a stated health reason.
-GROUP = {"lettuce": "vegetables", "dwarf tomato": "vegetables", "soybean": "legumes",
+GROUP = {"lettuce": "vegetables", "dwarf tomato": "vegetables", "baby kale": "vegetables", "pak choi": "vegetables", "soybean": "legumes",
          "peanut (low light)": "nuts and peanuts", "peanut (high light)": "nuts and peanuts",
          "potato": "tubers", "sweet potato": "tubers", "wheat": "whole grains"}
 LIMITS = {
@@ -114,9 +123,12 @@ LIMITS = {
 }
 BASE_LIMITS = "EAT-Lancet Table 1 (flexitarian)"  # decided 2026-12-05 (option A); appendix 1 has no vegan ranges
 
-# Light-delivery factor: canopy photons / emitted photons.
-DELIVERY = {"low (Righini measured, our arithmetic)": 0.6, "nominal (BVAD Table 4-86)": 0.8}
-EFFICACY = {"3.0": 3.0, "3.7": 3.7}
+# Photons reaching the crop per joule of lamp electricity, eta x delta (umol/J).
+# 1.14: measured in a small vertical farm (zauli2024ejhs: 220 umol x 16 h x 21 d /
+#       64.7 kWh per m2 and cycle, our arithmetic; 1.17 at 63.4 kWh);
+# 1.8:  3.0 umol/J x delta 0.6 (righini2024soybean ratio, our arithmetic);
+# 2.96: 3.7 umol/J x delta 0.8 (ewert2022bvad nominal delivery).
+ETA_DELTA = {"measured (zauli2024ejhs)": 1.14, "3.0 x 0.6": 1.8, "3.7 x 0.8": 2.96}
 
 MICRO = ["vitA_RE", "vitE", "vitK", "vitC", "thiamin", "riboflavin", "niacin", "vitB6",
          "pantothenate", "folate", "calcium", "magnesium", "iron", "zinc"]
@@ -163,7 +175,7 @@ def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", u
 
     req = requirement_vector(sex, kcal, iron, zinc)
     if calcium:
-        req["calcium"] = calcium  # faowho2004vitmin Table 4.4 p.83 ("theoretical", 20-40 g animal protein): 750
+        req["calcium"] = calcium  # efsa2015calcium Table 8 p.40: PRI 950 mg/d, adults >= 25 y
     names, b, rows = [], [], []
 
     def add(name, vec, need):
@@ -243,8 +255,8 @@ def max_cover(crops, names, S, b, area_budget, limits=None, kcal_ref=2400):
     return dict(x=x, t=t, limiting=[names[i] for i in range(len(names)) if abs(ratio[i] - t) < 1e-6])
 
 
-def lamp_kwh(mol_d, eff, deliv):
-    return mol_d * 365.0 / (3.6 * eff * deliv)  # Eq. 2 with delivery factor
+def lamp_kwh(mol_d, eta_delta):
+    return mol_d * 365.0 / (3.6 * eta_delta)  # Eq. 2 with delivery factor
 
 
 def main():
@@ -269,8 +281,8 @@ def main():
                      dict(base, name="zinc moderate", sex=sex, tier=tier, zinc="zinc_moderate"),
                      dict(base, name="unlisted digestibility 85%", sex=sex, tier=tier, unl=0.85),
                      dict(base, name="protein WHO 2007 form", sex=sex, tier=tier, pform="WHO2007"),
-                     dict(base, name="calcium 750 mg", sex=sex, tier=tier, ca=750),
-                     dict(base, name="calcium 750 mg, iron 10%", sex=sex, tier=tier, ca=750, iron="iron_10")]
+                     dict(base, name="calcium 950 mg (EFSA)", sex=sex, tier=tier, ca=950),
+                     dict(base, name="calcium 950 mg, iron 10%", sex=sex, tier=tier, ca=950, iron="iron_10")]
         for tier in [3, 4]:
             for k in [2100, 2800]:
                 scen.append(dict(base, name=f"{k} kcal", sex=sex, tier=tier, kcal=k))
@@ -286,8 +298,7 @@ def main():
                 out.append({**row, "m2": "infeasible"})
                 print(f"{s['name']:<27}{s['sex']} T{s['tier']} {s['kcal']} min-{obj:<5} INFEASIBLE")
                 continue
-            kwh = {f"MWh @{e} x{d}": round(lamp_kwh(r["mol_d"], e, d) / 1000, 2)
-                   for e in EFFICACY.values() for d in DELIVERY.values()}
+            kwh = {f"MWh @{v}": round(lamp_kwh(r["mol_d"], v) / 1000, 2) for v in ETA_DELTA.values()}
             photos = sorted({crops[j]["photo"] for j in range(len(crops)) if r["x"][j] > 1e-6})
             out.append({**row, "m2": round(r["area"], 2), "mol_per_d": round(r["mol_d"], 1),
                         "photoperiods_h": "/".join(map(str, photos)), "binding": ";".join(r["binding"]), **kwh})
