@@ -1,0 +1,147 @@
+scenario,sex,tier,kcal,objective,crop,m2,g_fresh_per_day
+base,F,1,2400,area,lettuce,4.242,600.0
+base,F,1,2400,area,soybean,6.34,46.0
+base,F,1,2400,light,lettuce,4.242,600.0
+base,F,1,2400,light,soybean,6.34,46.0
+no intake limits,F,1,2400,area,lettuce,7.443,1053.0
+no intake limits,F,1,2400,light,lettuce,7.443,1053.0
+no intake limits,F,2,2400,area,lettuce,48.342,6837.0
+no intake limits,F,2,2400,light,lettuce,48.342,6837.0
+no intake limits,F,3,2400,area,lettuce,35.265,4988.0
+no intake limits,F,3,2400,area,soybean,14.005,101.0
+no intake limits,F,3,2400,light,lettuce,35.265,4988.0
+no intake limits,F,3,2400,light,soybean,14.005,101.0
+no intake limits,F,4,2400,area,lettuce,20.149,2850.0
+no intake limits,F,4,2400,area,soybean,17.006,123.0
+no intake limits,F,4,2400,area,potato,20.854,1849.0
+no intake limits,F,4,2400,light,dwarf tomato,8.087,898.0
+no intake limits,F,4,2400,light,soybean,41.226,298.0
+no intake limits,F,4,2400,light,potato,13.303,1180.0
+"calcium 750 mg, iron 10%",F,2,2400,area,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",F,2,2400,area,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",F,2,2400,area,peanut (high light),10.579,30.0
+"calcium 750 mg, iron 10%",F,2,2400,area,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",F,2,2400,area,wheat,16.031,208.0
+"calcium 750 mg, iron 10%",F,2,2400,light,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",F,2,2400,light,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",F,2,2400,light,peanut (low light),33.133,75.0
+"calcium 750 mg, iron 10%",F,2,2400,light,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",F,2,2400,light,wheat,7.104,92.0
+"calcium 750 mg, iron 10%",F,3,2400,area,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",F,3,2400,area,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",F,3,2400,area,peanut (high light),10.579,30.0
+"calcium 750 mg, iron 10%",F,3,2400,area,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",F,3,2400,area,wheat,16.031,208.0
+"calcium 750 mg, iron 10%",F,3,2400,light,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",F,3,2400,light,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",F,3,2400,light,peanut (low light),33.133,75.0
+"calcium 750 mg, iron 10%",F,3,2400,light,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",F,3,2400,light,wheat,7.104,92.0
+"calcium 750 mg, iron 10%",F,4,2400,area,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",F,4,2400,area,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",F,4,2400,area,peanut (high light),21.726,63.0
+"calcium 750 mg, iron 10%",F,4,2400,area,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",F,4,2400,area,wheat,28.221,367.0
+"calcium 750 mg, iron 10%",F,4,2400,light,lettuce,2.533,358.0
+"calcium 750 mg, iron 10%",F,4,2400,light,dwarf tomato,2.178,242.0
+"calcium 750 mg, iron 10%",F,4,2400,light,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",F,4,2400,light,peanut (low light),33.133,75.0
+"calcium 750 mg, iron 10%",F,4,2400,light,potato,1.128,100.0
+"calcium 750 mg, iron 10%",F,4,2400,light,wheat,26.61,346.0
+base,M,1,2400,area,lettuce,4.242,600.0
+base,M,1,2400,area,soybean,6.34,46.0
+base,M,1,2400,light,lettuce,4.242,600.0
+base,M,1,2400,light,soybean,6.34,46.0
+no intake limits,M,1,2400,area,lettuce,7.443,1053.0
+no intake limits,M,1,2400,light,lettuce,7.443,1053.0
+no intake limits,M,2,2400,area,lettuce,16.404,2320.0
+no intake limits,M,2,2400,area,dwarf tomato,2.482,276.0
+no intake limits,M,2,2400,area,soybean,2.153,16.0
+no intake limits,M,2,2400,area,wheat,24.938,324.0
+no intake limits,M,2,2400,light,lettuce,28.349,4010.0
+no intake limits,M,2,2400,light,soybean,19.175,139.0
+no intake limits,M,3,2400,area,lettuce,16.404,2320.0
+no intake limits,M,3,2400,area,dwarf tomato,2.482,276.0
+no intake limits,M,3,2400,area,soybean,2.153,16.0
+no intake limits,M,3,2400,area,wheat,24.938,324.0
+no intake limits,M,3,2400,light,lettuce,28.349,4010.0
+no intake limits,M,3,2400,light,soybean,19.175,139.0
+no intake limits,M,4,2400,area,lettuce,12.214,1727.0
+no intake limits,M,4,2400,area,dwarf tomato,8.03,891.0
+no intake limits,M,4,2400,area,soybean,0.365,3.0
+no intake limits,M,4,2400,area,potato,23.347,2070.0
+no intake limits,M,4,2400,area,wheat,8.808,115.0
+no intake limits,M,4,2400,light,lettuce,8.607,1217.0
+no intake limits,M,4,2400,light,dwarf tomato,10.963,1217.0
+no intake limits,M,4,2400,light,soybean,8.57,62.0
+no intake limits,M,4,2400,light,potato,25.218,2236.0
+calcium 750 mg,M,2,2400,area,lettuce,3.993,565.0
+calcium 750 mg,M,2,2400,area,dwarf tomato,0.318,35.0
+calcium 750 mg,M,2,2400,area,soybean,20.736,150.0
+calcium 750 mg,M,2,2400,area,peanut (high light),24.573,71.0
+calcium 750 mg,M,2,2400,area,sweet potato,1.658,100.0
+calcium 750 mg,M,2,2400,area,wheat,8.627,112.0
+calcium 750 mg,M,2,2400,light,lettuce,4.242,600.0
+calcium 750 mg,M,2,2400,light,soybean,20.736,150.0
+calcium 750 mg,M,2,2400,light,peanut (low light),33.133,75.0
+calcium 750 mg,M,2,2400,light,potato,0.309,27.0
+calcium 750 mg,M,2,2400,light,sweet potato,1.204,73.0
+calcium 750 mg,M,2,2400,light,wheat,8.22,107.0
+"calcium 750 mg, iron 10%",M,2,2400,area,lettuce,3.993,565.0
+"calcium 750 mg, iron 10%",M,2,2400,area,dwarf tomato,0.318,35.0
+"calcium 750 mg, iron 10%",M,2,2400,area,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",M,2,2400,area,peanut (high light),24.573,71.0
+"calcium 750 mg, iron 10%",M,2,2400,area,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",M,2,2400,area,wheat,8.627,112.0
+"calcium 750 mg, iron 10%",M,2,2400,light,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",M,2,2400,light,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",M,2,2400,light,peanut (low light),33.133,75.0
+"calcium 750 mg, iron 10%",M,2,2400,light,potato,0.309,27.0
+"calcium 750 mg, iron 10%",M,2,2400,light,sweet potato,1.204,73.0
+"calcium 750 mg, iron 10%",M,2,2400,light,wheat,8.22,107.0
+calcium 750 mg,M,3,2400,area,lettuce,3.993,565.0
+calcium 750 mg,M,3,2400,area,dwarf tomato,0.318,35.0
+calcium 750 mg,M,3,2400,area,soybean,20.736,150.0
+calcium 750 mg,M,3,2400,area,peanut (high light),24.573,71.0
+calcium 750 mg,M,3,2400,area,sweet potato,1.658,100.0
+calcium 750 mg,M,3,2400,area,wheat,8.627,112.0
+calcium 750 mg,M,3,2400,light,lettuce,4.242,600.0
+calcium 750 mg,M,3,2400,light,soybean,20.736,150.0
+calcium 750 mg,M,3,2400,light,peanut (low light),33.133,75.0
+calcium 750 mg,M,3,2400,light,potato,0.309,27.0
+calcium 750 mg,M,3,2400,light,sweet potato,1.204,73.0
+calcium 750 mg,M,3,2400,light,wheat,8.22,107.0
+"calcium 750 mg, iron 10%",M,3,2400,area,lettuce,3.993,565.0
+"calcium 750 mg, iron 10%",M,3,2400,area,dwarf tomato,0.318,35.0
+"calcium 750 mg, iron 10%",M,3,2400,area,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",M,3,2400,area,peanut (high light),24.573,71.0
+"calcium 750 mg, iron 10%",M,3,2400,area,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",M,3,2400,area,wheat,8.627,112.0
+"calcium 750 mg, iron 10%",M,3,2400,light,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",M,3,2400,light,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",M,3,2400,light,peanut (low light),33.133,75.0
+"calcium 750 mg, iron 10%",M,3,2400,light,potato,0.309,27.0
+"calcium 750 mg, iron 10%",M,3,2400,light,sweet potato,1.204,73.0
+"calcium 750 mg, iron 10%",M,3,2400,light,wheat,8.22,107.0
+calcium 750 mg,M,4,2400,area,lettuce,4.242,600.0
+calcium 750 mg,M,4,2400,area,soybean,20.736,150.0
+calcium 750 mg,M,4,2400,area,peanut (high light),21.726,63.0
+calcium 750 mg,M,4,2400,area,sweet potato,1.658,100.0
+calcium 750 mg,M,4,2400,area,wheat,28.221,367.0
+calcium 750 mg,M,4,2400,light,lettuce,2.533,358.0
+calcium 750 mg,M,4,2400,light,dwarf tomato,2.178,242.0
+calcium 750 mg,M,4,2400,light,soybean,20.736,150.0
+calcium 750 mg,M,4,2400,light,peanut (low light),33.133,75.0
+calcium 750 mg,M,4,2400,light,potato,1.128,100.0
+calcium 750 mg,M,4,2400,light,wheat,26.61,346.0
+"calcium 750 mg, iron 10%",M,4,2400,area,lettuce,4.242,600.0
+"calcium 750 mg, iron 10%",M,4,2400,area,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",M,4,2400,area,peanut (high light),21.726,63.0
+"calcium 750 mg, iron 10%",M,4,2400,area,sweet potato,1.658,100.0
+"calcium 750 mg, iron 10%",M,4,2400,area,wheat,28.221,367.0
+"calcium 750 mg, iron 10%",M,4,2400,light,lettuce,2.533,358.0
+"calcium 750 mg, iron 10%",M,4,2400,light,dwarf tomato,2.178,242.0
+"calcium 750 mg, iron 10%",M,4,2400,light,soybean,20.736,150.0
+"calcium 750 mg, iron 10%",M,4,2400,light,peanut (low light),33.133,75.0
+"calcium 750 mg, iron 10%",M,4,2400,light,potato,1.128,100.0
+"calcium 750 mg, iron 10%",M,4,2400,light,wheat,26.61,346.0

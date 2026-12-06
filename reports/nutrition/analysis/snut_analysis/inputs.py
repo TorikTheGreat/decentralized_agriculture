@@ -113,10 +113,11 @@ EXCLUDED = {
 }
 # Upper limits stated in faowho2004vitmin (adult), used only in the 'UL' scenario:
 UL = {"vitC": 1000, "calcium": 3000, "zinc": 45, "magnesium": 350}
-# NOTE Mg: Sec 11.6 p.225 first says "Magnesium from dietary sources is relatively
-# innocuous", then suggests 350 mg/day "from foods and drinking water" as tolerable.
-# Applying it to food Mg is a literal reading the same passage undercuts; reported as a
-# sensitivity only.
+# NOTE Mg: faowho2004vitmin Sec 11.6 p.225 gives 350 mg/day "from foods and drinking
+# water", citing IOM 1997. The original (IOM 1997, Table S-6 note b p.20; ch. 6 pp.244,
+# 246; ch. 9 p.317) sets the 350 mg UL for pharmacological agents ONLY, excluding food and
+# water. So the Mg UL must not constrain food Mg; the "with ULs" scenario of a2 is kept
+# only for the record (SN3-C27).
 # Mg 350 mg/day "from foods and drinking water" (p.225); vit C 1 g (p.139);
 # Ca 3 g (p.74); Zn 45 mg adult man (p.241).
 

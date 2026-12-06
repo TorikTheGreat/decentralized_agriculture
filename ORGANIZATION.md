@@ -9,6 +9,7 @@ This repository holds the project's written work: the whitepaper that states the
 | `whitepaper/` | The vision paper (LaTeX). `main.tex` lists the chapters it compiles; chapters live in `whitepaper/chapters/<topic>/`. |
 | `reports/<topic>/` | One folder per technical report. Each holds its LaTeX source and an `analysis/` folder with the code and data provenance needed to reproduce every number it reports. First report: `reports/nutrition/`. |
 | `bibliography/references.bib` | The single bibliography shared by the whitepaper and all reports. Add entries here, never to a per-document copy. |
+| `BACKLOG.md` | Agreed work not yet done, in planned order. |
 | `tools/` | Tooling for research and verification (e.g. PDF text extraction). |
 | `.claude/commands/` | Written procedures for verifying and expanding sections, used with Claude Code. |
 | `deprecated/` | Superseded material kept for reference. Nothing here is maintained. |

@@ -16,6 +16,8 @@ From the repository root, with the root `.venv` (install `requirements.txt` and 
 .venv/bin/python reports/nutrition/analysis/snut_analysis/a6_cbs_yields.py        # Dutch greenhouse yields from CBS table 37738, converted to kcal/m2/yr and m2/person (USDA)
 .venv/bin/python reports/nutrition/analysis/snut_analysis/a7_sunlight_ceiling.py   # sunlight-limited potato yield under glass (4 cases); monthly PAR under glass -> results_a7_monthly_par.csv
 .venv/bin/python reports/nutrition/analysis/snut_analysis/a3_verify.py           # independent re-computation; exit 1 on failure
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a8_example.py          # worked example: min area / lamp light per tier and max-min coverage (results_a8_*.csv)
+.venv/bin/python reports/nutrition/analysis/snut_analysis/a8_verify.py           # independent check of a8 solutions; exit 1 on failure
 ```
 
 The scripts need `../food_data.duckdb` (built by `../build_db.py`), `../playground/results_caloric_yield.csv` and `scipy`.

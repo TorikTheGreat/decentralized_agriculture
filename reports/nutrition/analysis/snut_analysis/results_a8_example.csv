@@ -1,0 +1,121 @@
+scenario,sex,tier,kcal,objective,m2,mol_per_d,photoperiods_h,binding,MWh @3.0 x0.6,MWh @3.0 x0.8,MWh @3.7 x0.6,MWh @3.7 x0.8
+base,F,1,2400,area,10.58,211.7,13/16,folate,11.93,8.94,9.67,7.25
+base,F,1,2400,light,10.58,211.7,13/16,folate,11.93,8.94,9.67,7.25
+no intake limits,F,1,2400,area,7.44,125.0,16,folate,7.04,5.28,5.71,4.28
+no intake limits,F,1,2400,light,7.44,125.0,16,folate,7.04,5.28,5.71,4.28
+base,F,2,2400,area,infeasible,,,,,,,
+base,F,2,2400,light,infeasible,,,,,,,
+no intake limits,F,2,2400,area,48.34,812.1,16,iron,45.75,34.31,37.09,27.82
+no intake limits,F,2,2400,light,48.34,812.1,16,iron,45.75,34.31,37.09,27.82
+base,F,3,2400,area,infeasible,,,,,,,
+base,F,3,2400,light,infeasible,,,,,,,
+no intake limits,F,3,2400,area,49.27,902.7,13/16,iron;kcal,50.85,38.13,41.23,30.92
+no intake limits,F,3,2400,light,49.27,902.7,13/16,iron;kcal,50.85,38.13,41.23,30.92
+base,F,4,2400,area,infeasible,,,,,,,
+base,F,4,2400,light,infeasible,,,,,,,
+no intake limits,F,4,2400,area,58.01,1595.2,12/13/16,vitE;iron;kcal,89.85,67.39,72.86,54.64
+no intake limits,F,4,2400,light,62.62,1591.1,12/13/16,vitE;iron;kcal,89.62,67.21,72.66,54.5
+iron 10%,F,2,2400,area,infeasible,,,,,,,
+iron 10%,F,2,2400,light,infeasible,,,,,,,
+zinc moderate,F,2,2400,area,infeasible,,,,,,,
+zinc moderate,F,2,2400,light,infeasible,,,,,,,
+unlisted digestibility 85%,F,2,2400,area,infeasible,,,,,,,
+unlisted digestibility 85%,F,2,2400,light,infeasible,,,,,,,
+protein WHO 2007 form,F,2,2400,area,infeasible,,,,,,,
+protein WHO 2007 form,F,2,2400,light,infeasible,,,,,,,
+calcium 750 mg,F,2,2400,area,infeasible,,,,,,,
+calcium 750 mg,F,2,2400,light,infeasible,,,,,,,
+"calcium 750 mg, iron 10%",F,2,2400,area,53.25,2004.8,12/13/14/16/20,vitE;calcium,112.92,84.69,91.56,68.67
+"calcium 750 mg, iron 10%",F,2,2400,light,66.87,1587.8,12/13/14/16/20,pantothenate,89.43,67.08,72.51,54.39
+iron 10%,F,3,2400,area,infeasible,,,,,,,
+iron 10%,F,3,2400,light,infeasible,,,,,,,
+zinc moderate,F,3,2400,area,infeasible,,,,,,,
+zinc moderate,F,3,2400,light,infeasible,,,,,,,
+unlisted digestibility 85%,F,3,2400,area,infeasible,,,,,,,
+unlisted digestibility 85%,F,3,2400,light,infeasible,,,,,,,
+protein WHO 2007 form,F,3,2400,area,infeasible,,,,,,,
+protein WHO 2007 form,F,3,2400,light,infeasible,,,,,,,
+calcium 750 mg,F,3,2400,area,infeasible,,,,,,,
+calcium 750 mg,F,3,2400,light,infeasible,,,,,,,
+"calcium 750 mg, iron 10%",F,3,2400,area,53.25,2004.8,12/13/14/16/20,vitE;calcium,112.92,84.69,91.56,68.67
+"calcium 750 mg, iron 10%",F,3,2400,light,66.87,1587.8,12/13/14/16/20,pantothenate,89.43,67.08,72.51,54.39
+iron 10%,F,4,2400,area,infeasible,,,,,,,
+iron 10%,F,4,2400,light,infeasible,,,,,,,
+zinc moderate,F,4,2400,area,infeasible,,,,,,,
+zinc moderate,F,4,2400,light,infeasible,,,,,,,
+unlisted digestibility 85%,F,4,2400,area,infeasible,,,,,,,
+unlisted digestibility 85%,F,4,2400,light,infeasible,,,,,,,
+protein WHO 2007 form,F,4,2400,area,infeasible,,,,,,,
+protein WHO 2007 form,F,4,2400,light,infeasible,,,,,,,
+calcium 750 mg,F,4,2400,area,infeasible,,,,,,,
+calcium 750 mg,F,4,2400,light,infeasible,,,,,,,
+"calcium 750 mg, iron 10%",F,4,2400,area,76.58,3158.6,12/13/14/16/20,kcal,177.92,133.44,144.26,108.19
+"calcium 750 mg, iron 10%",F,4,2400,light,86.32,2864.7,12/13/16/20,calcium;kcal,161.36,121.02,130.83,98.12
+2100 kcal,F,3,2100,area,infeasible,,,,,,,
+2100 kcal,F,3,2100,light,infeasible,,,,,,,
+2800 kcal,F,3,2800,area,infeasible,,,,,,,
+2800 kcal,F,3,2800,light,infeasible,,,,,,,
+2100 kcal,F,4,2100,area,infeasible,,,,,,,
+2100 kcal,F,4,2100,light,infeasible,,,,,,,
+2800 kcal,F,4,2800,area,infeasible,,,,,,,
+2800 kcal,F,4,2800,light,infeasible,,,,,,,
+base,M,1,2400,area,10.58,211.7,13/16,folate,11.93,8.94,9.67,7.25
+base,M,1,2400,light,10.58,211.7,13/16,folate,11.93,8.94,9.67,7.25
+no intake limits,M,1,2400,area,7.44,125.0,16,folate,7.04,5.28,5.71,4.28
+no intake limits,M,1,2400,light,7.44,125.0,16,folate,7.04,5.28,5.71,4.28
+base,M,2,2400,area,infeasible,,,,,,,
+base,M,2,2400,light,infeasible,,,,,,,
+no intake limits,M,2,2400,area,45.98,2029.9,13/16/20,vitE;calcium;zinc;dig_Lys,114.34,85.75,92.71,69.53
+no intake limits,M,2,2400,light,47.52,901.0,13/16,vitE;zinc,50.75,38.06,41.15,30.86
+base,M,3,2400,area,infeasible,,,,,,,
+base,M,3,2400,light,infeasible,,,,,,,
+no intake limits,M,3,2400,area,45.98,2029.9,13/16/20,vitE;calcium;zinc;dig_Lys,114.34,85.75,92.71,69.53
+no intake limits,M,3,2400,light,47.52,901.0,13/16,vitE;zinc,50.75,38.06,41.15,30.86
+base,M,4,2400,area,infeasible,,,,,,,
+base,M,4,2400,light,infeasible,,,,,,,
+no intake limits,M,4,2400,area,52.76,1904.3,12/13/16/20,vitE;calcium;zinc;dig_Leu;kcal,107.26,80.45,86.97,65.23
+no intake limits,M,4,2400,light,53.36,1556.5,12/13/16,vitE;calcium;zinc;kcal,87.67,65.75,71.09,53.31
+iron 10%,M,2,2400,area,infeasible,,,,,,,
+iron 10%,M,2,2400,light,infeasible,,,,,,,
+zinc moderate,M,2,2400,area,infeasible,,,,,,,
+zinc moderate,M,2,2400,light,infeasible,,,,,,,
+unlisted digestibility 85%,M,2,2400,area,infeasible,,,,,,,
+unlisted digestibility 85%,M,2,2400,light,infeasible,,,,,,,
+protein WHO 2007 form,M,2,2400,area,infeasible,,,,,,,
+protein WHO 2007 form,M,2,2400,light,infeasible,,,,,,,
+calcium 750 mg,M,2,2400,area,59.91,1932.3,12/13/14/16/20,vitE;calcium;zinc,108.84,81.63,88.25,66.19
+calcium 750 mg,M,2,2400,light,67.84,1653.6,12/13/14/16/20,pantothenate;zinc,93.14,69.86,75.52,56.64
+"calcium 750 mg, iron 10%",M,2,2400,area,59.91,1932.3,12/13/14/16/20,vitE;calcium;zinc,108.84,81.63,88.25,66.19
+"calcium 750 mg, iron 10%",M,2,2400,light,67.84,1653.6,12/13/14/16/20,pantothenate;zinc,93.14,69.86,75.52,56.64
+iron 10%,M,3,2400,area,infeasible,,,,,,,
+iron 10%,M,3,2400,light,infeasible,,,,,,,
+zinc moderate,M,3,2400,area,infeasible,,,,,,,
+zinc moderate,M,3,2400,light,infeasible,,,,,,,
+unlisted digestibility 85%,M,3,2400,area,infeasible,,,,,,,
+unlisted digestibility 85%,M,3,2400,light,infeasible,,,,,,,
+protein WHO 2007 form,M,3,2400,area,infeasible,,,,,,,
+protein WHO 2007 form,M,3,2400,light,infeasible,,,,,,,
+calcium 750 mg,M,3,2400,area,59.91,1932.3,12/13/14/16/20,vitE;calcium;zinc,108.84,81.63,88.25,66.19
+calcium 750 mg,M,3,2400,light,67.84,1653.6,12/13/14/16/20,pantothenate;zinc,93.14,69.86,75.52,56.64
+"calcium 750 mg, iron 10%",M,3,2400,area,59.91,1932.3,12/13/14/16/20,vitE;calcium;zinc,108.84,81.63,88.25,66.19
+"calcium 750 mg, iron 10%",M,3,2400,light,67.84,1653.6,12/13/14/16/20,pantothenate;zinc,93.14,69.86,75.52,56.64
+iron 10%,M,4,2400,area,infeasible,,,,,,,
+iron 10%,M,4,2400,light,infeasible,,,,,,,
+zinc moderate,M,4,2400,area,infeasible,,,,,,,
+zinc moderate,M,4,2400,light,infeasible,,,,,,,
+unlisted digestibility 85%,M,4,2400,area,infeasible,,,,,,,
+unlisted digestibility 85%,M,4,2400,light,infeasible,,,,,,,
+protein WHO 2007 form,M,4,2400,area,infeasible,,,,,,,
+protein WHO 2007 form,M,4,2400,light,infeasible,,,,,,,
+calcium 750 mg,M,4,2400,area,76.58,3158.6,12/13/14/16/20,kcal,177.92,133.44,144.26,108.19
+calcium 750 mg,M,4,2400,light,86.32,2864.7,12/13/16/20,calcium;kcal,161.36,121.02,130.83,98.12
+"calcium 750 mg, iron 10%",M,4,2400,area,76.58,3158.6,12/13/14/16/20,kcal,177.92,133.44,144.26,108.19
+"calcium 750 mg, iron 10%",M,4,2400,light,86.32,2864.7,12/13/16/20,calcium;kcal,161.36,121.02,130.83,98.12
+2100 kcal,M,3,2100,area,infeasible,,,,,,,
+2100 kcal,M,3,2100,light,infeasible,,,,,,,
+2800 kcal,M,3,2800,area,infeasible,,,,,,,
+2800 kcal,M,3,2800,light,infeasible,,,,,,,
+2100 kcal,M,4,2100,area,infeasible,,,,,,,
+2100 kcal,M,4,2100,light,infeasible,,,,,,,
+2800 kcal,M,4,2800,area,infeasible,,,,,,,
+2800 kcal,M,4,2800,light,infeasible,,,,,,,
