@@ -265,7 +265,7 @@ _RT = None
 
 
 def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", unlisted=None, calcium=None,
-             folate_factor=1.0, cooking="base", copper=None, weight_scale=True):
+             folate_factor=1.0, cooking="base", copper=None, weight_scale=True, drop=()):
     """Return (names, supply matrix per m2 per year, requirement per year).
     protein_form "FAO2013": total protein >= R and digestible AA_j >= pattern_j R (DIAAS rule);
     "WHO2007": digestible protein >= R and digestible AA_j >= pattern_j R (PD-CAAS rule:
@@ -303,6 +303,7 @@ def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", u
         names.append(name); rows.append(vec); b.append(need)
 
     targets = TIER1 if tier == 1 else MICRO + list(EXTRA_REQ)
+    targets = [n for n in targets if n not in drop]  # e.g. iron not targeted: report the supply instead (2026-12-20)
     for n in targets:
         vec = [0.0 if n in c.get("zero", ()) else
                c["kg_m2_yr"] * (vitA_RE(c["p"], vitA) if n == "vitA_RE" else c["p"][n]) * kept(c, n)
@@ -422,7 +423,7 @@ def main():
               f"  water {c['water']:.0f}%  AA missing: {c['aa_missing'] or '-'}")
 
     base = dict(cook="base", cu=None, iron="iron_5", zinc="zinc_low", limits=BASE_LIMITS, pform="FAO2013", unl=None, ca=None,
-                fol=1.0, va=vitA, ws=True)
+                fol=1.0, va=vitA, ws=True, drop=())
     scen = []
     for pal in I.PAL:
      for sex in ["F", "M"]:
@@ -430,7 +431,8 @@ def main():
              scen.append(dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="base", sex=sex, tier=tier))
              scen.append(dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="no intake limits", sex=sex, tier=tier, limits="none"))
          for tier in [2, 3, 4]:
-             scen += [dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="iron 10%", sex=sex, tier=tier, iron="iron_10"),
+             scen += [dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="iron not targeted (supply reported)", sex=sex, tier=tier, drop=("iron",)),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="iron 10%", sex=sex, tier=tier, iron="iron_10"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc moderate", sex=sex, tier=tier, zinc="zinc_moderate"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="unlisted digestibility 85%", sex=sex, tier=tier, unl=0.85),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="protein WHO 2007 form", sex=sex, tier=tier, pform="WHO2007"),
@@ -468,7 +470,7 @@ def main():
     out, mix = [], []
     for s in scen:
         names, S, b = rows_for(crops, s["sex"], s["tier"], s["kcal"], s["iron"], s["zinc"], s["va"],
-                               s["pform"], s["unl"], s["ca"], s["fol"], s["cook"], s["cu"], s["ws"])
+                               s["pform"], s["unl"], s["ca"], s["fol"], s["cook"], s["cu"], s["ws"], s["drop"])
         for obj in ["area", "light"]:
             lim = LIMITS[s["limits"]]
             if s.get("fem_eq"):  # woman's iron-rich food limits equal to the man's (rockstrom2025eatlancetapp p.29)
@@ -488,9 +490,9 @@ def main():
             if s["cook"] == "soy short boil":
                 codes["soybean"] = SOY_SHORT_BOIL
             sup = {n: round(sum(r["x"][j] * c["kg_m2_yr"] * c["p"][n] * retention(_RT, codes.get(c["crop"]), n)
-                                for j, c in enumerate(crops)) / 365.0, 2) for n in ("manganese", "phosphorus")}
+                                for j, c in enumerate(crops)) / 365.0, 2) for n in ("manganese", "phosphorus", "iron")}
             out.append({**row, "m2": round(r["area"], 2), "mol_per_d": round(r["mol_d"], 1),
-                        "manganese_mg_d": sup["manganese"], "phosphorus_mg_d": sup["phosphorus"],
+                        "manganese_mg_d": sup["manganese"], "phosphorus_mg_d": sup["phosphorus"], "iron_mg_d": sup["iron"],
                         "photoperiods_h": "/".join(map(str, photos)), "binding": ";".join(r["binding"]), **kwh})
             for j, c in enumerate(crops):
                 if r["x"][j] > 1e-6:

@@ -12,6 +12,17 @@ no intake limits,1.55,F,3,2098,light,baby kale,19.009,3675.0
 no intake limits,1.55,F,4,2098,area,potato,15.102,1339.0
 no intake limits,1.55,F,4,2098,area,baby kale,15.766,3048.0
 no intake limits,1.55,F,4,2098,light,baby kale,31.005,5994.0
+iron not targeted (supply reported),1.55,F,2,2098,area,soybean,5.723,41.0
+iron not targeted (supply reported),1.55,F,2,2098,area,sweet potato,1.448,87.0
+iron not targeted (supply reported),1.55,F,2,2098,area,baby kale,2.313,447.0
+iron not targeted (supply reported),1.55,F,2,2098,area,spinach (high light),1.406,77.0
+iron not targeted (supply reported),1.55,F,2,2098,area,wheat,18.284,238.0
+iron not targeted (supply reported),1.55,F,2,2098,light,soybean,18.126,131.0
+iron not targeted (supply reported),1.55,F,2,2098,light,peanut (low light),28.963,66.0
+iron not targeted (supply reported),1.55,F,2,2098,light,potato,0.069,6.0
+iron not targeted (supply reported),1.55,F,2,2098,light,sweet potato,1.348,81.0
+iron not targeted (supply reported),1.55,F,2,2098,light,baby kale,2.713,525.0
+iron not targeted (supply reported),1.55,F,2,2098,light,wheat,1.552,20.0
 iron 10%,1.55,F,2,2098,area,soybean,16.629,120.0
 iron 10%,1.55,F,2,2098,area,sweet potato,1.45,87.0
 iron 10%,1.55,F,2,2098,area,baby kale,2.316,448.0
@@ -56,6 +67,17 @@ iron 10%,1.55,F,2,2098,light,wheat,3.056,40.0
 "protein WHO 2007 form, iron 10%",1.55,F,2,2098,light,baby kale,2.344,453.0
 "protein WHO 2007 form, iron 10%",1.55,F,2,2098,light,spinach (low light),1.843,71.0
 "protein WHO 2007 form, iron 10%",1.55,F,2,2098,light,wheat,3.056,40.0
+iron not targeted (supply reported),1.55,F,3,2098,area,soybean,5.723,41.0
+iron not targeted (supply reported),1.55,F,3,2098,area,sweet potato,1.448,87.0
+iron not targeted (supply reported),1.55,F,3,2098,area,baby kale,2.313,447.0
+iron not targeted (supply reported),1.55,F,3,2098,area,spinach (high light),1.406,77.0
+iron not targeted (supply reported),1.55,F,3,2098,area,wheat,18.284,238.0
+iron not targeted (supply reported),1.55,F,3,2098,light,soybean,18.126,131.0
+iron not targeted (supply reported),1.55,F,3,2098,light,peanut (low light),28.963,66.0
+iron not targeted (supply reported),1.55,F,3,2098,light,potato,0.069,6.0
+iron not targeted (supply reported),1.55,F,3,2098,light,sweet potato,1.348,81.0
+iron not targeted (supply reported),1.55,F,3,2098,light,baby kale,2.713,525.0
+iron not targeted (supply reported),1.55,F,3,2098,light,wheat,1.552,20.0
 iron 10%,1.55,F,3,2098,area,soybean,16.629,120.0
 iron 10%,1.55,F,3,2098,area,sweet potato,1.45,87.0
 iron 10%,1.55,F,3,2098,area,baby kale,2.316,448.0
@@ -100,6 +122,16 @@ iron 10%,1.55,F,3,2098,light,wheat,3.056,40.0
 "protein WHO 2007 form, iron 10%",1.55,F,3,2098,light,baby kale,2.344,453.0
 "protein WHO 2007 form, iron 10%",1.55,F,3,2098,light,spinach (low light),1.843,71.0
 "protein WHO 2007 form, iron 10%",1.55,F,3,2098,light,wheat,3.056,40.0
+iron not targeted (supply reported),1.55,F,4,2098,area,soybean,18.126,131.0
+iron not targeted (supply reported),1.55,F,4,2098,area,peanut (high light),12.572,36.0
+iron not targeted (supply reported),1.55,F,4,2098,area,sweet potato,1.45,87.0
+iron not targeted (supply reported),1.55,F,4,2098,area,baby kale,2.713,525.0
+iron not targeted (supply reported),1.55,F,4,2098,area,wheat,24.67,321.0
+iron not targeted (supply reported),1.55,F,4,2098,light,soybean,18.126,131.0
+iron not targeted (supply reported),1.55,F,4,2098,light,peanut (low light),28.963,66.0
+iron not targeted (supply reported),1.55,F,4,2098,light,potato,0.986,87.0
+iron not targeted (supply reported),1.55,F,4,2098,light,baby kale,2.713,525.0
+iron not targeted (supply reported),1.55,F,4,2098,light,wheat,20.944,272.0
 iron 10%,1.55,F,4,2098,area,soybean,18.126,131.0
 iron 10%,1.55,F,4,2098,area,peanut (high light),12.572,36.0
 iron 10%,1.55,F,4,2098,area,sweet potato,1.45,87.0
@@ -632,6 +664,15 @@ base,1.55,M,4,2662,light,wheat,26.574,346.0
 no intake limits,1.55,M,4,2662,area,potato,24.393,2163.0
 no intake limits,1.55,M,4,2662,area,baby kale,14.726,2847.0
 no intake limits,1.55,M,4,2662,light,baby kale,39.34,7606.0
+iron not targeted (supply reported),1.55,M,2,2662,area,soybean,4.626,33.0
+iron not targeted (supply reported),1.55,M,2,2662,area,baby kale,2.95,570.0
+iron not targeted (supply reported),1.55,M,2,2662,area,spinach (high light),1.731,95.0
+iron not targeted (supply reported),1.55,M,2,2662,area,wheat,30.61,398.0
+iron not targeted (supply reported),1.55,M,2,2662,light,soybean,22.999,166.0
+iron not targeted (supply reported),1.55,M,2,2662,light,potato,1.251,111.0
+iron not targeted (supply reported),1.55,M,2,2662,light,baby kale,2.203,426.0
+iron not targeted (supply reported),1.55,M,2,2662,light,spinach (low light),6.197,240.0
+iron not targeted (supply reported),1.55,M,2,2662,light,wheat,13.074,170.0
 iron 10%,1.55,M,2,2662,area,soybean,4.626,33.0
 iron 10%,1.55,M,2,2662,area,baby kale,2.95,570.0
 iron 10%,1.55,M,2,2662,area,spinach (high light),1.731,95.0
@@ -705,6 +746,15 @@ calcium 950 mg (EFSA),1.55,M,2,2662,light,wheat,13.074,170.0
 "protein WHO 2007 form, iron 10%",1.55,M,2,2662,light,baby kale,2.203,426.0
 "protein WHO 2007 form, iron 10%",1.55,M,2,2662,light,spinach (low light),6.197,240.0
 "protein WHO 2007 form, iron 10%",1.55,M,2,2662,light,wheat,13.074,170.0
+iron not targeted (supply reported),1.55,M,3,2662,area,soybean,4.626,33.0
+iron not targeted (supply reported),1.55,M,3,2662,area,baby kale,2.95,570.0
+iron not targeted (supply reported),1.55,M,3,2662,area,spinach (high light),1.731,95.0
+iron not targeted (supply reported),1.55,M,3,2662,area,wheat,30.61,398.0
+iron not targeted (supply reported),1.55,M,3,2662,light,soybean,22.999,166.0
+iron not targeted (supply reported),1.55,M,3,2662,light,potato,1.251,111.0
+iron not targeted (supply reported),1.55,M,3,2662,light,baby kale,2.203,426.0
+iron not targeted (supply reported),1.55,M,3,2662,light,spinach (low light),6.197,240.0
+iron not targeted (supply reported),1.55,M,3,2662,light,wheat,13.074,170.0
 iron 10%,1.55,M,3,2662,area,soybean,4.626,33.0
 iron 10%,1.55,M,3,2662,area,baby kale,2.95,570.0
 iron 10%,1.55,M,3,2662,area,spinach (high light),1.731,95.0
@@ -780,6 +830,16 @@ calcium 950 mg (EFSA),1.55,M,3,2662,light,wheat,13.074,170.0
 "protein WHO 2007 form, iron 10%",1.55,M,3,2662,light,baby kale,2.203,426.0
 "protein WHO 2007 form, iron 10%",1.55,M,3,2662,light,spinach (low light),6.197,240.0
 "protein WHO 2007 form, iron 10%",1.55,M,3,2662,light,wheat,13.074,170.0
+iron not targeted (supply reported),1.55,M,4,2662,area,soybean,22.999,166.0
+iron not targeted (supply reported),1.55,M,4,2662,area,peanut (high light),15.952,46.0
+iron not targeted (supply reported),1.55,M,4,2662,area,sweet potato,1.839,111.0
+iron not targeted (supply reported),1.55,M,4,2662,area,baby kale,3.442,666.0
+iron not targeted (supply reported),1.55,M,4,2662,area,wheat,31.302,407.0
+iron not targeted (supply reported),1.55,M,4,2662,light,soybean,22.999,166.0
+iron not targeted (supply reported),1.55,M,4,2662,light,peanut (low light),36.749,83.0
+iron not targeted (supply reported),1.55,M,4,2662,light,potato,1.251,111.0
+iron not targeted (supply reported),1.55,M,4,2662,light,baby kale,3.442,666.0
+iron not targeted (supply reported),1.55,M,4,2662,light,wheat,26.574,346.0
 iron 10%,1.55,M,4,2662,area,soybean,22.999,166.0
 iron 10%,1.55,M,4,2662,area,peanut (high light),15.952,46.0
 iron 10%,1.55,M,4,2662,area,sweet potato,1.839,111.0
@@ -1600,6 +1660,16 @@ no intake limits,1.75,F,3,2369,light,baby kale,19.009,3675.0
 no intake limits,1.75,F,4,2369,area,potato,17.053,1512.0
 no intake limits,1.75,F,4,2369,area,baby kale,17.803,3442.0
 no intake limits,1.75,F,4,2369,light,baby kale,35.01,6769.0
+iron not targeted (supply reported),1.75,F,2,2369,area,soybean,5.336,39.0
+iron not targeted (supply reported),1.75,F,2,2369,area,sweet potato,0.832,50.0
+iron not targeted (supply reported),1.75,F,2,2369,area,baby kale,2.786,539.0
+iron not targeted (supply reported),1.75,F,2,2369,area,spinach (high light),0.976,54.0
+iron not targeted (supply reported),1.75,F,2,2369,area,wheat,18.257,237.0
+iron not targeted (supply reported),1.75,F,2,2369,light,soybean,20.468,148.0
+iron not targeted (supply reported),1.75,F,2,2369,light,peanut (low light),22.674,51.0
+iron not targeted (supply reported),1.75,F,2,2369,light,potato,0.139,12.0
+iron not targeted (supply reported),1.75,F,2,2369,light,sweet potato,1.433,86.0
+iron not targeted (supply reported),1.75,F,2,2369,light,baby kale,3.063,592.0
 iron 10%,1.75,F,2,2369,area,soybean,16.835,122.0
 iron 10%,1.75,F,2,2369,area,sweet potato,1.637,99.0
 iron 10%,1.75,F,2,2369,area,baby kale,2.702,522.0
@@ -1640,6 +1710,16 @@ iron 10%,1.75,F,2,2369,light,baby kale,3.063,592.0
 "protein WHO 2007 form, iron 10%",1.75,F,2,2369,light,potato,0.139,12.0
 "protein WHO 2007 form, iron 10%",1.75,F,2,2369,light,sweet potato,1.433,86.0
 "protein WHO 2007 form, iron 10%",1.75,F,2,2369,light,baby kale,3.063,592.0
+iron not targeted (supply reported),1.75,F,3,2369,area,soybean,5.336,39.0
+iron not targeted (supply reported),1.75,F,3,2369,area,sweet potato,0.832,50.0
+iron not targeted (supply reported),1.75,F,3,2369,area,baby kale,2.786,539.0
+iron not targeted (supply reported),1.75,F,3,2369,area,spinach (high light),0.976,54.0
+iron not targeted (supply reported),1.75,F,3,2369,area,wheat,18.257,237.0
+iron not targeted (supply reported),1.75,F,3,2369,light,soybean,20.468,148.0
+iron not targeted (supply reported),1.75,F,3,2369,light,peanut (low light),22.674,51.0
+iron not targeted (supply reported),1.75,F,3,2369,light,potato,0.139,12.0
+iron not targeted (supply reported),1.75,F,3,2369,light,sweet potato,1.433,86.0
+iron not targeted (supply reported),1.75,F,3,2369,light,baby kale,3.063,592.0
 iron 10%,1.75,F,3,2369,area,soybean,16.835,122.0
 iron 10%,1.75,F,3,2369,area,sweet potato,1.637,99.0
 iron 10%,1.75,F,3,2369,area,baby kale,2.702,522.0
@@ -1680,6 +1760,16 @@ iron 10%,1.75,F,3,2369,light,baby kale,3.063,592.0
 "protein WHO 2007 form, iron 10%",1.75,F,3,2369,light,potato,0.139,12.0
 "protein WHO 2007 form, iron 10%",1.75,F,3,2369,light,sweet potato,1.433,86.0
 "protein WHO 2007 form, iron 10%",1.75,F,3,2369,light,baby kale,3.063,592.0
+iron not targeted (supply reported),1.75,F,4,2369,area,soybean,20.468,148.0
+iron not targeted (supply reported),1.75,F,4,2369,area,peanut (high light),14.196,41.0
+iron not targeted (supply reported),1.75,F,4,2369,area,sweet potato,1.637,99.0
+iron not targeted (supply reported),1.75,F,4,2369,area,baby kale,3.063,592.0
+iron not targeted (supply reported),1.75,F,4,2369,area,wheat,27.857,362.0
+iron not targeted (supply reported),1.75,F,4,2369,light,soybean,20.468,148.0
+iron not targeted (supply reported),1.75,F,4,2369,light,peanut (low light),32.705,74.0
+iron not targeted (supply reported),1.75,F,4,2369,light,potato,1.113,99.0
+iron not targeted (supply reported),1.75,F,4,2369,light,baby kale,3.063,592.0
+iron not targeted (supply reported),1.75,F,4,2369,light,wheat,23.649,308.0
 iron 10%,1.75,F,4,2369,area,soybean,20.468,148.0
 iron 10%,1.75,F,4,2369,area,peanut (high light),14.196,41.0
 iron 10%,1.75,F,4,2369,area,sweet potato,1.637,99.0
@@ -2194,6 +2284,15 @@ base,1.75,M,4,3006,light,wheat,30.008,390.0
 no intake limits,1.75,M,4,3006,area,potato,27.545,2443.0
 no intake limits,1.75,M,4,3006,area,baby kale,16.629,3215.0
 no intake limits,1.75,M,4,3006,light,baby kale,44.424,8589.0
+iron not targeted (supply reported),1.75,M,2,3006,area,soybean,5.696,41.0
+iron not targeted (supply reported),1.75,M,2,3006,area,baby kale,3.546,685.0
+iron not targeted (supply reported),1.75,M,2,3006,area,spinach (high light),1.202,66.0
+iron not targeted (supply reported),1.75,M,2,3006,area,wheat,28.822,375.0
+iron not targeted (supply reported),1.75,M,2,3006,light,soybean,25.971,188.0
+iron not targeted (supply reported),1.75,M,2,3006,light,potato,1.412,125.0
+iron not targeted (supply reported),1.75,M,2,3006,light,baby kale,2.54,491.0
+iron not targeted (supply reported),1.75,M,2,3006,light,spinach (low light),6.735,260.0
+iron not targeted (supply reported),1.75,M,2,3006,light,wheat,9.305,121.0
 iron 10%,1.75,M,2,3006,area,soybean,5.696,41.0
 iron 10%,1.75,M,2,3006,area,baby kale,3.546,685.0
 iron 10%,1.75,M,2,3006,area,spinach (high light),1.202,66.0
@@ -2269,6 +2368,15 @@ calcium 950 mg (EFSA),1.75,M,2,3006,light,wheat,9.305,121.0
 "protein WHO 2007 form, iron 10%",1.75,M,2,3006,light,baby kale,2.54,491.0
 "protein WHO 2007 form, iron 10%",1.75,M,2,3006,light,spinach (low light),6.735,260.0
 "protein WHO 2007 form, iron 10%",1.75,M,2,3006,light,wheat,9.305,121.0
+iron not targeted (supply reported),1.75,M,3,3006,area,soybean,5.696,41.0
+iron not targeted (supply reported),1.75,M,3,3006,area,baby kale,3.546,685.0
+iron not targeted (supply reported),1.75,M,3,3006,area,spinach (high light),1.202,66.0
+iron not targeted (supply reported),1.75,M,3,3006,area,wheat,28.822,375.0
+iron not targeted (supply reported),1.75,M,3,3006,light,soybean,25.971,188.0
+iron not targeted (supply reported),1.75,M,3,3006,light,potato,1.412,125.0
+iron not targeted (supply reported),1.75,M,3,3006,light,baby kale,2.54,491.0
+iron not targeted (supply reported),1.75,M,3,3006,light,spinach (low light),6.735,260.0
+iron not targeted (supply reported),1.75,M,3,3006,light,wheat,9.305,121.0
 iron 10%,1.75,M,3,3006,area,soybean,5.696,41.0
 iron 10%,1.75,M,3,3006,area,baby kale,3.546,685.0
 iron 10%,1.75,M,3,3006,area,spinach (high light),1.202,66.0
@@ -2341,6 +2449,16 @@ calcium 950 mg (EFSA),1.75,M,3,3006,light,wheat,9.305,121.0
 "protein WHO 2007 form, iron 10%",1.75,M,3,3006,light,baby kale,2.54,491.0
 "protein WHO 2007 form, iron 10%",1.75,M,3,3006,light,spinach (low light),6.735,260.0
 "protein WHO 2007 form, iron 10%",1.75,M,3,3006,light,wheat,9.305,121.0
+iron not targeted (supply reported),1.75,M,4,3006,area,soybean,25.971,188.0
+iron not targeted (supply reported),1.75,M,4,3006,area,peanut (high light),18.013,52.0
+iron not targeted (supply reported),1.75,M,4,3006,area,sweet potato,2.077,125.0
+iron not targeted (supply reported),1.75,M,4,3006,area,baby kale,3.887,752.0
+iron not targeted (supply reported),1.75,M,4,3006,area,wheat,35.347,460.0
+iron not targeted (supply reported),1.75,M,4,3006,light,soybean,25.971,188.0
+iron not targeted (supply reported),1.75,M,4,3006,light,peanut (low light),41.498,94.0
+iron not targeted (supply reported),1.75,M,4,3006,light,potato,1.412,125.0
+iron not targeted (supply reported),1.75,M,4,3006,light,baby kale,3.887,752.0
+iron not targeted (supply reported),1.75,M,4,3006,light,wheat,30.008,390.0
 iron 10%,1.75,M,4,3006,area,soybean,25.971,188.0
 iron 10%,1.75,M,4,3006,area,peanut (high light),18.013,52.0
 iron 10%,1.75,M,4,3006,area,sweet potato,2.077,125.0

@@ -114,6 +114,7 @@ def settings(scen):
                 limits=("none" if scen == "no intake limits" else "fixed" if "limits fixed" in scen else "scaled"),
                 cap=300 if scen.startswith("300 g per vegetable") else 150 if scen.startswith("150 g per vegetable") else None,
                 fem_eq=scen.startswith("woman's iron-rich food limits as man's"),
+                noiron=scen.startswith("iron not targeted"),
                 ws=not scen.startswith("zinc, magnesium, vitamin K unscaled"))
 
 
@@ -151,6 +152,8 @@ def requirements(sex, tier, st, kcal):
     s = 0 if sex == "F" else 1
     req = {}
     for n in (TIER1 if tier == 1 else MICRO):
+        if n == "iron" and st.get("noiron"):
+            continue
         if n == "iron":
             req[n] = IRON[st["iron"]][s]
         elif n == "zinc":
@@ -233,7 +236,7 @@ def main():
                 print("KCAL FAIL", key, round(sup["kcal"])); fails += 1
         mol = sum(a * Y[k][3] for k, a in m.items())
         r = res[key]
-        for n, col in [("manganese", "manganese_mg_d"), ("phosphorus", "phosphorus_mg_d")]:
+        for n, col in [("manganese", "manganese_mg_d"), ("phosphorus", "phosphorus_mg_d"), ("iron", "iron_mg_d")]:
             if abs(sup[n] - float(r[col])) > 0.02 + 0.002 * sup[n]:
                 print("SUPPLY COLUMN FAIL", key, n, round(sup[n], 2), r[col]); fails += 1
         for col, ed in [("MWh @1.14", 1.14), ("MWh @2.96", 2.96)]:
