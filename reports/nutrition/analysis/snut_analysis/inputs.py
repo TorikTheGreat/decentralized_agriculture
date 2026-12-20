@@ -16,6 +16,19 @@ modelling choice of ours, not a sourced value.
 # reference diet at ~2,400 kcal/d population-level intake.
 KCAL_PER_DAY = {"low": 2100, "central": 2400, "high": 2800}
 
+# Energy by sex and activity level (decided 2026-12-19): BMR from the Schofield
+# equations retained by faowhounu2004energy (Table 5.2 p.37; 18-30 y:
+# men 15.057 W + 692.2, women 14.818 W + 486.6 kcal/d) at the EFSA reference body
+# weights (efsa2017drv Table 17 p.91), times PAL 1.55 (sedentary; example "male office
+# workers in urban areas", p.39) or 1.75 (moderately active; PAL >= 1.70 associated with
+# lower disease risk, p.49). SECONDARY: the equations are Schofield 1985.
+BODY_WEIGHT = {"F": 58.5, "M": 68.1}
+BMR_EQ = {"F": (14.818, 486.6), "M": (15.057, 692.2)}
+PAL = {"1.55": 1.55, "1.75": 1.75}
+def kcal_for(sex, pal):
+    a, b = BMR_EQ[sex]
+    return round((a * BODY_WEIGHT[sex] + b) * PAL[pal])
+
 # ---------------------------------------------------------------------------
 # Controlled-environment (CE) measured productivities, EDIBLE DRY MASS
 # g m-2 d-1 per m2 of GROWING area (stacked shelves where stated), with the

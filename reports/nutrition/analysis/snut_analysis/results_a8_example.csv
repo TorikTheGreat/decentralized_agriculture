@@ -1,185 +1,657 @@
-scenario,sex,tier,kcal,objective,m2,mol_per_d,photoperiods_h,binding,MWh @1.14,MWh @1.8,MWh @2.96
-base,F,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
-base,F,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
-no intake limits,F,1,2400,area,3.34,42.3,16,folate,3.76,2.38,1.45
-no intake limits,F,1,2400,light,3.34,42.3,16,folate,3.76,2.38,1.45
-base,F,2,2400,area,infeasible,,,,,,
-base,F,2,2400,light,infeasible,,,,,,
-no intake limits,F,2,2400,area,19.01,240.9,16,iron,21.42,13.57,8.25
-no intake limits,F,2,2400,light,19.01,240.9,16,iron,21.42,13.57,8.25
-base,F,3,2400,area,infeasible,,,,,,
-base,F,3,2400,light,infeasible,,,,,,
-no intake limits,F,3,2400,area,19.01,240.9,16,iron,21.42,13.57,8.25
-no intake limits,F,3,2400,light,19.01,240.9,16,iron,21.42,13.57,8.25
-base,F,4,2400,area,infeasible,,,,,,
-base,F,4,2400,light,infeasible,,,,,,
-no intake limits,F,4,2400,area,35.28,1072.6,12/16,iron;kcal,95.4,60.42,36.74
-no intake limits,F,4,2400,light,35.47,449.5,16,kcal,39.97,25.32,15.4
-iron 10%,F,2,2400,area,31.74,1086.4,12/13/14/16/20,vitE;pantothenate;iron,96.62,61.19,37.21
-iron 10%,F,2,2400,light,48.08,874.7,12/13/14/16,pantothenate;iron,77.79,49.27,29.96
-zinc moderate,F,2,2400,area,infeasible,,,,,,
-zinc moderate,F,2,2400,light,infeasible,,,,,,
-unlisted digestibility 85%,F,2,2400,area,infeasible,,,,,,
-unlisted digestibility 85%,F,2,2400,light,infeasible,,,,,,
-protein WHO 2007 form,F,2,2400,area,infeasible,,,,,,
-protein WHO 2007 form,F,2,2400,light,infeasible,,,,,,
-calcium 950 mg (EFSA),F,2,2400,area,infeasible,,,,,,
-calcium 950 mg (EFSA),F,2,2400,light,infeasible,,,,,,
-"calcium 950 mg, iron 10%",F,2,2400,area,31.74,1086.4,12/13/14/16/20,vitE;pantothenate;iron,96.62,61.19,37.21
-"calcium 950 mg, iron 10%",F,2,2400,light,48.08,874.7,12/13/14/16,pantothenate;iron,77.79,49.27,29.96
-iron 10%,F,3,2400,area,32.28,1199.8,12/13/14/16/20,vitE;iron;kcal,106.71,67.58,41.1
-iron 10%,F,3,2400,light,45.85,877.1,12/13/14/16,pantothenate;kcal,78.01,49.4,30.04
-zinc moderate,F,3,2400,area,infeasible,,,,,,
-zinc moderate,F,3,2400,light,infeasible,,,,,,
-unlisted digestibility 85%,F,3,2400,area,infeasible,,,,,,
-unlisted digestibility 85%,F,3,2400,light,infeasible,,,,,,
-protein WHO 2007 form,F,3,2400,area,infeasible,,,,,,
-protein WHO 2007 form,F,3,2400,light,infeasible,,,,,,
-calcium 950 mg (EFSA),F,3,2400,area,infeasible,,,,,,
-calcium 950 mg (EFSA),F,3,2400,light,infeasible,,,,,,
-"calcium 950 mg, iron 10%",F,3,2400,area,32.28,1199.8,12/13/14/16/20,vitE;iron;kcal,106.71,67.58,41.1
-"calcium 950 mg, iron 10%",F,3,2400,light,45.85,877.1,12/13/14/16,pantothenate;kcal,78.01,49.4,30.04
-iron 10%,F,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-iron 10%,F,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-zinc moderate,F,4,2400,area,infeasible,,,,,,
-zinc moderate,F,4,2400,light,infeasible,,,,,,
-unlisted digestibility 85%,F,4,2400,area,infeasible,,,,,,
-unlisted digestibility 85%,F,4,2400,light,infeasible,,,,,,
-protein WHO 2007 form,F,4,2400,area,infeasible,,,,,,
-protein WHO 2007 form,F,4,2400,light,infeasible,,,,,,
-calcium 950 mg (EFSA),F,4,2400,area,infeasible,,,,,,
-calcium 950 mg (EFSA),F,4,2400,light,infeasible,,,,,,
-"calcium 950 mg, iron 10%",F,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-"calcium 950 mg, iron 10%",F,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-folate 50% lost,F,1,2400,area,18.88,388.8,13/16,folate,34.58,21.9,13.32
-folate 50% lost,F,1,2400,light,18.88,388.8,13/16,folate,34.58,21.9,13.32
-vitamin A 1:6/1:12,F,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
-vitamin A 1:6/1:12,F,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
-"folate 50% lost, iron 10%",F,1,2400,area,18.88,388.8,13/16,folate,34.58,21.9,13.32
-"folate 50% lost, iron 10%",F,1,2400,light,18.88,388.8,13/16,folate,34.58,21.9,13.32
-"vitamin A 1:6/1:12, iron 10%",F,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
-"vitamin A 1:6/1:12, iron 10%",F,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
-folate 50% lost,F,2,2400,area,infeasible,,,,,,
-folate 50% lost,F,2,2400,light,infeasible,,,,,,
-vitamin A 1:6/1:12,F,2,2400,area,infeasible,,,,,,
-vitamin A 1:6/1:12,F,2,2400,light,infeasible,,,,,,
-"folate 50% lost, iron 10%",F,2,2400,area,31.74,1086.4,12/13/14/16/20,vitE;pantothenate;iron,96.62,61.19,37.21
-"folate 50% lost, iron 10%",F,2,2400,light,48.08,874.7,12/13/14/16,pantothenate;iron,77.79,49.27,29.96
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,31.74,1086.4,12/13/14/16/20,vitE;pantothenate;iron,96.62,61.19,37.21
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,48.08,874.7,12/13/14/16,pantothenate;iron,77.79,49.27,29.96
-folate 50% lost,F,3,2400,area,infeasible,,,,,,
-folate 50% lost,F,3,2400,light,infeasible,,,,,,
-vitamin A 1:6/1:12,F,3,2400,area,infeasible,,,,,,
-vitamin A 1:6/1:12,F,3,2400,light,infeasible,,,,,,
-"folate 50% lost, iron 10%",F,3,2400,area,32.28,1199.8,12/13/14/16/20,vitE;iron;kcal,106.71,67.58,41.1
-"folate 50% lost, iron 10%",F,3,2400,light,45.85,877.1,12/13/14/16,pantothenate;kcal,78.01,49.4,30.04
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,32.28,1199.8,12/13/14/16/20,vitE;iron;kcal,106.71,67.58,41.1
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,45.85,877.1,12/13/14/16,pantothenate;kcal,78.01,49.4,30.04
-folate 50% lost,F,4,2400,area,infeasible,,,,,,
-folate 50% lost,F,4,2400,light,infeasible,,,,,,
-vitamin A 1:6/1:12,F,4,2400,area,infeasible,,,,,,
-vitamin A 1:6/1:12,F,4,2400,light,infeasible,,,,,,
-"folate 50% lost, iron 10%",F,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-"folate 50% lost, iron 10%",F,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-2100 kcal,F,3,2100,area,infeasible,,,,,,
-2100 kcal,F,3,2100,light,infeasible,,,,,,
-2800 kcal,F,3,2800,area,infeasible,,,,,,
-2800 kcal,F,3,2800,light,infeasible,,,,,,
-2100 kcal,F,4,2100,area,infeasible,,,,,,
-2100 kcal,F,4,2100,light,infeasible,,,,,,
-2800 kcal,F,4,2800,area,infeasible,,,,,,
-2800 kcal,F,4,2800,light,infeasible,,,,,,
-base,M,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
-base,M,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
-no intake limits,M,1,2400,area,3.34,42.3,16,folate,3.76,2.38,1.45
-no intake limits,M,1,2400,light,3.34,42.3,16,folate,3.76,2.38,1.45
-base,M,2,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-base,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-no intake limits,M,2,2400,area,18.57,235.3,16,zinc,20.93,13.25,8.06
-no intake limits,M,2,2400,light,18.57,235.3,16,zinc,20.93,13.25,8.06
-base,M,3,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-base,M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-no intake limits,M,3,2400,area,18.57,235.3,16,zinc,20.93,13.25,8.06
-no intake limits,M,3,2400,light,18.57,235.3,16,zinc,20.93,13.25,8.06
-base,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-base,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-no intake limits,M,4,2400,area,35.23,1206.9,12/16,zinc;kcal,107.34,67.98,41.34
-no intake limits,M,4,2400,light,35.47,449.5,16,kcal,39.97,25.32,15.4
-iron 10%,M,2,2400,area,43.65,2213.4,12/13/16/20,vitE;zinc;dig_Lys,196.86,124.68,75.82
-iron 10%,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-zinc moderate,M,2,2400,area,38.81,1137.0,12/13/14/16/20,vitE;pantothenate;iron,101.13,64.05,38.95
-zinc moderate,M,2,2400,light,48.96,873.7,12/13/14/16,pantothenate;iron,77.71,49.22,29.93
-unlisted digestibility 85%,M,2,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-unlisted digestibility 85%,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-protein WHO 2007 form,M,2,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-protein WHO 2007 form,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-calcium 950 mg (EFSA),M,2,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-calcium 950 mg (EFSA),M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-"calcium 950 mg, iron 10%",M,2,2400,area,43.65,2213.4,12/13/16/20,vitE;zinc;dig_Lys,196.86,124.68,75.82
-"calcium 950 mg, iron 10%",M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-iron 10%,M,3,2400,area,43.65,2213.4,12/13/16/20,vitE;zinc;dig_Lys,196.86,124.68,75.82
-iron 10%,M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-zinc moderate,M,3,2400,area,39.67,1314.9,12/13/14/16/20,vitE;iron;kcal,116.94,74.06,45.04
-zinc moderate,M,3,2400,light,47.74,894.2,12/13/14/16,vitE;pantothenate;kcal,79.53,50.37,30.63
-unlisted digestibility 85%,M,3,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-unlisted digestibility 85%,M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-protein WHO 2007 form,M,3,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-protein WHO 2007 form,M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-calcium 950 mg (EFSA),M,3,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-calcium 950 mg (EFSA),M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-"calcium 950 mg, iron 10%",M,3,2400,area,43.65,2213.4,12/13/16/20,vitE;zinc;dig_Lys,196.86,124.68,75.82
-"calcium 950 mg, iron 10%",M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-iron 10%,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-iron 10%,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-zinc moderate,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-zinc moderate,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-unlisted digestibility 85%,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-unlisted digestibility 85%,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-protein WHO 2007 form,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-protein WHO 2007 form,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-calcium 950 mg (EFSA),M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-calcium 950 mg (EFSA),M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-"calcium 950 mg, iron 10%",M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-"calcium 950 mg, iron 10%",M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-folate 50% lost,M,1,2400,area,18.88,388.8,13/16,folate,34.58,21.9,13.32
-folate 50% lost,M,1,2400,light,18.88,388.8,13/16,folate,34.58,21.9,13.32
-vitamin A 1:6/1:12,M,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
-vitamin A 1:6/1:12,M,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
-"folate 50% lost, iron 10%",M,1,2400,area,18.88,388.8,13/16,folate,34.58,21.9,13.32
-"folate 50% lost, iron 10%",M,1,2400,light,18.88,388.8,13/16,folate,34.58,21.9,13.32
-"vitamin A 1:6/1:12, iron 10%",M,1,2400,area,4.14,62.2,13/16,folate,5.53,3.5,2.13
-"vitamin A 1:6/1:12, iron 10%",M,1,2400,light,4.14,62.2,13/16,folate,5.53,3.5,2.13
-folate 50% lost,M,2,2400,area,44.74,2017.1,12/13/16/20,vitE;folate;zinc,179.39,113.62,69.09
-folate 50% lost,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-vitamin A 1:6/1:12,M,2,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-vitamin A 1:6/1:12,M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-"folate 50% lost, iron 10%",M,2,2400,area,44.74,2017.1,12/13/16/20,vitE;folate;zinc,179.39,113.62,69.09
-"folate 50% lost, iron 10%",M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,43.65,2213.4,12/13/16/20,vitE;zinc;dig_Lys,196.86,124.68,75.82
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-folate 50% lost,M,3,2400,area,44.74,2017.1,12/13/16/20,vitE;folate;zinc,179.39,113.62,69.09
-folate 50% lost,M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-vitamin A 1:6/1:12,M,3,2400,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-vitamin A 1:6/1:12,M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-"folate 50% lost, iron 10%",M,3,2400,area,44.74,2017.1,12/13/16/20,vitE;folate;zinc,179.39,113.62,69.09
-"folate 50% lost, iron 10%",M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,43.65,2213.4,12/13/16/20,vitE;zinc;dig_Lys,196.86,124.68,75.82
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-folate 50% lost,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-folate 50% lost,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-vitamin A 1:6/1:12,M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-vitamin A 1:6/1:12,M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-"folate 50% lost, iron 10%",M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-"folate 50% lost, iron 10%",M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,68.1,2904.6,12/13/14/16/20,kcal,258.33,163.61,99.49
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,82.06,2652.4,12/13/16/20,kcal,235.9,149.4,90.85
-2100 kcal,M,3,2100,area,44.08,2135.8,12/13/16/20,vitE;zinc,189.96,120.31,73.16
-2100 kcal,M,3,2100,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-2800 kcal,M,3,2800,area,43.8,2185.7,12/13/16/20,vitE;iron;zinc,194.39,123.12,74.87
-2800 kcal,M,3,2800,light,52.42,1343.5,12/13/16/20,vitE;zinc,119.48,75.67,46.02
-2100 kcal,M,4,2100,area,55.42,2391.9,12/13/14/16/20,vitE;kcal,212.73,134.73,81.93
-2100 kcal,M,4,2100,light,75.0,2179.7,12/13/16/20,kcal,193.86,122.78,74.66
-2800 kcal,M,4,2800,area,infeasible,,,,,,
-2800 kcal,M,4,2800,light,infeasible,,,,,,
+scenario,pal,sex,tier,kcal,objective,m2,mol_per_d,photoperiods_h,binding,MWh @1.14,MWh @1.8,MWh @2.96
+base,1.55,F,1,2098,area,3.45,45.1,12/16,folate,4.01,2.54,1.54
+base,1.55,F,1,2098,light,3.89,42.4,12/16,folate,3.77,2.39,1.45
+no intake limits,1.55,F,1,2098,area,3.34,42.3,16,folate,3.76,2.38,1.45
+no intake limits,1.55,F,1,2098,light,3.34,42.3,16,folate,3.76,2.38,1.45
+base,1.55,F,2,2098,area,infeasible,,,,,,
+base,1.55,F,2,2098,light,infeasible,,,,,,
+no intake limits,1.55,F,2,2098,area,19.01,240.9,16,iron,21.42,13.57,8.25
+no intake limits,1.55,F,2,2098,light,19.01,240.9,16,iron,21.42,13.57,8.25
+base,1.55,F,3,2098,area,infeasible,,,,,,
+base,1.55,F,3,2098,light,infeasible,,,,,,
+no intake limits,1.55,F,3,2098,area,19.01,240.9,16,iron,21.42,13.57,8.25
+no intake limits,1.55,F,3,2098,light,19.01,240.9,16,iron,21.42,13.57,8.25
+base,1.55,F,4,2098,area,infeasible,,,,,,
+base,1.55,F,4,2098,light,infeasible,,,,,,
+no intake limits,1.55,F,4,2098,area,30.87,840.4,12/16,iron;kcal,74.74,47.34,28.79
+no intake limits,1.55,F,4,2098,light,31.0,392.9,16,kcal,34.94,22.13,13.46
+iron 10%,1.55,F,2,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+iron 10%,1.55,F,2,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+zinc moderate,1.55,F,2,2098,area,infeasible,,,,,,
+zinc moderate,1.55,F,2,2098,light,infeasible,,,,,,
+unlisted digestibility 85%,1.55,F,2,2098,area,infeasible,,,,,,
+unlisted digestibility 85%,1.55,F,2,2098,light,infeasible,,,,,,
+protein WHO 2007 form,1.55,F,2,2098,area,infeasible,,,,,,
+protein WHO 2007 form,1.55,F,2,2098,light,infeasible,,,,,,
+calcium 950 mg (EFSA),1.55,F,2,2098,area,infeasible,,,,,,
+calcium 950 mg (EFSA),1.55,F,2,2098,light,infeasible,,,,,,
+"calcium 950 mg, iron 10%",1.55,F,2,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+"calcium 950 mg, iron 10%",1.55,F,2,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+iron 10%,1.55,F,3,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+iron 10%,1.55,F,3,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+zinc moderate,1.55,F,3,2098,area,infeasible,,,,,,
+zinc moderate,1.55,F,3,2098,light,infeasible,,,,,,
+unlisted digestibility 85%,1.55,F,3,2098,area,infeasible,,,,,,
+unlisted digestibility 85%,1.55,F,3,2098,light,infeasible,,,,,,
+protein WHO 2007 form,1.55,F,3,2098,area,infeasible,,,,,,
+protein WHO 2007 form,1.55,F,3,2098,light,infeasible,,,,,,
+calcium 950 mg (EFSA),1.55,F,3,2098,area,infeasible,,,,,,
+calcium 950 mg (EFSA),1.55,F,3,2098,light,infeasible,,,,,,
+"calcium 950 mg, iron 10%",1.55,F,3,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+"calcium 950 mg, iron 10%",1.55,F,3,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+iron 10%,1.55,F,4,2098,area,59.53,2539.1,12/13/14/16/20,kcal,225.82,143.02,86.97
+iron 10%,1.55,F,4,2098,light,71.73,2318.7,12/13/16/20,kcal,206.22,130.6,79.42
+zinc moderate,1.55,F,4,2098,area,infeasible,,,,,,
+zinc moderate,1.55,F,4,2098,light,infeasible,,,,,,
+unlisted digestibility 85%,1.55,F,4,2098,area,infeasible,,,,,,
+unlisted digestibility 85%,1.55,F,4,2098,light,infeasible,,,,,,
+protein WHO 2007 form,1.55,F,4,2098,area,infeasible,,,,,,
+protein WHO 2007 form,1.55,F,4,2098,light,infeasible,,,,,,
+calcium 950 mg (EFSA),1.55,F,4,2098,area,infeasible,,,,,,
+calcium 950 mg (EFSA),1.55,F,4,2098,light,infeasible,,,,,,
+"calcium 950 mg, iron 10%",1.55,F,4,2098,area,59.53,2539.1,12/13/14/16/20,kcal,225.82,143.02,86.97
+"calcium 950 mg, iron 10%",1.55,F,4,2098,light,71.73,2318.7,12/13/16/20,kcal,206.22,130.6,79.42
+folate 50% lost from vegetables,1.55,F,1,2098,area,7.4,102.5,12/16,folate,9.11,5.77,3.51
+folate 50% lost from vegetables,1.55,F,1,2098,light,10.16,85.2,12/16,folate,7.58,4.8,2.92
+vitamin A 1:6/1:12,1.55,F,1,2098,area,3.45,45.1,12/16,folate,4.01,2.54,1.54
+vitamin A 1:6/1:12,1.55,F,1,2098,light,3.89,42.4,12/16,folate,3.77,2.39,1.45
+"folate 50% lost from vegetables, iron 10%",1.55,F,1,2098,area,7.4,102.5,12/16,folate,9.11,5.77,3.51
+"folate 50% lost from vegetables, iron 10%",1.55,F,1,2098,light,10.16,85.2,12/16,folate,7.58,4.8,2.92
+"vitamin A 1:6/1:12, iron 10%",1.55,F,1,2098,area,3.45,45.1,12/16,folate,4.01,2.54,1.54
+"vitamin A 1:6/1:12, iron 10%",1.55,F,1,2098,light,3.89,42.4,12/16,folate,3.77,2.39,1.45
+folate 50% lost from vegetables,1.55,F,2,2098,area,infeasible,,,,,,
+folate 50% lost from vegetables,1.55,F,2,2098,light,infeasible,,,,,,
+vitamin A 1:6/1:12,1.55,F,2,2098,area,infeasible,,,,,,
+vitamin A 1:6/1:12,1.55,F,2,2098,light,infeasible,,,,,,
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+folate 50% lost from vegetables,1.55,F,3,2098,area,infeasible,,,,,,
+folate 50% lost from vegetables,1.55,F,3,2098,light,infeasible,,,,,,
+vitamin A 1:6/1:12,1.55,F,3,2098,area,infeasible,,,,,,
+vitamin A 1:6/1:12,1.55,F,3,2098,light,infeasible,,,,,,
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,area,35.01,1373.3,12/13/14/16/20,vitE;pantothenate;iron,122.14,77.36,47.04
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,light,55.78,1158.8,12/13/14/16/20,pantothenate;iron,103.06,65.27,39.69
+folate 50% lost from vegetables,1.55,F,4,2098,area,infeasible,,,,,,
+folate 50% lost from vegetables,1.55,F,4,2098,light,infeasible,,,,,,
+vitamin A 1:6/1:12,1.55,F,4,2098,area,infeasible,,,,,,
+vitamin A 1:6/1:12,1.55,F,4,2098,light,infeasible,,,,,,
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,area,59.53,2539.1,12/13/14/16/20,kcal,225.82,143.02,86.97
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,light,71.73,2318.7,12/13/16/20,kcal,206.22,130.6,79.42
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,area,59.53,2539.1,12/13/14/16/20,kcal,225.82,143.02,86.97
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,light,71.73,2318.7,12/13/16/20,kcal,206.22,130.6,79.42
+all crops raw,1.55,F,1,2098,area,3.45,45.1,12/16,folate,4.01,2.54,1.54
+all crops raw,1.55,F,1,2098,light,3.89,42.4,12/16,folate,3.77,2.39,1.45
+soybean boiled 15/20 min,1.55,F,1,2098,area,3.45,45.1,12/16,folate,4.01,2.54,1.54
+soybean boiled 15/20 min,1.55,F,1,2098,light,3.89,42.4,12/16,folate,3.77,2.39,1.45
+EAT-Lancet limits fixed,1.55,F,1,2098,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+EAT-Lancet limits fixed,1.55,F,1,2098,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+copper EFSA AI,1.55,F,1,2098,area,3.45,45.1,12/16,folate,4.01,2.54,1.54
+copper EFSA AI,1.55,F,1,2098,light,3.89,42.4,12/16,folate,3.77,2.39,1.45
+"all crops raw, iron 10%",1.55,F,1,2098,area,3.45,45.1,12/16,folate,4.01,2.54,1.54
+"all crops raw, iron 10%",1.55,F,1,2098,light,3.89,42.4,12/16,folate,3.77,2.39,1.45
+"EAT-Lancet limits fixed, iron 10%",1.55,F,1,2098,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+"EAT-Lancet limits fixed, iron 10%",1.55,F,1,2098,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+all crops raw,1.55,F,2,2098,area,infeasible,,,,,,
+all crops raw,1.55,F,2,2098,light,infeasible,,,,,,
+soybean boiled 15/20 min,1.55,F,2,2098,area,infeasible,,,,,,
+soybean boiled 15/20 min,1.55,F,2,2098,light,infeasible,,,,,,
+EAT-Lancet limits fixed,1.55,F,2,2098,area,infeasible,,,,,,
+EAT-Lancet limits fixed,1.55,F,2,2098,light,infeasible,,,,,,
+copper EFSA AI,1.55,F,2,2098,area,infeasible,,,,,,
+copper EFSA AI,1.55,F,2,2098,light,infeasible,,,,,,
+"all crops raw, iron 10%",1.55,F,2,2098,area,32.32,1418.2,12/13/14/16/20,vitE;pantothenate;iron,126.13,79.88,48.58
+"all crops raw, iron 10%",1.55,F,2,2098,light,52.56,1031.3,12/13/14/16/20,pantothenate,91.72,58.09,35.33
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,area,32.39,1167.1,12/13/14/16/20,vitE;pantothenate;iron,103.8,65.74,39.98
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,light,45.56,877.4,12/13/14/16,pantothenate;iron,78.03,49.42,30.05
+all crops raw,1.55,F,3,2098,area,infeasible,,,,,,
+all crops raw,1.55,F,3,2098,light,infeasible,,,,,,
+soybean boiled 15/20 min,1.55,F,3,2098,area,infeasible,,,,,,
+soybean boiled 15/20 min,1.55,F,3,2098,light,infeasible,,,,,,
+EAT-Lancet limits fixed,1.55,F,3,2098,area,infeasible,,,,,,
+EAT-Lancet limits fixed,1.55,F,3,2098,light,infeasible,,,,,,
+copper EFSA AI,1.55,F,3,2098,area,infeasible,,,,,,
+copper EFSA AI,1.55,F,3,2098,light,infeasible,,,,,,
+"all crops raw, iron 10%",1.55,F,3,2098,area,32.32,1418.2,12/13/14/16/20,vitE;pantothenate;iron,126.13,79.88,48.58
+"all crops raw, iron 10%",1.55,F,3,2098,light,52.56,1031.3,12/13/14/16/20,pantothenate,91.72,58.09,35.33
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,area,32.39,1167.1,12/13/14/16/20,vitE;pantothenate;iron,103.8,65.74,39.98
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,light,45.56,877.4,12/13/14/16,pantothenate;iron,78.03,49.42,30.05
+all crops raw,1.55,F,4,2098,area,infeasible,,,,,,
+all crops raw,1.55,F,4,2098,light,infeasible,,,,,,
+soybean boiled 15/20 min,1.55,F,4,2098,area,infeasible,,,,,,
+soybean boiled 15/20 min,1.55,F,4,2098,light,infeasible,,,,,,
+EAT-Lancet limits fixed,1.55,F,4,2098,area,infeasible,,,,,,
+EAT-Lancet limits fixed,1.55,F,4,2098,light,infeasible,,,,,,
+copper EFSA AI,1.55,F,4,2098,area,infeasible,,,,,,
+copper EFSA AI,1.55,F,4,2098,light,infeasible,,,,,,
+"all crops raw, iron 10%",1.55,F,4,2098,area,59.53,2539.1,12/13/14/16/20,kcal,225.82,143.02,86.97
+"all crops raw, iron 10%",1.55,F,4,2098,light,71.73,2318.7,12/13/16/20,kcal,206.22,130.6,79.42
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,area,55.31,2387.2,12/13/14/16/20,kcal,212.32,134.47,81.77
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,74.96,2176.6,12/13/16/20,kcal,193.58,122.6,74.55
+300 g per vegetable,1.55,F,1,2098,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+300 g per vegetable,1.55,F,1,2098,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+"300 g per vegetable, iron 10%",1.55,F,1,2098,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+"300 g per vegetable, iron 10%",1.55,F,1,2098,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+150 g per vegetable,1.55,F,1,2098,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+150 g per vegetable,1.55,F,1,2098,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+"150 g per vegetable, iron 10%",1.55,F,1,2098,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+"150 g per vegetable, iron 10%",1.55,F,1,2098,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+300 g per vegetable,1.55,F,2,2098,area,infeasible,,,,,,
+300 g per vegetable,1.55,F,2,2098,light,infeasible,,,,,,
+"300 g per vegetable, iron 10%",1.55,F,2,2098,area,38.01,1686.7,12/13/14/16/20,pantothenate;iron,150.01,95.01,57.77
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,58.9,1360.6,12/13/14/16/20,pantothenate;iron,121.01,76.64,46.6
+150 g per vegetable,1.55,F,2,2098,area,infeasible,,,,,,
+150 g per vegetable,1.55,F,2,2098,light,infeasible,,,,,,
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,45.89,1826.3,12/13/14/16/20/21,vitE;pantothenate;calcium,162.42,102.87,62.55
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,63.58,1618.1,12/13/14/16/20/21,pantothenate;calcium;iron,143.91,91.14,55.43
+300 g per vegetable,1.55,F,3,2098,area,infeasible,,,,,,
+300 g per vegetable,1.55,F,3,2098,light,infeasible,,,,,,
+"300 g per vegetable, iron 10%",1.55,F,3,2098,area,38.01,1686.7,12/13/14/16/20,pantothenate;iron,150.01,95.01,57.77
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,58.9,1360.6,12/13/14/16/20,pantothenate;iron,121.01,76.64,46.6
+150 g per vegetable,1.55,F,3,2098,area,infeasible,,,,,,
+150 g per vegetable,1.55,F,3,2098,light,infeasible,,,,,,
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,45.89,1826.3,12/13/14/16/20/21,vitE;pantothenate;calcium,162.42,102.87,62.55
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,63.58,1618.1,12/13/14/16/20/21,pantothenate;calcium;iron,143.91,91.14,55.43
+300 g per vegetable,1.55,F,4,2098,area,infeasible,,,,,,
+300 g per vegetable,1.55,F,4,2098,light,infeasible,,,,,,
+"300 g per vegetable, iron 10%",1.55,F,4,2098,area,62.71,2634.2,12/13/14/16/20,kcal,234.28,148.38,90.23
+"300 g per vegetable, iron 10%",1.55,F,4,2098,light,77.01,2392.9,12/13/16/20,kcal,212.81,134.78,81.96
+150 g per vegetable,1.55,F,4,2098,area,infeasible,,,,,,
+150 g per vegetable,1.55,F,4,2098,light,infeasible,,,,,,
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,65.49,2705.4,12/13/14/16/20/21,calcium;kcal,240.61,152.39,92.67
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,75.03,2466.9,12/13/16/20/21,calcium;kcal,219.4,138.95,84.5
+base,1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+base,1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+no intake limits,1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+no intake limits,1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+base,1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+base,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+no intake limits,1.55,M,2,2662,area,18.57,235.3,16,zinc,20.93,13.25,8.06
+no intake limits,1.55,M,2,2662,light,18.57,235.3,16,zinc,20.93,13.25,8.06
+base,1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+base,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+no intake limits,1.55,M,3,2662,area,19.66,297.4,12/16,zinc;kcal,26.45,16.75,10.19
+no intake limits,1.55,M,3,2662,light,19.67,249.3,16,kcal,22.17,14.04,8.54
+base,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+base,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+no intake limits,1.55,M,4,2662,area,39.12,1216.0,12/16,fat;kcal,108.15,68.49,41.65
+no intake limits,1.55,M,4,2662,light,39.34,498.5,16,kcal,44.34,28.08,17.08
+iron 10%,1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+iron 10%,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+zinc moderate,1.55,M,2,2662,area,31.48,1329.0,12/13/14/16/20,vitE;pantothenate;iron,118.2,74.86,45.52
+zinc moderate,1.55,M,2,2662,light,45.23,836.7,12/13/14/16,niacin;pantothenate;iron,74.41,47.13,28.66
+unlisted digestibility 85%,1.55,M,2,2662,area,38.21,2071.6,12/13/16/20,vitE;zinc;LA,184.24,116.69,70.96
+unlisted digestibility 85%,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+protein WHO 2007 form,1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+protein WHO 2007 form,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+calcium 950 mg (EFSA),1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+calcium 950 mg (EFSA),1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"calcium 950 mg, iron 10%",1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+"calcium 950 mg, iron 10%",1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+iron 10%,1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+iron 10%,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+zinc moderate,1.55,M,3,2662,area,33.23,1570.3,12/13/14/16/20,vitE;pantothenate;iron;kcal,139.66,88.45,53.79
+zinc moderate,1.55,M,3,2662,light,49.32,932.8,12/13/14/16,vitE;niacin;pantothenate;kcal,82.96,52.54,31.95
+unlisted digestibility 85%,1.55,M,3,2662,area,38.21,2071.6,12/13/16/20,vitE;zinc;LA,184.24,116.69,70.96
+unlisted digestibility 85%,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+protein WHO 2007 form,1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+protein WHO 2007 form,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+calcium 950 mg (EFSA),1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+calcium 950 mg (EFSA),1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"calcium 950 mg, iron 10%",1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+"calcium 950 mg, iron 10%",1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+iron 10%,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+iron 10%,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+zinc moderate,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+zinc moderate,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+unlisted digestibility 85%,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+unlisted digestibility 85%,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+protein WHO 2007 form,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+protein WHO 2007 form,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+calcium 950 mg (EFSA),1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+calcium 950 mg (EFSA),1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+"calcium 950 mg, iron 10%",1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+"calcium 950 mg, iron 10%",1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+folate 50% lost from vegetables,1.55,M,1,2662,area,7.27,99.2,12/16,folate,8.82,5.59,3.4
+folate 50% lost from vegetables,1.55,M,1,2662,light,9.51,85.1,12/16,folate,7.57,4.79,2.92
+vitamin A 1:6/1:12,1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+vitamin A 1:6/1:12,1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+"folate 50% lost from vegetables, iron 10%",1.55,M,1,2662,area,7.27,99.2,12/16,folate,8.82,5.59,3.4
+"folate 50% lost from vegetables, iron 10%",1.55,M,1,2662,light,9.51,85.1,12/16,folate,7.57,4.79,2.92
+"vitamin A 1:6/1:12, iron 10%",1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+"vitamin A 1:6/1:12, iron 10%",1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+folate 50% lost from vegetables,1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+folate 50% lost from vegetables,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+vitamin A 1:6/1:12,1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+vitamin A 1:6/1:12,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+folate 50% lost from vegetables,1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+folate 50% lost from vegetables,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+vitamin A 1:6/1:12,1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+vitamin A 1:6/1:12,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+folate 50% lost from vegetables,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+folate 50% lost from vegetables,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+vitamin A 1:6/1:12,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+vitamin A 1:6/1:12,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+all crops raw,1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+all crops raw,1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+soybean boiled 15/20 min,1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+soybean boiled 15/20 min,1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+EAT-Lancet limits fixed,1.55,M,1,2662,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+EAT-Lancet limits fixed,1.55,M,1,2662,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+copper EFSA AI,1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+copper EFSA AI,1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+"all crops raw, iron 10%",1.55,M,1,2662,area,3.34,42.3,16,folate,3.76,2.38,1.45
+"all crops raw, iron 10%",1.55,M,1,2662,light,3.34,42.3,16,folate,3.76,2.38,1.45
+"EAT-Lancet limits fixed, iron 10%",1.55,M,1,2662,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+"EAT-Lancet limits fixed, iron 10%",1.55,M,1,2662,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+all crops raw,1.55,M,2,2662,area,37.52,2007.3,12/13/16/20,vitE;zinc;dig_Lys,178.53,113.07,68.76
+all crops raw,1.55,M,2,2662,light,46.88,1173.4,12/13/16/20,vitE;pantothenate;zinc,104.36,66.09,40.19
+soybean boiled 15/20 min,1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+soybean boiled 15/20 min,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+EAT-Lancet limits fixed,1.55,M,2,2662,area,38.91,2098.3,12/13/16/20,vitE;zinc;dig_Lys,186.62,118.19,71.87
+EAT-Lancet limits fixed,1.55,M,2,2662,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+copper EFSA AI,1.55,M,2,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+copper EFSA AI,1.55,M,2,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"all crops raw, iron 10%",1.55,M,2,2662,area,37.52,2007.3,12/13/16/20,vitE;zinc;dig_Lys,178.53,113.07,68.76
+"all crops raw, iron 10%",1.55,M,2,2662,light,46.88,1173.4,12/13/16/20,vitE;pantothenate;zinc,104.36,66.09,40.19
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,area,38.91,2098.3,12/13/16/20,vitE;zinc;dig_Lys,186.62,118.19,71.87
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+all crops raw,1.55,M,3,2662,area,37.52,2007.3,12/13/16/20,vitE;zinc;dig_Lys,178.53,113.07,68.76
+all crops raw,1.55,M,3,2662,light,46.88,1173.4,12/13/16/20,vitE;pantothenate;zinc,104.36,66.09,40.19
+soybean boiled 15/20 min,1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+soybean boiled 15/20 min,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+EAT-Lancet limits fixed,1.55,M,3,2662,area,38.91,2098.3,12/13/16/20,vitE;zinc;dig_Lys,186.62,118.19,71.87
+EAT-Lancet limits fixed,1.55,M,3,2662,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+copper EFSA AI,1.55,M,3,2662,area,38.21,2070.4,12/13/16/20,vitE;zinc;dig_Lys,184.13,116.62,70.92
+copper EFSA AI,1.55,M,3,2662,light,43.99,1395.1,12/13/16/20,vitE;pantothenate;zinc,124.08,78.58,47.79
+"all crops raw, iron 10%",1.55,M,3,2662,area,37.52,2007.3,12/13/16/20,vitE;zinc;dig_Lys,178.53,113.07,68.76
+"all crops raw, iron 10%",1.55,M,3,2662,light,46.88,1173.4,12/13/16/20,vitE;pantothenate;zinc,104.36,66.09,40.19
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,area,38.91,2098.3,12/13/16/20,vitE;zinc;dig_Lys,186.62,118.19,71.87
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+all crops raw,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+all crops raw,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+soybean boiled 15/20 min,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+soybean boiled 15/20 min,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+EAT-Lancet limits fixed,1.55,M,4,2662,area,79.2,3353.5,12/13/14/16/20,kcal,298.25,188.89,114.87
+EAT-Lancet limits fixed,1.55,M,4,2662,light,88.22,3065.3,12/13/16/20,kcal,272.62,172.66,104.99
+copper EFSA AI,1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+copper EFSA AI,1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+"all crops raw, iron 10%",1.55,M,4,2662,area,75.53,3221.7,12/13/14/16/20,kcal,286.53,181.47,110.35
+"all crops raw, iron 10%",1.55,M,4,2662,light,91.02,2942.0,12/13/16/20,kcal,261.65,165.71,100.77
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,area,79.2,3353.5,12/13/14/16/20,kcal,298.25,188.89,114.87
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,88.22,3065.3,12/13/16/20,kcal,272.62,172.66,104.99
+300 g per vegetable,1.55,M,1,2662,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+300 g per vegetable,1.55,M,1,2662,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+"300 g per vegetable, iron 10%",1.55,M,1,2662,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+"300 g per vegetable, iron 10%",1.55,M,1,2662,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+150 g per vegetable,1.55,M,1,2662,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+150 g per vegetable,1.55,M,1,2662,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+"150 g per vegetable, iron 10%",1.55,M,1,2662,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+"150 g per vegetable, iron 10%",1.55,M,1,2662,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+300 g per vegetable,1.55,M,2,2662,area,40.2,2140.0,12/13/16/20,vitE;calcium;zinc;dig_Lys,190.32,120.54,73.3
+300 g per vegetable,1.55,M,2,2662,light,74.44,1412.1,12/13/14/16/20,pantothenate;zinc,125.59,79.54,48.37
+"300 g per vegetable, iron 10%",1.55,M,2,2662,area,40.2,2140.0,12/13/16/20,vitE;calcium;zinc;dig_Lys,190.32,120.54,73.3
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,74.44,1412.1,12/13/14/16/20,pantothenate;zinc,125.59,79.54,48.37
+150 g per vegetable,1.55,M,2,2662,area,46.23,1721.1,12/13/14/16/20/21,vitE;pantothenate;calcium,153.07,96.95,58.95
+150 g per vegetable,1.55,M,2,2662,light,74.98,1541.0,12/13/14/16/20/21,pantothenate;calcium;zinc,137.06,86.8,52.79
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,46.23,1721.1,12/13/14/16/20/21,vitE;pantothenate;calcium,153.07,96.95,58.95
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,74.98,1541.0,12/13/14/16/20/21,pantothenate;calcium;zinc,137.06,86.8,52.79
+300 g per vegetable,1.55,M,3,2662,area,40.2,2140.0,12/13/16/20,vitE;calcium;zinc;dig_Lys,190.32,120.54,73.3
+300 g per vegetable,1.55,M,3,2662,light,74.44,1412.1,12/13/14/16/20,pantothenate;zinc,125.59,79.54,48.37
+"300 g per vegetable, iron 10%",1.55,M,3,2662,area,40.2,2140.0,12/13/16/20,vitE;calcium;zinc;dig_Lys,190.32,120.54,73.3
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,74.44,1412.1,12/13/14/16/20,pantothenate;zinc,125.59,79.54,48.37
+150 g per vegetable,1.55,M,3,2662,area,46.23,1721.1,12/13/14/16/20/21,vitE;pantothenate;calcium,153.07,96.95,58.95
+150 g per vegetable,1.55,M,3,2662,light,74.98,1541.0,12/13/14/16/20/21,pantothenate;calcium;zinc,137.06,86.8,52.79
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,46.23,1721.1,12/13/14/16/20/21,vitE;pantothenate;calcium,153.07,96.95,58.95
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,74.98,1541.0,12/13/14/16/20/21,pantothenate;calcium;zinc,137.06,86.8,52.79
+300 g per vegetable,1.55,M,4,2662,area,80.71,3373.5,12/13/14/16/20,kcal,300.03,190.02,115.55
+300 g per vegetable,1.55,M,4,2662,light,98.58,3062.9,12/13/16/20,kcal,272.4,172.52,104.91
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,80.71,3373.5,12/13/14/16/20,kcal,300.03,190.02,115.55
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,98.58,3062.9,12/13/16/20,kcal,272.4,172.52,104.91
+150 g per vegetable,1.55,M,4,2662,area,83.29,3467.5,12/13/14/16/20,kcal,308.39,195.31,118.77
+150 g per vegetable,1.55,M,4,2662,light,97.75,3121.4,12/13/16/20,kcal,277.61,175.82,106.92
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,83.29,3467.5,12/13/14/16/20,kcal,308.39,195.31,118.77
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,97.75,3121.4,12/13/16/20,kcal,277.61,175.82,106.92
+base,1.75,F,1,2369,area,3.39,43.5,12/16,folate,3.87,2.45,1.49
+base,1.75,F,1,2369,light,3.58,42.3,12/16,folate,3.76,2.38,1.45
+no intake limits,1.75,F,1,2369,area,3.34,42.3,16,folate,3.76,2.38,1.45
+no intake limits,1.75,F,1,2369,light,3.34,42.3,16,folate,3.76,2.38,1.45
+base,1.75,F,2,2369,area,infeasible,,,,,,
+base,1.75,F,2,2369,light,infeasible,,,,,,
+no intake limits,1.75,F,2,2369,area,19.01,240.9,16,iron,21.42,13.57,8.25
+no intake limits,1.75,F,2,2369,light,19.01,240.9,16,iron,21.42,13.57,8.25
+base,1.75,F,3,2369,area,infeasible,,,,,,
+base,1.75,F,3,2369,light,infeasible,,,,,,
+no intake limits,1.75,F,3,2369,area,19.01,240.9,16,iron,21.42,13.57,8.25
+no intake limits,1.75,F,3,2369,light,19.01,240.9,16,iron,21.42,13.57,8.25
+base,1.75,F,4,2369,area,infeasible,,,,,,
+base,1.75,F,4,2369,light,infeasible,,,,,,
+no intake limits,1.75,F,4,2369,area,34.83,1040.6,12/16,iron;kcal,92.54,58.61,35.64
+no intake limits,1.75,F,4,2369,light,35.01,443.6,16,kcal,39.46,24.99,15.2
+iron 10%,1.75,F,2,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+iron 10%,1.75,F,2,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+zinc moderate,1.75,F,2,2369,area,infeasible,,,,,,
+zinc moderate,1.75,F,2,2369,light,infeasible,,,,,,
+unlisted digestibility 85%,1.75,F,2,2369,area,infeasible,,,,,,
+unlisted digestibility 85%,1.75,F,2,2369,light,infeasible,,,,,,
+protein WHO 2007 form,1.75,F,2,2369,area,infeasible,,,,,,
+protein WHO 2007 form,1.75,F,2,2369,light,infeasible,,,,,,
+calcium 950 mg (EFSA),1.75,F,2,2369,area,infeasible,,,,,,
+calcium 950 mg (EFSA),1.75,F,2,2369,light,infeasible,,,,,,
+"calcium 950 mg, iron 10%",1.75,F,2,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+"calcium 950 mg, iron 10%",1.75,F,2,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+iron 10%,1.75,F,3,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+iron 10%,1.75,F,3,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+zinc moderate,1.75,F,3,2369,area,infeasible,,,,,,
+zinc moderate,1.75,F,3,2369,light,infeasible,,,,,,
+unlisted digestibility 85%,1.75,F,3,2369,area,infeasible,,,,,,
+unlisted digestibility 85%,1.75,F,3,2369,light,infeasible,,,,,,
+protein WHO 2007 form,1.75,F,3,2369,area,infeasible,,,,,,
+protein WHO 2007 form,1.75,F,3,2369,light,infeasible,,,,,,
+calcium 950 mg (EFSA),1.75,F,3,2369,area,infeasible,,,,,,
+calcium 950 mg (EFSA),1.75,F,3,2369,light,infeasible,,,,,,
+"calcium 950 mg, iron 10%",1.75,F,3,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+"calcium 950 mg, iron 10%",1.75,F,3,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+iron 10%,1.75,F,4,2369,area,67.22,2867.1,12/13/14/16/20,kcal,254.99,161.5,98.21
+iron 10%,1.75,F,4,2369,light,81.0,2618.2,12/13/16/20,kcal,232.85,147.47,89.68
+zinc moderate,1.75,F,4,2369,area,infeasible,,,,,,
+zinc moderate,1.75,F,4,2369,light,infeasible,,,,,,
+unlisted digestibility 85%,1.75,F,4,2369,area,infeasible,,,,,,
+unlisted digestibility 85%,1.75,F,4,2369,light,infeasible,,,,,,
+protein WHO 2007 form,1.75,F,4,2369,area,infeasible,,,,,,
+protein WHO 2007 form,1.75,F,4,2369,light,infeasible,,,,,,
+calcium 950 mg (EFSA),1.75,F,4,2369,area,infeasible,,,,,,
+calcium 950 mg (EFSA),1.75,F,4,2369,light,infeasible,,,,,,
+"calcium 950 mg, iron 10%",1.75,F,4,2369,area,67.22,2867.1,12/13/14/16/20,kcal,254.99,161.5,98.21
+"calcium 950 mg, iron 10%",1.75,F,4,2369,light,81.0,2618.2,12/13/16/20,kcal,232.85,147.47,89.68
+folate 50% lost from vegetables,1.75,F,1,2369,area,7.34,100.9,12/16,folate,8.97,5.68,3.46
+folate 50% lost from vegetables,1.75,F,1,2369,light,9.85,85.2,12/16,folate,7.58,4.8,2.92
+vitamin A 1:6/1:12,1.75,F,1,2369,area,3.39,43.5,12/16,folate,3.87,2.45,1.49
+vitamin A 1:6/1:12,1.75,F,1,2369,light,3.58,42.3,12/16,folate,3.76,2.38,1.45
+"folate 50% lost from vegetables, iron 10%",1.75,F,1,2369,area,7.34,100.9,12/16,folate,8.97,5.68,3.46
+"folate 50% lost from vegetables, iron 10%",1.75,F,1,2369,light,9.85,85.2,12/16,folate,7.58,4.8,2.92
+"vitamin A 1:6/1:12, iron 10%",1.75,F,1,2369,area,3.39,43.5,12/16,folate,3.87,2.45,1.49
+"vitamin A 1:6/1:12, iron 10%",1.75,F,1,2369,light,3.58,42.3,12/16,folate,3.76,2.38,1.45
+folate 50% lost from vegetables,1.75,F,2,2369,area,infeasible,,,,,,
+folate 50% lost from vegetables,1.75,F,2,2369,light,infeasible,,,,,,
+vitamin A 1:6/1:12,1.75,F,2,2369,area,infeasible,,,,,,
+vitamin A 1:6/1:12,1.75,F,2,2369,light,infeasible,,,,,,
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+folate 50% lost from vegetables,1.75,F,3,2369,area,infeasible,,,,,,
+folate 50% lost from vegetables,1.75,F,3,2369,light,infeasible,,,,,,
+vitamin A 1:6/1:12,1.75,F,3,2369,area,infeasible,,,,,,
+vitamin A 1:6/1:12,1.75,F,3,2369,light,infeasible,,,,,,
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,area,32.66,1188.3,12/13/14/16/20,vitE;pantothenate;iron,105.68,66.93,40.7
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,light,46.46,890.6,12/13/14/16,pantothenate;iron,79.21,50.17,30.51
+folate 50% lost from vegetables,1.75,F,4,2369,area,infeasible,,,,,,
+folate 50% lost from vegetables,1.75,F,4,2369,light,infeasible,,,,,,
+vitamin A 1:6/1:12,1.75,F,4,2369,area,infeasible,,,,,,
+vitamin A 1:6/1:12,1.75,F,4,2369,light,infeasible,,,,,,
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,area,67.22,2867.1,12/13/14/16/20,kcal,254.99,161.5,98.21
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,light,81.0,2618.2,12/13/16/20,kcal,232.85,147.47,89.68
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,area,67.22,2867.1,12/13/14/16/20,kcal,254.99,161.5,98.21
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,light,81.0,2618.2,12/13/16/20,kcal,232.85,147.47,89.68
+all crops raw,1.75,F,1,2369,area,3.39,43.5,12/16,folate,3.87,2.45,1.49
+all crops raw,1.75,F,1,2369,light,3.58,42.3,12/16,folate,3.76,2.38,1.45
+soybean boiled 15/20 min,1.75,F,1,2369,area,3.39,43.5,12/16,folate,3.87,2.45,1.49
+soybean boiled 15/20 min,1.75,F,1,2369,light,3.58,42.3,12/16,folate,3.76,2.38,1.45
+EAT-Lancet limits fixed,1.75,F,1,2369,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+EAT-Lancet limits fixed,1.75,F,1,2369,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+copper EFSA AI,1.75,F,1,2369,area,3.39,43.5,12/16,folate,3.87,2.45,1.49
+copper EFSA AI,1.75,F,1,2369,light,3.58,42.3,12/16,folate,3.76,2.38,1.45
+"all crops raw, iron 10%",1.75,F,1,2369,area,3.39,43.5,12/16,folate,3.87,2.45,1.49
+"all crops raw, iron 10%",1.75,F,1,2369,light,3.58,42.3,12/16,folate,3.76,2.38,1.45
+"EAT-Lancet limits fixed, iron 10%",1.75,F,1,2369,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+"EAT-Lancet limits fixed, iron 10%",1.75,F,1,2369,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+all crops raw,1.75,F,2,2369,area,infeasible,,,,,,
+all crops raw,1.75,F,2,2369,light,infeasible,,,,,,
+soybean boiled 15/20 min,1.75,F,2,2369,area,infeasible,,,,,,
+soybean boiled 15/20 min,1.75,F,2,2369,light,infeasible,,,,,,
+EAT-Lancet limits fixed,1.75,F,2,2369,area,infeasible,,,,,,
+EAT-Lancet limits fixed,1.75,F,2,2369,light,infeasible,,,,,,
+copper EFSA AI,1.75,F,2,2369,area,infeasible,,,,,,
+copper EFSA AI,1.75,F,2,2369,light,infeasible,,,,,,
+"all crops raw, iron 10%",1.75,F,2,2369,area,29.92,1233.7,12/13/14/16/20,vitE;pantothenate;iron,109.73,69.49,42.26
+"all crops raw, iron 10%",1.75,F,2,2369,light,48.98,887.9,12/13/14/16,pantothenate;iron,78.97,50.01,30.41
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,area,32.39,1167.1,12/13/14/16/20,vitE;pantothenate;iron,103.8,65.74,39.98
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,light,45.56,877.4,12/13/14/16,pantothenate;iron,78.03,49.42,30.05
+all crops raw,1.75,F,3,2369,area,infeasible,,,,,,
+all crops raw,1.75,F,3,2369,light,infeasible,,,,,,
+soybean boiled 15/20 min,1.75,F,3,2369,area,infeasible,,,,,,
+soybean boiled 15/20 min,1.75,F,3,2369,light,infeasible,,,,,,
+EAT-Lancet limits fixed,1.75,F,3,2369,area,infeasible,,,,,,
+EAT-Lancet limits fixed,1.75,F,3,2369,light,infeasible,,,,,,
+copper EFSA AI,1.75,F,3,2369,area,infeasible,,,,,,
+copper EFSA AI,1.75,F,3,2369,light,infeasible,,,,,,
+"all crops raw, iron 10%",1.75,F,3,2369,area,29.92,1233.7,12/13/14/16/20,vitE;pantothenate;iron,109.73,69.49,42.26
+"all crops raw, iron 10%",1.75,F,3,2369,light,47.52,889.5,12/13/14/16,pantothenate;kcal,79.11,50.1,30.47
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,area,32.39,1167.1,12/13/14/16/20,vitE;pantothenate;iron,103.8,65.74,39.98
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,light,45.56,877.4,12/13/14/16,pantothenate;iron,78.03,49.42,30.05
+all crops raw,1.75,F,4,2369,area,infeasible,,,,,,
+all crops raw,1.75,F,4,2369,light,infeasible,,,,,,
+soybean boiled 15/20 min,1.75,F,4,2369,area,infeasible,,,,,,
+soybean boiled 15/20 min,1.75,F,4,2369,light,infeasible,,,,,,
+EAT-Lancet limits fixed,1.75,F,4,2369,area,infeasible,,,,,,
+EAT-Lancet limits fixed,1.75,F,4,2369,light,infeasible,,,,,,
+copper EFSA AI,1.75,F,4,2369,area,infeasible,,,,,,
+copper EFSA AI,1.75,F,4,2369,light,infeasible,,,,,,
+"all crops raw, iron 10%",1.75,F,4,2369,area,67.22,2867.1,12/13/14/16/20,kcal,254.99,161.5,98.21
+"all crops raw, iron 10%",1.75,F,4,2369,light,81.0,2618.2,12/13/16/20,kcal,232.85,147.47,89.68
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,area,66.79,2851.5,12/13/14/16/20,kcal,253.61,160.62,97.67
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,81.33,2603.6,12/13/16/20,kcal,231.56,146.65,89.18
+300 g per vegetable,1.75,F,1,2369,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+300 g per vegetable,1.75,F,1,2369,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+"300 g per vegetable, iron 10%",1.75,F,1,2369,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+"300 g per vegetable, iron 10%",1.75,F,1,2369,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+150 g per vegetable,1.75,F,1,2369,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+150 g per vegetable,1.75,F,1,2369,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+"150 g per vegetable, iron 10%",1.75,F,1,2369,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+"150 g per vegetable, iron 10%",1.75,F,1,2369,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+300 g per vegetable,1.75,F,2,2369,area,infeasible,,,,,,
+300 g per vegetable,1.75,F,2,2369,light,infeasible,,,,,,
+"300 g per vegetable, iron 10%",1.75,F,2,2369,area,37.16,1659.9,12/13/14/16/20,pantothenate;iron,147.63,93.5,56.86
+"300 g per vegetable, iron 10%",1.75,F,2,2369,light,60.25,1203.8,12/13/14/16/20,pantothenate,107.06,67.8,41.23
+150 g per vegetable,1.75,F,2,2369,area,infeasible,,,,,,
+150 g per vegetable,1.75,F,2,2369,light,infeasible,,,,,,
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,43.66,1759.3,12/13/14/16/20/21,vitE;pantothenate;calcium,156.47,99.1,60.26
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,66.07,1499.7,12/13/14/16/20/21,pantothenate;iron,133.38,84.47,51.37
+300 g per vegetable,1.75,F,3,2369,area,infeasible,,,,,,
+300 g per vegetable,1.75,F,3,2369,light,infeasible,,,,,,
+"300 g per vegetable, iron 10%",1.75,F,3,2369,area,37.16,1659.9,12/13/14/16/20,pantothenate;iron,147.63,93.5,56.86
+"300 g per vegetable, iron 10%",1.75,F,3,2369,light,60.25,1203.8,12/13/14/16/20,pantothenate,107.06,67.8,41.23
+150 g per vegetable,1.75,F,3,2369,area,infeasible,,,,,,
+150 g per vegetable,1.75,F,3,2369,light,infeasible,,,,,,
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,43.66,1759.3,12/13/14/16/20/21,vitE;pantothenate;calcium,156.47,99.1,60.26
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,66.07,1499.7,12/13/14/16/20/21,pantothenate;iron,133.38,84.47,51.37
+300 g per vegetable,1.75,F,4,2369,area,infeasible,,,,,,
+300 g per vegetable,1.75,F,4,2369,light,infeasible,,,,,,
+"300 g per vegetable, iron 10%",1.75,F,4,2369,area,71.35,2990.8,12/13/14/16/20,kcal,266.0,168.47,102.45
+"300 g per vegetable, iron 10%",1.75,F,4,2369,light,87.87,2714.7,12/13/16/20,kcal,241.44,152.91,92.99
+150 g per vegetable,1.75,F,4,2369,area,infeasible,,,,,,
+150 g per vegetable,1.75,F,4,2369,light,infeasible,,,,,,
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,73.88,3070.7,12/13/14/16/20/21,calcium;kcal,273.1,172.96,105.18
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,86.28,2775.9,12/13/16/20/21,calcium;kcal,246.88,156.36,95.08
+base,1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+base,1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+no intake limits,1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+no intake limits,1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+base,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+base,1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+no intake limits,1.75,M,2,3006,area,18.57,235.3,16,zinc,20.93,13.25,8.06
+no intake limits,1.75,M,2,3006,light,18.57,235.3,16,zinc,20.93,13.25,8.06
+base,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+base,1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+no intake limits,1.75,M,3,3006,area,22.16,440.5,12/16,zinc;kcal,39.18,24.81,15.09
+no intake limits,1.75,M,3,3006,light,22.21,281.5,16,kcal,25.03,15.85,9.64
+base,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+base,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+no intake limits,1.75,M,4,3006,area,44.17,1373.1,12/16,fat;kcal,122.12,77.34,47.03
+no intake limits,1.75,M,4,3006,light,44.42,562.9,16,kcal,50.07,31.71,19.28
+iron 10%,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+iron 10%,1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+zinc moderate,1.75,M,2,3006,area,28.56,1103.4,12/13/14/16/20,vitE;niacin;pantothenate;iron,98.14,62.15,37.8
+zinc moderate,1.75,M,2,3006,light,40.5,752.3,12/13/14/16,vitE;niacin;pantothenate;iron,66.91,42.38,25.77
+unlisted digestibility 85%,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+unlisted digestibility 85%,1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+protein WHO 2007 form,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+protein WHO 2007 form,1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+calcium 950 mg (EFSA),1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+calcium 950 mg (EFSA),1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"calcium 950 mg, iron 10%",1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+"calcium 950 mg, iron 10%",1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+iron 10%,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+iron 10%,1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+zinc moderate,1.75,M,3,3006,area,35.74,1769.3,12/13/16/20,vitE;LA;kcal,157.35,99.66,60.6
+zinc moderate,1.75,M,3,3006,light,55.08,1044.2,12/13/16,kcal,92.87,58.82,35.77
+unlisted digestibility 85%,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+unlisted digestibility 85%,1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+protein WHO 2007 form,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+protein WHO 2007 form,1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+calcium 950 mg (EFSA),1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+calcium 950 mg (EFSA),1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"calcium 950 mg, iron 10%",1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+"calcium 950 mg, iron 10%",1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+iron 10%,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+iron 10%,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+zinc moderate,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+zinc moderate,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+unlisted digestibility 85%,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+unlisted digestibility 85%,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+protein WHO 2007 form,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+protein WHO 2007 form,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+calcium 950 mg (EFSA),1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+calcium 950 mg (EFSA),1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+"calcium 950 mg, iron 10%",1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+"calcium 950 mg, iron 10%",1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+folate 50% lost from vegetables,1.75,M,1,3006,area,7.18,97.2,12/16,folate,8.64,5.47,3.33
+folate 50% lost from vegetables,1.75,M,1,3006,light,9.12,85.0,12/16,folate,7.56,4.79,2.91
+vitamin A 1:6/1:12,1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+vitamin A 1:6/1:12,1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+"folate 50% lost from vegetables, iron 10%",1.75,M,1,3006,area,7.18,97.2,12/16,folate,8.64,5.47,3.33
+"folate 50% lost from vegetables, iron 10%",1.75,M,1,3006,light,9.12,85.0,12/16,folate,7.56,4.79,2.91
+"vitamin A 1:6/1:12, iron 10%",1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+"vitamin A 1:6/1:12, iron 10%",1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+folate 50% lost from vegetables,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+folate 50% lost from vegetables,1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+vitamin A 1:6/1:12,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+vitamin A 1:6/1:12,1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+folate 50% lost from vegetables,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+folate 50% lost from vegetables,1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+vitamin A 1:6/1:12,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+vitamin A 1:6/1:12,1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+folate 50% lost from vegetables,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+folate 50% lost from vegetables,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+vitamin A 1:6/1:12,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+vitamin A 1:6/1:12,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+all crops raw,1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+all crops raw,1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+soybean boiled 15/20 min,1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+soybean boiled 15/20 min,1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+EAT-Lancet limits fixed,1.75,M,1,3006,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+EAT-Lancet limits fixed,1.75,M,1,3006,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+copper EFSA AI,1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+copper EFSA AI,1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+"all crops raw, iron 10%",1.75,M,1,3006,area,3.34,42.3,16,folate,3.76,2.38,1.45
+"all crops raw, iron 10%",1.75,M,1,3006,light,3.34,42.3,16,folate,3.76,2.38,1.45
+"EAT-Lancet limits fixed, iron 10%",1.75,M,1,3006,area,3.38,43.3,12/16,folate,3.85,2.44,1.48
+"EAT-Lancet limits fixed, iron 10%",1.75,M,1,3006,light,3.54,42.3,12/16,folate,3.76,2.38,1.45
+all crops raw,1.75,M,2,3006,area,36.71,1905.1,12/13/16/20,vitE;zinc;LA,169.44,107.31,65.26
+all crops raw,1.75,M,2,3006,light,45.31,972.8,12/13/16/20,vitE;pantothenate;zinc,86.52,54.79,33.32
+soybean boiled 15/20 min,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+soybean boiled 15/20 min,1.75,M,2,3006,light,42.9,1223.4,12/13/16/20,pantothenate;zinc,108.81,68.91,41.91
+EAT-Lancet limits fixed,1.75,M,2,3006,area,39.14,2048.0,12/13/16/20,vitE;zinc;LA,182.14,115.36,70.15
+EAT-Lancet limits fixed,1.75,M,2,3006,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+copper EFSA AI,1.75,M,2,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+copper EFSA AI,1.75,M,2,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"all crops raw, iron 10%",1.75,M,2,3006,area,36.71,1905.1,12/13/16/20,vitE;zinc;LA,169.44,107.31,65.26
+"all crops raw, iron 10%",1.75,M,2,3006,light,45.31,972.8,12/13/16/20,vitE;pantothenate;zinc,86.52,54.79,33.32
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,area,39.14,2048.0,12/13/16/20,vitE;zinc;LA,182.14,115.36,70.15
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+all crops raw,1.75,M,3,3006,area,36.71,1905.1,12/13/16/20,vitE;zinc;LA,169.44,107.31,65.26
+all crops raw,1.75,M,3,3006,light,55.08,1044.2,12/13/16,kcal,92.87,58.82,35.77
+soybean boiled 15/20 min,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+soybean boiled 15/20 min,1.75,M,3,3006,light,44.14,1223.8,12/13/16/20,pantothenate;zinc;kcal,108.84,68.93,41.92
+EAT-Lancet limits fixed,1.75,M,3,3006,area,39.14,2048.0,12/13/16/20,vitE;zinc;LA,182.14,115.36,70.15
+EAT-Lancet limits fixed,1.75,M,3,3006,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+copper EFSA AI,1.75,M,3,3006,area,37.55,1975.6,12/13/16/20,vitE;zinc;LA,175.7,111.28,67.67
+copper EFSA AI,1.75,M,3,3006,light,44.55,1223.9,12/13/16/20,niacin;pantothenate;zinc,108.85,68.94,41.92
+"all crops raw, iron 10%",1.75,M,3,3006,area,36.71,1905.1,12/13/16/20,vitE;zinc;LA,169.44,107.31,65.26
+"all crops raw, iron 10%",1.75,M,3,3006,light,55.08,1044.2,12/13/16,kcal,92.87,58.82,35.77
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,area,39.14,2048.0,12/13/16/20,vitE;zinc;LA,182.14,115.36,70.15
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,light,45.47,1526.1,12/13/16/20,vitE;pantothenate;zinc,135.73,85.96,52.27
+all crops raw,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+all crops raw,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+soybean boiled 15/20 min,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+soybean boiled 15/20 min,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+EAT-Lancet limits fixed,1.75,M,4,3006,area,infeasible,,,,,,
+EAT-Lancet limits fixed,1.75,M,4,3006,light,infeasible,,,,,,
+copper EFSA AI,1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+copper EFSA AI,1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+"all crops raw, iron 10%",1.75,M,4,3006,area,85.3,3638.0,12/13/14/16/20,kcal,323.56,204.92,124.61
+"all crops raw, iron 10%",1.75,M,4,3006,light,102.78,3322.2,12/13/16/20,kcal,295.47,187.13,113.79
+"EAT-Lancet limits fixed, iron 10%",1.75,M,4,3006,area,infeasible,,,,,,
+"EAT-Lancet limits fixed, iron 10%",1.75,M,4,3006,light,infeasible,,,,,,
+300 g per vegetable,1.75,M,1,3006,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+300 g per vegetable,1.75,M,1,3006,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+"300 g per vegetable, iron 10%",1.75,M,1,3006,area,3.56,47.8,12/16,folate,4.25,2.69,1.64
+"300 g per vegetable, iron 10%",1.75,M,1,3006,light,4.4,42.5,12/16,folate,3.78,2.39,1.46
+150 g per vegetable,1.75,M,1,3006,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+150 g per vegetable,1.75,M,1,3006,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+"150 g per vegetable, iron 10%",1.75,M,1,3006,area,3.72,49.8,12/16,folate,4.43,2.8,1.7
+"150 g per vegetable, iron 10%",1.75,M,1,3006,light,4.81,43.0,12/16,folate,3.82,2.42,1.47
+300 g per vegetable,1.75,M,2,3006,area,40.3,2095.3,12/13/16/20,vitE;calcium;zinc;LA,186.35,118.02,71.77
+300 g per vegetable,1.75,M,2,3006,light,70.67,1252.1,12/13/14/16,pantothenate;zinc,111.36,70.53,42.89
+"300 g per vegetable, iron 10%",1.75,M,2,3006,area,40.3,2095.3,12/13/16/20,vitE;calcium;zinc;LA,186.35,118.02,71.77
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,70.67,1252.1,12/13/14/16,pantothenate;zinc,111.36,70.53,42.89
+150 g per vegetable,1.75,M,2,3006,area,45.96,1741.6,12/13/14/16/20/21,vitE;pantothenate;calcium;zinc,154.89,98.1,59.66
+150 g per vegetable,1.75,M,2,3006,light,79.27,1414.9,12/13/14/16/20/21,pantothenate;zinc,125.83,79.69,48.46
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,45.96,1741.6,12/13/14/16/20/21,vitE;pantothenate;calcium;zinc,154.89,98.1,59.66
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,79.27,1414.9,12/13/14/16/20/21,pantothenate;zinc,125.83,79.69,48.46
+300 g per vegetable,1.75,M,3,3006,area,40.3,2095.3,12/13/16/20,vitE;calcium;zinc;LA,186.35,118.02,71.77
+300 g per vegetable,1.75,M,3,3006,light,70.67,1252.1,12/13/14/16,pantothenate;zinc,111.36,70.53,42.89
+"300 g per vegetable, iron 10%",1.75,M,3,3006,area,40.3,2095.3,12/13/16/20,vitE;calcium;zinc;LA,186.35,118.02,71.77
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,70.67,1252.1,12/13/14/16,pantothenate;zinc,111.36,70.53,42.89
+150 g per vegetable,1.75,M,3,3006,area,45.96,1741.6,12/13/14/16/20/21,vitE;pantothenate;calcium;zinc,154.89,98.1,59.66
+150 g per vegetable,1.75,M,3,3006,light,79.27,1414.9,12/13/14/16/20/21,pantothenate;zinc,125.83,79.69,48.46
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,45.96,1741.6,12/13/14/16/20/21,vitE;pantothenate;calcium;zinc,154.89,98.1,59.66
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,79.27,1414.9,12/13/14/16/20/21,pantothenate;zinc,125.83,79.69,48.46
+300 g per vegetable,1.75,M,4,3006,area,91.69,3822.4,12/13/14/16/20,kcal,339.96,215.31,130.93
+300 g per vegetable,1.75,M,4,3006,light,111.02,3471.6,12/13/16/20,kcal,308.76,195.55,118.91
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,91.69,3822.4,12/13/14/16/20,kcal,339.96,215.31,130.93
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,111.02,3471.6,12/13/16/20,kcal,308.76,195.55,118.91
+150 g per vegetable,1.75,M,4,3006,area,94.45,3933.9,12/13/14/16/20,kcal,349.87,221.59,134.75
+150 g per vegetable,1.75,M,4,3006,light,110.85,3534.3,12/13/16/20,kcal,314.33,199.08,121.06
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,94.45,3933.9,12/13/14/16/20,kcal,349.87,221.59,134.75
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,110.85,3534.3,12/13/16/20,kcal,314.33,199.08,121.06

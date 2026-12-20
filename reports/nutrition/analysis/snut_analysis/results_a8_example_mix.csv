@@ -1,508 +1,2166 @@
-scenario,sex,tier,kcal,objective,crop,m2,g_fresh_per_day
-base,F,1,2400,area,soybean,1.032,7.0
-base,F,1,2400,area,baby kale,3.103,600.0
-base,F,1,2400,light,soybean,1.032,7.0
-base,F,1,2400,light,baby kale,3.103,600.0
-no intake limits,F,1,2400,area,baby kale,3.337,645.0
-no intake limits,F,1,2400,light,baby kale,3.337,645.0
-no intake limits,F,2,2400,area,baby kale,19.009,3675.0
-no intake limits,F,2,2400,light,baby kale,19.009,3675.0
-no intake limits,F,3,2400,area,baby kale,19.009,3675.0
-no intake limits,F,3,2400,light,baby kale,19.009,3675.0
-no intake limits,F,4,2400,area,potato,21.187,1879.0
-no intake limits,F,4,2400,area,baby kale,14.089,2724.0
-no intake limits,F,4,2400,light,baby kale,35.468,6857.0
-iron 10%,F,2,2400,area,soybean,13.572,98.0
-iron 10%,F,2,2400,area,peanut (high light),6.304,18.0
-iron 10%,F,2,2400,area,sweet potato,1.658,100.0
-iron 10%,F,2,2400,area,baby kale,3.103,600.0
-iron 10%,F,2,2400,area,wheat,7.097,92.0
-iron 10%,F,2,2400,light,soybean,14.242,103.0
-iron 10%,F,2,2400,light,peanut (low light),29.076,66.0
-iron 10%,F,2,2400,light,sweet potato,1.658,100.0
-iron 10%,F,2,2400,light,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",F,2,2400,area,soybean,13.572,98.0
-"calcium 950 mg, iron 10%",F,2,2400,area,peanut (high light),6.304,18.0
-"calcium 950 mg, iron 10%",F,2,2400,area,sweet potato,1.658,100.0
-"calcium 950 mg, iron 10%",F,2,2400,area,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",F,2,2400,area,wheat,7.097,92.0
-"calcium 950 mg, iron 10%",F,2,2400,light,soybean,14.242,103.0
-"calcium 950 mg, iron 10%",F,2,2400,light,peanut (low light),29.076,66.0
-"calcium 950 mg, iron 10%",F,2,2400,light,sweet potato,1.658,100.0
-"calcium 950 mg, iron 10%",F,2,2400,light,baby kale,3.103,600.0
-iron 10%,F,3,2400,area,soybean,12.805,93.0
-iron 10%,F,3,2400,area,peanut (high light),5.151,15.0
-iron 10%,F,3,2400,area,sweet potato,1.658,100.0
-iron 10%,F,3,2400,area,baby kale,3.103,600.0
-iron 10%,F,3,2400,area,wheat,9.565,124.0
-iron 10%,F,3,2400,light,soybean,19.389,140.0
-iron 10%,F,3,2400,light,peanut (low light),21.694,49.0
-iron 10%,F,3,2400,light,sweet potato,1.658,100.0
-iron 10%,F,3,2400,light,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",F,3,2400,area,soybean,12.805,93.0
-"calcium 950 mg, iron 10%",F,3,2400,area,peanut (high light),5.151,15.0
-"calcium 950 mg, iron 10%",F,3,2400,area,sweet potato,1.658,100.0
-"calcium 950 mg, iron 10%",F,3,2400,area,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",F,3,2400,area,wheat,9.565,124.0
-"calcium 950 mg, iron 10%",F,3,2400,light,soybean,19.389,140.0
-"calcium 950 mg, iron 10%",F,3,2400,light,peanut (low light),21.694,49.0
-"calcium 950 mg, iron 10%",F,3,2400,light,sweet potato,1.658,100.0
-"calcium 950 mg, iron 10%",F,3,2400,light,baby kale,3.103,600.0
-iron 10%,F,4,2400,area,soybean,20.736,150.0
-iron 10%,F,4,2400,area,peanut (high light),14.382,41.0
-iron 10%,F,4,2400,area,sweet potato,1.658,100.0
-iron 10%,F,4,2400,area,baby kale,3.103,600.0
-iron 10%,F,4,2400,area,wheat,28.221,367.0
-iron 10%,F,4,2400,light,soybean,20.736,150.0
-iron 10%,F,4,2400,light,peanut (low light),33.133,75.0
-iron 10%,F,4,2400,light,potato,1.128,100.0
-iron 10%,F,4,2400,light,baby kale,3.103,600.0
-iron 10%,F,4,2400,light,wheat,23.959,312.0
-"calcium 950 mg, iron 10%",F,4,2400,area,soybean,20.736,150.0
-"calcium 950 mg, iron 10%",F,4,2400,area,peanut (high light),14.382,41.0
-"calcium 950 mg, iron 10%",F,4,2400,area,sweet potato,1.658,100.0
-"calcium 950 mg, iron 10%",F,4,2400,area,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",F,4,2400,area,wheat,28.221,367.0
-"calcium 950 mg, iron 10%",F,4,2400,light,soybean,20.736,150.0
-"calcium 950 mg, iron 10%",F,4,2400,light,peanut (low light),33.133,75.0
-"calcium 950 mg, iron 10%",F,4,2400,light,potato,1.128,100.0
-"calcium 950 mg, iron 10%",F,4,2400,light,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",F,4,2400,light,wheat,23.959,312.0
-folate 50% lost,F,1,2400,area,soybean,15.777,114.0
-folate 50% lost,F,1,2400,area,baby kale,3.103,600.0
-folate 50% lost,F,1,2400,light,soybean,15.777,114.0
-folate 50% lost,F,1,2400,light,baby kale,3.103,600.0
-vitamin A 1:6/1:12,F,1,2400,area,soybean,1.032,7.0
-vitamin A 1:6/1:12,F,1,2400,area,baby kale,3.103,600.0
-vitamin A 1:6/1:12,F,1,2400,light,soybean,1.032,7.0
-vitamin A 1:6/1:12,F,1,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,1,2400,area,soybean,15.777,114.0
-"folate 50% lost, iron 10%",F,1,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,1,2400,light,soybean,15.777,114.0
-"folate 50% lost, iron 10%",F,1,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,1,2400,area,soybean,1.032,7.0
-"vitamin A 1:6/1:12, iron 10%",F,1,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,1,2400,light,soybean,1.032,7.0
-"vitamin A 1:6/1:12, iron 10%",F,1,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,2,2400,area,soybean,13.572,98.0
-"folate 50% lost, iron 10%",F,2,2400,area,peanut (high light),6.304,18.0
-"folate 50% lost, iron 10%",F,2,2400,area,sweet potato,1.658,100.0
-"folate 50% lost, iron 10%",F,2,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,2,2400,area,wheat,7.097,92.0
-"folate 50% lost, iron 10%",F,2,2400,light,soybean,14.242,103.0
-"folate 50% lost, iron 10%",F,2,2400,light,peanut (low light),29.076,66.0
-"folate 50% lost, iron 10%",F,2,2400,light,sweet potato,1.658,100.0
-"folate 50% lost, iron 10%",F,2,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,soybean,13.572,98.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,peanut (high light),6.304,18.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,sweet potato,1.658,100.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,wheat,7.097,92.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,soybean,14.242,103.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,peanut (low light),29.076,66.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,sweet potato,1.658,100.0
-"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,3,2400,area,soybean,12.805,93.0
-"folate 50% lost, iron 10%",F,3,2400,area,peanut (high light),5.151,15.0
-"folate 50% lost, iron 10%",F,3,2400,area,sweet potato,1.658,100.0
-"folate 50% lost, iron 10%",F,3,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,3,2400,area,wheat,9.565,124.0
-"folate 50% lost, iron 10%",F,3,2400,light,soybean,19.389,140.0
-"folate 50% lost, iron 10%",F,3,2400,light,peanut (low light),21.694,49.0
-"folate 50% lost, iron 10%",F,3,2400,light,sweet potato,1.658,100.0
-"folate 50% lost, iron 10%",F,3,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,soybean,12.805,93.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,peanut (high light),5.151,15.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,sweet potato,1.658,100.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,wheat,9.565,124.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,soybean,19.389,140.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,peanut (low light),21.694,49.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,sweet potato,1.658,100.0
-"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,4,2400,area,soybean,20.736,150.0
-"folate 50% lost, iron 10%",F,4,2400,area,peanut (high light),14.382,41.0
-"folate 50% lost, iron 10%",F,4,2400,area,sweet potato,1.658,100.0
-"folate 50% lost, iron 10%",F,4,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,4,2400,area,wheat,28.221,367.0
-"folate 50% lost, iron 10%",F,4,2400,light,soybean,20.736,150.0
-"folate 50% lost, iron 10%",F,4,2400,light,peanut (low light),33.133,75.0
-"folate 50% lost, iron 10%",F,4,2400,light,potato,1.128,100.0
-"folate 50% lost, iron 10%",F,4,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",F,4,2400,light,wheat,23.959,312.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,soybean,20.736,150.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,peanut (high light),14.382,41.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,sweet potato,1.658,100.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,wheat,28.221,367.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,soybean,20.736,150.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,peanut (low light),33.133,75.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,potato,1.128,100.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,wheat,23.959,312.0
-base,M,1,2400,area,soybean,1.032,7.0
-base,M,1,2400,area,baby kale,3.103,600.0
-base,M,1,2400,light,soybean,1.032,7.0
-base,M,1,2400,light,baby kale,3.103,600.0
-no intake limits,M,1,2400,area,baby kale,3.337,645.0
-no intake limits,M,1,2400,light,baby kale,3.337,645.0
-base,M,2,2400,area,soybean,5.05,37.0
-base,M,2,2400,area,peanut (high light),9.632,28.0
-base,M,2,2400,area,baby kale,3.103,600.0
-base,M,2,2400,area,wheat,26.018,338.0
-base,M,2,2400,light,soybean,20.736,150.0
-base,M,2,2400,light,peanut (low light),20.087,45.0
-base,M,2,2400,light,potato,1.128,100.0
-base,M,2,2400,light,baby kale,3.103,600.0
-base,M,2,2400,light,wheat,7.366,96.0
-no intake limits,M,2,2400,area,baby kale,18.568,3590.0
-no intake limits,M,2,2400,light,baby kale,18.568,3590.0
-base,M,3,2400,area,soybean,5.05,37.0
-base,M,3,2400,area,peanut (high light),9.632,28.0
-base,M,3,2400,area,baby kale,3.103,600.0
-base,M,3,2400,area,wheat,26.018,338.0
-base,M,3,2400,light,soybean,20.736,150.0
-base,M,3,2400,light,peanut (low light),20.087,45.0
-base,M,3,2400,light,potato,1.128,100.0
-base,M,3,2400,light,baby kale,3.103,600.0
-base,M,3,2400,light,wheat,7.366,96.0
-no intake limits,M,3,2400,area,baby kale,18.568,3590.0
-no intake limits,M,3,2400,light,baby kale,18.568,3590.0
-base,M,4,2400,area,soybean,20.736,150.0
-base,M,4,2400,area,peanut (high light),14.382,41.0
-base,M,4,2400,area,sweet potato,1.658,100.0
-base,M,4,2400,area,baby kale,3.103,600.0
-base,M,4,2400,area,wheat,28.221,367.0
-base,M,4,2400,light,soybean,20.736,150.0
-base,M,4,2400,light,peanut (low light),33.133,75.0
-base,M,4,2400,light,potato,1.128,100.0
-base,M,4,2400,light,baby kale,3.103,600.0
-base,M,4,2400,light,wheat,23.959,312.0
-no intake limits,M,4,2400,area,potato,25.753,2284.0
-no intake limits,M,4,2400,area,baby kale,9.481,1833.0
-no intake limits,M,4,2400,light,baby kale,35.468,6857.0
-iron 10%,M,2,2400,area,soybean,4.396,32.0
-iron 10%,M,2,2400,area,peanut (high light),9.397,27.0
-iron 10%,M,2,2400,area,baby kale,3.103,600.0
-iron 10%,M,2,2400,area,wheat,26.754,348.0
-iron 10%,M,2,2400,light,soybean,20.736,150.0
-iron 10%,M,2,2400,light,peanut (low light),20.087,45.0
-iron 10%,M,2,2400,light,potato,1.128,100.0
-iron 10%,M,2,2400,light,baby kale,3.103,600.0
-iron 10%,M,2,2400,light,wheat,7.366,96.0
-zinc moderate,M,2,2400,area,soybean,11.998,87.0
-zinc moderate,M,2,2400,area,peanut (high light),19.741,57.0
-zinc moderate,M,2,2400,area,sweet potato,1.658,100.0
-zinc moderate,M,2,2400,area,baby kale,3.103,600.0
-zinc moderate,M,2,2400,area,wheat,2.309,30.0
-zinc moderate,M,2,2400,light,soybean,12.216,88.0
-zinc moderate,M,2,2400,light,peanut (low light),31.982,72.0
-zinc moderate,M,2,2400,light,sweet potato,1.658,100.0
-zinc moderate,M,2,2400,light,baby kale,3.103,600.0
-unlisted digestibility 85%,M,2,2400,area,soybean,5.05,37.0
-unlisted digestibility 85%,M,2,2400,area,peanut (high light),9.632,28.0
-unlisted digestibility 85%,M,2,2400,area,baby kale,3.103,600.0
-unlisted digestibility 85%,M,2,2400,area,wheat,26.018,338.0
-unlisted digestibility 85%,M,2,2400,light,soybean,20.736,150.0
-unlisted digestibility 85%,M,2,2400,light,peanut (low light),20.087,45.0
-unlisted digestibility 85%,M,2,2400,light,potato,1.128,100.0
-unlisted digestibility 85%,M,2,2400,light,baby kale,3.103,600.0
-unlisted digestibility 85%,M,2,2400,light,wheat,7.366,96.0
-protein WHO 2007 form,M,2,2400,area,soybean,5.05,37.0
-protein WHO 2007 form,M,2,2400,area,peanut (high light),9.632,28.0
-protein WHO 2007 form,M,2,2400,area,baby kale,3.103,600.0
-protein WHO 2007 form,M,2,2400,area,wheat,26.018,338.0
-protein WHO 2007 form,M,2,2400,light,soybean,20.736,150.0
-protein WHO 2007 form,M,2,2400,light,peanut (low light),20.087,45.0
-protein WHO 2007 form,M,2,2400,light,potato,1.128,100.0
-protein WHO 2007 form,M,2,2400,light,baby kale,3.103,600.0
-protein WHO 2007 form,M,2,2400,light,wheat,7.366,96.0
-calcium 950 mg (EFSA),M,2,2400,area,soybean,5.05,37.0
-calcium 950 mg (EFSA),M,2,2400,area,peanut (high light),9.632,28.0
-calcium 950 mg (EFSA),M,2,2400,area,baby kale,3.103,600.0
-calcium 950 mg (EFSA),M,2,2400,area,wheat,26.018,338.0
-calcium 950 mg (EFSA),M,2,2400,light,soybean,20.736,150.0
-calcium 950 mg (EFSA),M,2,2400,light,peanut (low light),20.087,45.0
-calcium 950 mg (EFSA),M,2,2400,light,potato,1.128,100.0
-calcium 950 mg (EFSA),M,2,2400,light,baby kale,3.103,600.0
-calcium 950 mg (EFSA),M,2,2400,light,wheat,7.366,96.0
-"calcium 950 mg, iron 10%",M,2,2400,area,soybean,4.396,32.0
-"calcium 950 mg, iron 10%",M,2,2400,area,peanut (high light),9.397,27.0
-"calcium 950 mg, iron 10%",M,2,2400,area,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",M,2,2400,area,wheat,26.754,348.0
-"calcium 950 mg, iron 10%",M,2,2400,light,soybean,20.736,150.0
-"calcium 950 mg, iron 10%",M,2,2400,light,peanut (low light),20.087,45.0
-"calcium 950 mg, iron 10%",M,2,2400,light,potato,1.128,100.0
-"calcium 950 mg, iron 10%",M,2,2400,light,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",M,2,2400,light,wheat,7.366,96.0
-iron 10%,M,3,2400,area,soybean,4.396,32.0
-iron 10%,M,3,2400,area,peanut (high light),9.397,27.0
-iron 10%,M,3,2400,area,baby kale,3.103,600.0
-iron 10%,M,3,2400,area,wheat,26.754,348.0
-iron 10%,M,3,2400,light,soybean,20.736,150.0
-iron 10%,M,3,2400,light,peanut (low light),20.087,45.0
-iron 10%,M,3,2400,light,potato,1.128,100.0
-iron 10%,M,3,2400,light,baby kale,3.103,600.0
-iron 10%,M,3,2400,light,wheat,7.366,96.0
-zinc moderate,M,3,2400,area,soybean,10.795,78.0
-zinc moderate,M,3,2400,area,peanut (high light),17.933,52.0
-zinc moderate,M,3,2400,area,sweet potato,1.658,100.0
-zinc moderate,M,3,2400,area,baby kale,3.103,600.0
-zinc moderate,M,3,2400,area,wheat,6.178,80.0
-zinc moderate,M,3,2400,light,soybean,18.152,131.0
-zinc moderate,M,3,2400,light,peanut (low light),24.882,56.0
-zinc moderate,M,3,2400,light,potato,0.126,11.0
-zinc moderate,M,3,2400,light,sweet potato,1.473,89.0
-zinc moderate,M,3,2400,light,baby kale,3.103,600.0
-unlisted digestibility 85%,M,3,2400,area,soybean,5.05,37.0
-unlisted digestibility 85%,M,3,2400,area,peanut (high light),9.632,28.0
-unlisted digestibility 85%,M,3,2400,area,baby kale,3.103,600.0
-unlisted digestibility 85%,M,3,2400,area,wheat,26.018,338.0
-unlisted digestibility 85%,M,3,2400,light,soybean,20.736,150.0
-unlisted digestibility 85%,M,3,2400,light,peanut (low light),20.087,45.0
-unlisted digestibility 85%,M,3,2400,light,potato,1.128,100.0
-unlisted digestibility 85%,M,3,2400,light,baby kale,3.103,600.0
-unlisted digestibility 85%,M,3,2400,light,wheat,7.366,96.0
-protein WHO 2007 form,M,3,2400,area,soybean,5.05,37.0
-protein WHO 2007 form,M,3,2400,area,peanut (high light),9.632,28.0
-protein WHO 2007 form,M,3,2400,area,baby kale,3.103,600.0
-protein WHO 2007 form,M,3,2400,area,wheat,26.018,338.0
-protein WHO 2007 form,M,3,2400,light,soybean,20.736,150.0
-protein WHO 2007 form,M,3,2400,light,peanut (low light),20.087,45.0
-protein WHO 2007 form,M,3,2400,light,potato,1.128,100.0
-protein WHO 2007 form,M,3,2400,light,baby kale,3.103,600.0
-protein WHO 2007 form,M,3,2400,light,wheat,7.366,96.0
-calcium 950 mg (EFSA),M,3,2400,area,soybean,5.05,37.0
-calcium 950 mg (EFSA),M,3,2400,area,peanut (high light),9.632,28.0
-calcium 950 mg (EFSA),M,3,2400,area,baby kale,3.103,600.0
-calcium 950 mg (EFSA),M,3,2400,area,wheat,26.018,338.0
-calcium 950 mg (EFSA),M,3,2400,light,soybean,20.736,150.0
-calcium 950 mg (EFSA),M,3,2400,light,peanut (low light),20.087,45.0
-calcium 950 mg (EFSA),M,3,2400,light,potato,1.128,100.0
-calcium 950 mg (EFSA),M,3,2400,light,baby kale,3.103,600.0
-calcium 950 mg (EFSA),M,3,2400,light,wheat,7.366,96.0
-"calcium 950 mg, iron 10%",M,3,2400,area,soybean,4.396,32.0
-"calcium 950 mg, iron 10%",M,3,2400,area,peanut (high light),9.397,27.0
-"calcium 950 mg, iron 10%",M,3,2400,area,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",M,3,2400,area,wheat,26.754,348.0
-"calcium 950 mg, iron 10%",M,3,2400,light,soybean,20.736,150.0
-"calcium 950 mg, iron 10%",M,3,2400,light,peanut (low light),20.087,45.0
-"calcium 950 mg, iron 10%",M,3,2400,light,potato,1.128,100.0
-"calcium 950 mg, iron 10%",M,3,2400,light,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",M,3,2400,light,wheat,7.366,96.0
-iron 10%,M,4,2400,area,soybean,20.736,150.0
-iron 10%,M,4,2400,area,peanut (high light),14.382,41.0
-iron 10%,M,4,2400,area,sweet potato,1.658,100.0
-iron 10%,M,4,2400,area,baby kale,3.103,600.0
-iron 10%,M,4,2400,area,wheat,28.221,367.0
-iron 10%,M,4,2400,light,soybean,20.736,150.0
-iron 10%,M,4,2400,light,peanut (low light),33.133,75.0
-iron 10%,M,4,2400,light,potato,1.128,100.0
-iron 10%,M,4,2400,light,baby kale,3.103,600.0
-iron 10%,M,4,2400,light,wheat,23.959,312.0
-zinc moderate,M,4,2400,area,soybean,20.736,150.0
-zinc moderate,M,4,2400,area,peanut (high light),14.382,41.0
-zinc moderate,M,4,2400,area,sweet potato,1.658,100.0
-zinc moderate,M,4,2400,area,baby kale,3.103,600.0
-zinc moderate,M,4,2400,area,wheat,28.221,367.0
-zinc moderate,M,4,2400,light,soybean,20.736,150.0
-zinc moderate,M,4,2400,light,peanut (low light),33.133,75.0
-zinc moderate,M,4,2400,light,potato,1.128,100.0
-zinc moderate,M,4,2400,light,baby kale,3.103,600.0
-zinc moderate,M,4,2400,light,wheat,23.959,312.0
-unlisted digestibility 85%,M,4,2400,area,soybean,20.736,150.0
-unlisted digestibility 85%,M,4,2400,area,peanut (high light),14.382,41.0
-unlisted digestibility 85%,M,4,2400,area,sweet potato,1.658,100.0
-unlisted digestibility 85%,M,4,2400,area,baby kale,3.103,600.0
-unlisted digestibility 85%,M,4,2400,area,wheat,28.221,367.0
-unlisted digestibility 85%,M,4,2400,light,soybean,20.736,150.0
-unlisted digestibility 85%,M,4,2400,light,peanut (low light),33.133,75.0
-unlisted digestibility 85%,M,4,2400,light,potato,1.128,100.0
-unlisted digestibility 85%,M,4,2400,light,baby kale,3.103,600.0
-unlisted digestibility 85%,M,4,2400,light,wheat,23.959,312.0
-protein WHO 2007 form,M,4,2400,area,soybean,20.736,150.0
-protein WHO 2007 form,M,4,2400,area,peanut (high light),14.382,41.0
-protein WHO 2007 form,M,4,2400,area,sweet potato,1.658,100.0
-protein WHO 2007 form,M,4,2400,area,baby kale,3.103,600.0
-protein WHO 2007 form,M,4,2400,area,wheat,28.221,367.0
-protein WHO 2007 form,M,4,2400,light,soybean,20.736,150.0
-protein WHO 2007 form,M,4,2400,light,peanut (low light),33.133,75.0
-protein WHO 2007 form,M,4,2400,light,potato,1.128,100.0
-protein WHO 2007 form,M,4,2400,light,baby kale,3.103,600.0
-protein WHO 2007 form,M,4,2400,light,wheat,23.959,312.0
-calcium 950 mg (EFSA),M,4,2400,area,soybean,20.736,150.0
-calcium 950 mg (EFSA),M,4,2400,area,peanut (high light),14.382,41.0
-calcium 950 mg (EFSA),M,4,2400,area,sweet potato,1.658,100.0
-calcium 950 mg (EFSA),M,4,2400,area,baby kale,3.103,600.0
-calcium 950 mg (EFSA),M,4,2400,area,wheat,28.221,367.0
-calcium 950 mg (EFSA),M,4,2400,light,soybean,20.736,150.0
-calcium 950 mg (EFSA),M,4,2400,light,peanut (low light),33.133,75.0
-calcium 950 mg (EFSA),M,4,2400,light,potato,1.128,100.0
-calcium 950 mg (EFSA),M,4,2400,light,baby kale,3.103,600.0
-calcium 950 mg (EFSA),M,4,2400,light,wheat,23.959,312.0
-"calcium 950 mg, iron 10%",M,4,2400,area,soybean,20.736,150.0
-"calcium 950 mg, iron 10%",M,4,2400,area,peanut (high light),14.382,41.0
-"calcium 950 mg, iron 10%",M,4,2400,area,sweet potato,1.658,100.0
-"calcium 950 mg, iron 10%",M,4,2400,area,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",M,4,2400,area,wheat,28.221,367.0
-"calcium 950 mg, iron 10%",M,4,2400,light,soybean,20.736,150.0
-"calcium 950 mg, iron 10%",M,4,2400,light,peanut (low light),33.133,75.0
-"calcium 950 mg, iron 10%",M,4,2400,light,potato,1.128,100.0
-"calcium 950 mg, iron 10%",M,4,2400,light,baby kale,3.103,600.0
-"calcium 950 mg, iron 10%",M,4,2400,light,wheat,23.959,312.0
-folate 50% lost,M,1,2400,area,soybean,15.777,114.0
-folate 50% lost,M,1,2400,area,baby kale,3.103,600.0
-folate 50% lost,M,1,2400,light,soybean,15.777,114.0
-folate 50% lost,M,1,2400,light,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,1,2400,area,soybean,1.032,7.0
-vitamin A 1:6/1:12,M,1,2400,area,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,1,2400,light,soybean,1.032,7.0
-vitamin A 1:6/1:12,M,1,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,1,2400,area,soybean,15.777,114.0
-"folate 50% lost, iron 10%",M,1,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,1,2400,light,soybean,15.777,114.0
-"folate 50% lost, iron 10%",M,1,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,1,2400,area,soybean,1.032,7.0
-"vitamin A 1:6/1:12, iron 10%",M,1,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,1,2400,light,soybean,1.032,7.0
-"vitamin A 1:6/1:12, iron 10%",M,1,2400,light,baby kale,3.103,600.0
-folate 50% lost,M,2,2400,area,soybean,9.034,65.0
-folate 50% lost,M,2,2400,area,peanut (high light),11.063,32.0
-folate 50% lost,M,2,2400,area,baby kale,3.103,600.0
-folate 50% lost,M,2,2400,area,wheat,21.538,280.0
-folate 50% lost,M,2,2400,light,soybean,20.736,150.0
-folate 50% lost,M,2,2400,light,peanut (low light),20.087,45.0
-folate 50% lost,M,2,2400,light,potato,1.128,100.0
-folate 50% lost,M,2,2400,light,baby kale,3.103,600.0
-folate 50% lost,M,2,2400,light,wheat,7.366,96.0
-vitamin A 1:6/1:12,M,2,2400,area,soybean,5.05,37.0
-vitamin A 1:6/1:12,M,2,2400,area,peanut (high light),9.632,28.0
-vitamin A 1:6/1:12,M,2,2400,area,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,2,2400,area,wheat,26.018,338.0
-vitamin A 1:6/1:12,M,2,2400,light,soybean,20.736,150.0
-vitamin A 1:6/1:12,M,2,2400,light,peanut (low light),20.087,45.0
-vitamin A 1:6/1:12,M,2,2400,light,potato,1.128,100.0
-vitamin A 1:6/1:12,M,2,2400,light,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,2,2400,light,wheat,7.366,96.0
-"folate 50% lost, iron 10%",M,2,2400,area,soybean,9.034,65.0
-"folate 50% lost, iron 10%",M,2,2400,area,peanut (high light),11.063,32.0
-"folate 50% lost, iron 10%",M,2,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,2,2400,area,wheat,21.538,280.0
-"folate 50% lost, iron 10%",M,2,2400,light,soybean,20.736,150.0
-"folate 50% lost, iron 10%",M,2,2400,light,peanut (low light),20.087,45.0
-"folate 50% lost, iron 10%",M,2,2400,light,potato,1.128,100.0
-"folate 50% lost, iron 10%",M,2,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,2,2400,light,wheat,7.366,96.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,soybean,4.396,32.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,peanut (high light),9.397,27.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,wheat,26.754,348.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,soybean,20.736,150.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,peanut (low light),20.087,45.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,potato,1.128,100.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,wheat,7.366,96.0
-folate 50% lost,M,3,2400,area,soybean,9.034,65.0
-folate 50% lost,M,3,2400,area,peanut (high light),11.063,32.0
-folate 50% lost,M,3,2400,area,baby kale,3.103,600.0
-folate 50% lost,M,3,2400,area,wheat,21.538,280.0
-folate 50% lost,M,3,2400,light,soybean,20.736,150.0
-folate 50% lost,M,3,2400,light,peanut (low light),20.087,45.0
-folate 50% lost,M,3,2400,light,potato,1.128,100.0
-folate 50% lost,M,3,2400,light,baby kale,3.103,600.0
-folate 50% lost,M,3,2400,light,wheat,7.366,96.0
-vitamin A 1:6/1:12,M,3,2400,area,soybean,5.05,37.0
-vitamin A 1:6/1:12,M,3,2400,area,peanut (high light),9.632,28.0
-vitamin A 1:6/1:12,M,3,2400,area,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,3,2400,area,wheat,26.018,338.0
-vitamin A 1:6/1:12,M,3,2400,light,soybean,20.736,150.0
-vitamin A 1:6/1:12,M,3,2400,light,peanut (low light),20.087,45.0
-vitamin A 1:6/1:12,M,3,2400,light,potato,1.128,100.0
-vitamin A 1:6/1:12,M,3,2400,light,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,3,2400,light,wheat,7.366,96.0
-"folate 50% lost, iron 10%",M,3,2400,area,soybean,9.034,65.0
-"folate 50% lost, iron 10%",M,3,2400,area,peanut (high light),11.063,32.0
-"folate 50% lost, iron 10%",M,3,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,3,2400,area,wheat,21.538,280.0
-"folate 50% lost, iron 10%",M,3,2400,light,soybean,20.736,150.0
-"folate 50% lost, iron 10%",M,3,2400,light,peanut (low light),20.087,45.0
-"folate 50% lost, iron 10%",M,3,2400,light,potato,1.128,100.0
-"folate 50% lost, iron 10%",M,3,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,3,2400,light,wheat,7.366,96.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,soybean,4.396,32.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,peanut (high light),9.397,27.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,wheat,26.754,348.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,soybean,20.736,150.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,peanut (low light),20.087,45.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,potato,1.128,100.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,wheat,7.366,96.0
-folate 50% lost,M,4,2400,area,soybean,20.736,150.0
-folate 50% lost,M,4,2400,area,peanut (high light),14.382,41.0
-folate 50% lost,M,4,2400,area,sweet potato,1.658,100.0
-folate 50% lost,M,4,2400,area,baby kale,3.103,600.0
-folate 50% lost,M,4,2400,area,wheat,28.221,367.0
-folate 50% lost,M,4,2400,light,soybean,20.736,150.0
-folate 50% lost,M,4,2400,light,peanut (low light),33.133,75.0
-folate 50% lost,M,4,2400,light,potato,1.128,100.0
-folate 50% lost,M,4,2400,light,baby kale,3.103,600.0
-folate 50% lost,M,4,2400,light,wheat,23.959,312.0
-vitamin A 1:6/1:12,M,4,2400,area,soybean,20.736,150.0
-vitamin A 1:6/1:12,M,4,2400,area,peanut (high light),14.382,41.0
-vitamin A 1:6/1:12,M,4,2400,area,sweet potato,1.658,100.0
-vitamin A 1:6/1:12,M,4,2400,area,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,4,2400,area,wheat,28.221,367.0
-vitamin A 1:6/1:12,M,4,2400,light,soybean,20.736,150.0
-vitamin A 1:6/1:12,M,4,2400,light,peanut (low light),33.133,75.0
-vitamin A 1:6/1:12,M,4,2400,light,potato,1.128,100.0
-vitamin A 1:6/1:12,M,4,2400,light,baby kale,3.103,600.0
-vitamin A 1:6/1:12,M,4,2400,light,wheat,23.959,312.0
-"folate 50% lost, iron 10%",M,4,2400,area,soybean,20.736,150.0
-"folate 50% lost, iron 10%",M,4,2400,area,peanut (high light),14.382,41.0
-"folate 50% lost, iron 10%",M,4,2400,area,sweet potato,1.658,100.0
-"folate 50% lost, iron 10%",M,4,2400,area,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,4,2400,area,wheat,28.221,367.0
-"folate 50% lost, iron 10%",M,4,2400,light,soybean,20.736,150.0
-"folate 50% lost, iron 10%",M,4,2400,light,peanut (low light),33.133,75.0
-"folate 50% lost, iron 10%",M,4,2400,light,potato,1.128,100.0
-"folate 50% lost, iron 10%",M,4,2400,light,baby kale,3.103,600.0
-"folate 50% lost, iron 10%",M,4,2400,light,wheat,23.959,312.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,soybean,20.736,150.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,peanut (high light),14.382,41.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,sweet potato,1.658,100.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,wheat,28.221,367.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,soybean,20.736,150.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,peanut (low light),33.133,75.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,potato,1.128,100.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,baby kale,3.103,600.0
-"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,wheat,23.959,312.0
-2100 kcal,M,3,2100,area,soybean,6.228,45.0
-2100 kcal,M,3,2100,area,peanut (high light),10.056,29.0
-2100 kcal,M,3,2100,area,baby kale,3.103,600.0
-2100 kcal,M,3,2100,area,wheat,24.694,321.0
-2100 kcal,M,3,2100,light,soybean,20.736,150.0
-2100 kcal,M,3,2100,light,peanut (low light),20.087,45.0
-2100 kcal,M,3,2100,light,potato,1.128,100.0
-2100 kcal,M,3,2100,light,baby kale,3.103,600.0
-2100 kcal,M,3,2100,light,wheat,7.366,96.0
-2800 kcal,M,3,2800,area,soybean,5.05,37.0
-2800 kcal,M,3,2800,area,peanut (high light),9.632,28.0
-2800 kcal,M,3,2800,area,baby kale,3.103,600.0
-2800 kcal,M,3,2800,area,wheat,26.018,338.0
-2800 kcal,M,3,2800,light,soybean,20.736,150.0
-2800 kcal,M,3,2800,light,peanut (low light),20.087,45.0
-2800 kcal,M,3,2800,light,potato,1.128,100.0
-2800 kcal,M,3,2800,light,baby kale,3.103,600.0
-2800 kcal,M,3,2800,light,wheat,7.366,96.0
-2100 kcal,M,4,2100,area,soybean,20.704,150.0
-2100 kcal,M,4,2100,area,peanut (high light),5.265,15.0
-2100 kcal,M,4,2100,area,sweet potato,1.658,100.0
-2100 kcal,M,4,2100,area,baby kale,3.103,600.0
-2100 kcal,M,4,2100,area,wheat,24.694,321.0
-2100 kcal,M,4,2100,light,soybean,20.736,150.0
-2100 kcal,M,4,2100,light,peanut (low light),33.133,75.0
-2100 kcal,M,4,2100,light,potato,1.128,100.0
-2100 kcal,M,4,2100,light,baby kale,3.103,600.0
-2100 kcal,M,4,2100,light,wheat,16.903,220.0
+scenario,pal,sex,tier,kcal,objective,crop,m2,g_fresh_per_day
+base,1.55,F,1,2098,area,baby kale,2.42,468.0
+base,1.55,F,1,2098,area,spinach (high light),1.032,57.0
+base,1.55,F,1,2098,light,baby kale,2.42,468.0
+base,1.55,F,1,2098,light,spinach (low light),1.466,57.0
+no intake limits,1.55,F,1,2098,area,baby kale,3.337,645.0
+no intake limits,1.55,F,1,2098,light,baby kale,3.337,645.0
+no intake limits,1.55,F,2,2098,area,baby kale,19.009,3675.0
+no intake limits,1.55,F,2,2098,light,baby kale,19.009,3675.0
+no intake limits,1.55,F,3,2098,area,baby kale,19.009,3675.0
+no intake limits,1.55,F,3,2098,light,baby kale,19.009,3675.0
+no intake limits,1.55,F,4,2098,area,potato,15.215,1349.0
+no intake limits,1.55,F,4,2098,area,baby kale,15.652,3026.0
+no intake limits,1.55,F,4,2098,light,baby kale,31.005,5994.0
+iron 10%,1.55,F,2,2098,area,soybean,16.629,120.0
+iron 10%,1.55,F,2,2098,area,sweet potato,1.45,87.0
+iron 10%,1.55,F,2,2098,area,baby kale,2.316,448.0
+iron 10%,1.55,F,2,2098,area,spinach (high light),1.398,77.0
+iron 10%,1.55,F,2,2098,area,wheat,13.223,172.0
+iron 10%,1.55,F,2,2098,light,soybean,18.126,131.0
+iron 10%,1.55,F,2,2098,light,peanut (low light),28.963,66.0
+iron 10%,1.55,F,2,2098,light,sweet potato,1.45,87.0
+iron 10%,1.55,F,2,2098,light,baby kale,2.344,453.0
+iron 10%,1.55,F,2,2098,light,spinach (low light),1.843,71.0
+iron 10%,1.55,F,2,2098,light,wheat,3.056,40.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,area,soybean,16.629,120.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,area,baby kale,2.316,448.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,area,spinach (high light),1.398,77.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,area,wheat,13.223,172.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,light,baby kale,2.344,453.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,light,spinach (low light),1.843,71.0
+"calcium 950 mg, iron 10%",1.55,F,2,2098,light,wheat,3.056,40.0
+iron 10%,1.55,F,3,2098,area,soybean,16.629,120.0
+iron 10%,1.55,F,3,2098,area,sweet potato,1.45,87.0
+iron 10%,1.55,F,3,2098,area,baby kale,2.316,448.0
+iron 10%,1.55,F,3,2098,area,spinach (high light),1.398,77.0
+iron 10%,1.55,F,3,2098,area,wheat,13.223,172.0
+iron 10%,1.55,F,3,2098,light,soybean,18.126,131.0
+iron 10%,1.55,F,3,2098,light,peanut (low light),28.963,66.0
+iron 10%,1.55,F,3,2098,light,sweet potato,1.45,87.0
+iron 10%,1.55,F,3,2098,light,baby kale,2.344,453.0
+iron 10%,1.55,F,3,2098,light,spinach (low light),1.843,71.0
+iron 10%,1.55,F,3,2098,light,wheat,3.056,40.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,area,soybean,16.629,120.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,area,baby kale,2.316,448.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,area,spinach (high light),1.398,77.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,area,wheat,13.223,172.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,light,baby kale,2.344,453.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,light,spinach (low light),1.843,71.0
+"calcium 950 mg, iron 10%",1.55,F,3,2098,light,wheat,3.056,40.0
+iron 10%,1.55,F,4,2098,area,soybean,18.126,131.0
+iron 10%,1.55,F,4,2098,area,peanut (high light),12.572,36.0
+iron 10%,1.55,F,4,2098,area,sweet potato,1.45,87.0
+iron 10%,1.55,F,4,2098,area,baby kale,2.713,525.0
+iron 10%,1.55,F,4,2098,area,wheat,24.67,321.0
+iron 10%,1.55,F,4,2098,light,soybean,18.126,131.0
+iron 10%,1.55,F,4,2098,light,peanut (low light),28.963,66.0
+iron 10%,1.55,F,4,2098,light,potato,0.986,87.0
+iron 10%,1.55,F,4,2098,light,baby kale,2.713,525.0
+iron 10%,1.55,F,4,2098,light,wheat,20.944,272.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,area,peanut (high light),12.572,36.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,area,baby kale,2.713,525.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,light,baby kale,2.713,525.0
+"calcium 950 mg, iron 10%",1.55,F,4,2098,light,wheat,20.944,272.0
+folate 50% lost from vegetables,1.55,F,1,2098,area,baby kale,0.852,165.0
+folate 50% lost from vegetables,1.55,F,1,2098,area,spinach (high light),6.547,360.0
+folate 50% lost from vegetables,1.55,F,1,2098,light,baby kale,0.852,165.0
+folate 50% lost from vegetables,1.55,F,1,2098,light,spinach (low light),9.304,360.0
+vitamin A 1:6/1:12,1.55,F,1,2098,area,baby kale,2.42,468.0
+vitamin A 1:6/1:12,1.55,F,1,2098,area,spinach (high light),1.032,57.0
+vitamin A 1:6/1:12,1.55,F,1,2098,light,baby kale,2.42,468.0
+vitamin A 1:6/1:12,1.55,F,1,2098,light,spinach (low light),1.466,57.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,1,2098,area,baby kale,0.852,165.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,1,2098,area,spinach (high light),6.547,360.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,1,2098,light,baby kale,0.852,165.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,1,2098,light,spinach (low light),9.304,360.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,1,2098,area,baby kale,2.42,468.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,1,2098,area,spinach (high light),1.032,57.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,1,2098,light,baby kale,2.42,468.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,1,2098,light,spinach (low light),1.466,57.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,area,soybean,16.629,120.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,area,baby kale,2.316,448.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,area,spinach (high light),1.398,77.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,area,wheat,13.223,172.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,light,baby kale,2.344,453.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,light,spinach (low light),1.843,71.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,2,2098,light,wheat,3.056,40.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,area,soybean,16.629,120.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,area,baby kale,2.316,448.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,area,spinach (high light),1.398,77.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,area,wheat,13.223,172.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,light,baby kale,2.344,453.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,light,spinach (low light),1.843,71.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,2,2098,light,wheat,3.056,40.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,area,soybean,16.629,120.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,area,baby kale,2.316,448.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,area,spinach (high light),1.398,77.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,area,wheat,13.223,172.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,light,baby kale,2.344,453.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,light,spinach (low light),1.843,71.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,3,2098,light,wheat,3.056,40.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,area,soybean,16.629,120.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,area,baby kale,2.316,448.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,area,spinach (high light),1.398,77.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,area,wheat,13.223,172.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,light,baby kale,2.344,453.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,light,spinach (low light),1.843,71.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,3,2098,light,wheat,3.056,40.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,area,peanut (high light),12.572,36.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,area,baby kale,2.713,525.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,light,baby kale,2.713,525.0
+"folate 50% lost from vegetables, iron 10%",1.55,F,4,2098,light,wheat,20.944,272.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,area,peanut (high light),12.572,36.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,area,baby kale,2.713,525.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,light,baby kale,2.713,525.0
+"vitamin A 1:6/1:12, iron 10%",1.55,F,4,2098,light,wheat,20.944,272.0
+all crops raw,1.55,F,1,2098,area,baby kale,2.42,468.0
+all crops raw,1.55,F,1,2098,area,spinach (high light),1.032,57.0
+all crops raw,1.55,F,1,2098,light,baby kale,2.42,468.0
+all crops raw,1.55,F,1,2098,light,spinach (low light),1.466,57.0
+soybean boiled 15/20 min,1.55,F,1,2098,area,baby kale,2.42,468.0
+soybean boiled 15/20 min,1.55,F,1,2098,area,spinach (high light),1.032,57.0
+soybean boiled 15/20 min,1.55,F,1,2098,light,baby kale,2.42,468.0
+soybean boiled 15/20 min,1.55,F,1,2098,light,spinach (low light),1.466,57.0
+EAT-Lancet limits fixed,1.55,F,1,2098,area,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.55,F,1,2098,area,spinach (high light),0.386,21.0
+EAT-Lancet limits fixed,1.55,F,1,2098,light,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.55,F,1,2098,light,spinach (low light),0.549,21.0
+copper EFSA AI,1.55,F,1,2098,area,baby kale,2.42,468.0
+copper EFSA AI,1.55,F,1,2098,area,spinach (high light),1.032,57.0
+copper EFSA AI,1.55,F,1,2098,light,baby kale,2.42,468.0
+copper EFSA AI,1.55,F,1,2098,light,spinach (low light),1.466,57.0
+"all crops raw, iron 10%",1.55,F,1,2098,area,baby kale,2.42,468.0
+"all crops raw, iron 10%",1.55,F,1,2098,area,spinach (high light),1.032,57.0
+"all crops raw, iron 10%",1.55,F,1,2098,light,baby kale,2.42,468.0
+"all crops raw, iron 10%",1.55,F,1,2098,light,spinach (low light),1.466,57.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,1,2098,area,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,1,2098,area,spinach (high light),0.386,21.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,1,2098,light,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,1,2098,light,spinach (low light),0.549,21.0
+"all crops raw, iron 10%",1.55,F,2,2098,area,soybean,11.593,84.0
+"all crops raw, iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"all crops raw, iron 10%",1.55,F,2,2098,area,baby kale,2.315,447.0
+"all crops raw, iron 10%",1.55,F,2,2098,area,spinach (high light),1.402,77.0
+"all crops raw, iron 10%",1.55,F,2,2098,area,wheat,15.557,202.0
+"all crops raw, iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"all crops raw, iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"all crops raw, iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"all crops raw, iron 10%",1.55,F,2,2098,light,baby kale,2.713,525.0
+"all crops raw, iron 10%",1.55,F,2,2098,light,wheat,1.304,17.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,area,soybean,16.859,122.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,area,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,area,baby kale,2.746,531.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,area,spinach (high light),1.259,69.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,area,wheat,9.866,128.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,light,soybean,20.037,145.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,light,peanut (low light),20.765,47.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,light,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,2,2098,light,baby kale,3.103,600.0
+"all crops raw, iron 10%",1.55,F,3,2098,area,soybean,11.593,84.0
+"all crops raw, iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"all crops raw, iron 10%",1.55,F,3,2098,area,baby kale,2.315,447.0
+"all crops raw, iron 10%",1.55,F,3,2098,area,spinach (high light),1.402,77.0
+"all crops raw, iron 10%",1.55,F,3,2098,area,wheat,15.557,202.0
+"all crops raw, iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"all crops raw, iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"all crops raw, iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"all crops raw, iron 10%",1.55,F,3,2098,light,baby kale,2.713,525.0
+"all crops raw, iron 10%",1.55,F,3,2098,light,wheat,1.304,17.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,area,soybean,16.859,122.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,area,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,area,baby kale,2.746,531.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,area,spinach (high light),1.259,69.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,area,wheat,9.866,128.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,light,soybean,20.037,145.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,light,peanut (low light),20.765,47.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,light,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,3,2098,light,baby kale,3.103,600.0
+"all crops raw, iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"all crops raw, iron 10%",1.55,F,4,2098,area,peanut (high light),12.572,36.0
+"all crops raw, iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"all crops raw, iron 10%",1.55,F,4,2098,area,baby kale,2.713,525.0
+"all crops raw, iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"all crops raw, iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"all crops raw, iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"all crops raw, iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"all crops raw, iron 10%",1.55,F,4,2098,light,baby kale,2.713,525.0
+"all crops raw, iron 10%",1.55,F,4,2098,light,wheat,20.944,272.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,area,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,area,peanut (high light),5.141,15.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,area,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,area,baby kale,3.103,600.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,peanut (low light),33.133,75.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,potato,1.128,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,baby kale,3.103,600.0
+"EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,wheat,16.856,219.0
+300 g per vegetable,1.55,F,1,2098,area,baby kale,1.552,300.0
+300 g per vegetable,1.55,F,1,2098,area,spinach (high light),2.008,110.0
+300 g per vegetable,1.55,F,1,2098,light,baby kale,1.552,300.0
+300 g per vegetable,1.55,F,1,2098,light,spinach (low light),2.853,110.0
+"300 g per vegetable, iron 10%",1.55,F,1,2098,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,1,2098,area,spinach (high light),2.008,110.0
+"300 g per vegetable, iron 10%",1.55,F,1,2098,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,1,2098,light,spinach (low light),2.853,110.0
+150 g per vegetable,1.55,F,1,2098,area,baby kale,0.776,150.0
+150 g per vegetable,1.55,F,1,2098,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.55,F,1,2098,area,spinach (low light),0.213,8.0
+150 g per vegetable,1.55,F,1,2098,light,baby kale,0.776,150.0
+150 g per vegetable,1.55,F,1,2098,light,spinach (high light),0.15,8.0
+150 g per vegetable,1.55,F,1,2098,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.55,F,1,2098,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,1,2098,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.55,F,1,2098,area,spinach (low light),0.213,8.0
+"150 g per vegetable, iron 10%",1.55,F,1,2098,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,1,2098,light,spinach (high light),0.15,8.0
+"150 g per vegetable, iron 10%",1.55,F,1,2098,light,spinach (low light),3.88,150.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,area,soybean,11.862,86.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,area,spinach (high light),4.086,224.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,area,wheat,19.059,248.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,lettuce,1.109,157.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,spinach (low light),1.75,68.0
+"300 g per vegetable, iron 10%",1.55,F,2,2098,light,wheat,5.951,77.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,lettuce,1.043,147.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,soybean,18.126,131.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,peanut (high light),3.667,11.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,spinach (high light),1.402,77.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,area,wheat,17.246,224.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,dwarf tomato,0.298,33.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,pak choi,1.834,126.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,spinach (low light),1.692,65.0
+"150 g per vegetable, iron 10%",1.55,F,2,2098,light,wheat,9.379,122.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,area,soybean,11.862,86.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,area,spinach (high light),4.086,224.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,area,wheat,19.059,248.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,lettuce,1.109,157.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,spinach (low light),1.75,68.0
+"300 g per vegetable, iron 10%",1.55,F,3,2098,light,wheat,5.951,77.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,lettuce,1.043,147.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,soybean,18.126,131.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,peanut (high light),3.667,11.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,spinach (high light),1.402,77.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,area,wheat,17.246,224.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,dwarf tomato,0.298,33.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,pak choi,1.834,126.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,spinach (low light),1.692,65.0
+"150 g per vegetable, iron 10%",1.55,F,3,2098,light,wheat,9.379,122.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,area,lettuce,1.587,224.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,area,peanut (high light),15.32,44.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,light,spinach (low light),5.807,224.0
+"300 g per vegetable, iron 10%",1.55,F,4,2098,light,wheat,21.577,281.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,dwarf tomato,1.35,150.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,peanut (high light),16.972,49.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,pak choi,1.085,75.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,dwarf tomato,1.281,142.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,pak choi,1.196,82.0
+"150 g per vegetable, iron 10%",1.55,F,4,2098,light,wheat,22.644,294.0
+base,1.55,M,1,2662,area,baby kale,3.337,645.0
+base,1.55,M,1,2662,light,baby kale,3.337,645.0
+no intake limits,1.55,M,1,2662,area,baby kale,3.337,645.0
+no intake limits,1.55,M,1,2662,light,baby kale,3.337,645.0
+base,1.55,M,2,2662,area,soybean,4.986,36.0
+base,1.55,M,2,2662,area,baby kale,2.843,550.0
+base,1.55,M,2,2662,area,spinach (high light),2.109,116.0
+base,1.55,M,2,2662,area,wheat,28.274,368.0
+base,1.55,M,2,2662,light,soybean,22.999,166.0
+base,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+base,1.55,M,2,2662,light,potato,1.251,111.0
+base,1.55,M,2,2662,light,baby kale,2.522,488.0
+base,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+base,1.55,M,2,2662,light,wheat,11.052,144.0
+no intake limits,1.55,M,2,2662,area,baby kale,18.568,3590.0
+no intake limits,1.55,M,2,2662,light,baby kale,18.568,3590.0
+base,1.55,M,3,2662,area,soybean,4.986,36.0
+base,1.55,M,3,2662,area,baby kale,2.843,550.0
+base,1.55,M,3,2662,area,spinach (high light),2.109,116.0
+base,1.55,M,3,2662,area,wheat,28.274,368.0
+base,1.55,M,3,2662,light,soybean,22.999,166.0
+base,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+base,1.55,M,3,2662,light,potato,1.251,111.0
+base,1.55,M,3,2662,light,baby kale,2.522,488.0
+base,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+base,1.55,M,3,2662,light,wheat,11.052,144.0
+no intake limits,1.55,M,3,2662,area,potato,1.636,145.0
+no intake limits,1.55,M,3,2662,area,baby kale,18.019,3484.0
+no intake limits,1.55,M,3,2662,light,baby kale,19.67,3803.0
+base,1.55,M,4,2662,area,soybean,22.999,166.0
+base,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+base,1.55,M,4,2662,area,sweet potato,1.839,111.0
+base,1.55,M,4,2662,area,baby kale,3.442,666.0
+base,1.55,M,4,2662,area,wheat,31.302,407.0
+base,1.55,M,4,2662,light,soybean,22.999,166.0
+base,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+base,1.55,M,4,2662,light,potato,1.251,111.0
+base,1.55,M,4,2662,light,baby kale,3.442,666.0
+base,1.55,M,4,2662,light,wheat,26.574,346.0
+no intake limits,1.55,M,4,2662,area,potato,24.393,2163.0
+no intake limits,1.55,M,4,2662,area,baby kale,14.726,2847.0
+no intake limits,1.55,M,4,2662,light,baby kale,39.34,7606.0
+iron 10%,1.55,M,2,2662,area,soybean,4.986,36.0
+iron 10%,1.55,M,2,2662,area,baby kale,2.843,550.0
+iron 10%,1.55,M,2,2662,area,spinach (high light),2.109,116.0
+iron 10%,1.55,M,2,2662,area,wheat,28.274,368.0
+iron 10%,1.55,M,2,2662,light,soybean,22.999,166.0
+iron 10%,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+iron 10%,1.55,M,2,2662,light,potato,1.251,111.0
+iron 10%,1.55,M,2,2662,light,baby kale,2.522,488.0
+iron 10%,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+iron 10%,1.55,M,2,2662,light,wheat,11.052,144.0
+zinc moderate,1.55,M,2,2662,area,soybean,9.251,67.0
+zinc moderate,1.55,M,2,2662,area,sweet potato,1.839,111.0
+zinc moderate,1.55,M,2,2662,area,baby kale,2.353,455.0
+zinc moderate,1.55,M,2,2662,area,spinach (high light),3.833,211.0
+zinc moderate,1.55,M,2,2662,area,wheat,14.203,185.0
+zinc moderate,1.55,M,2,2662,light,soybean,15.846,115.0
+zinc moderate,1.55,M,2,2662,light,peanut (low light),24.344,55.0
+zinc moderate,1.55,M,2,2662,light,potato,0.519,46.0
+zinc moderate,1.55,M,2,2662,light,sweet potato,1.076,65.0
+zinc moderate,1.55,M,2,2662,light,baby kale,3.442,666.0
+unlisted digestibility 85%,1.55,M,2,2662,area,soybean,4.953,36.0
+unlisted digestibility 85%,1.55,M,2,2662,area,baby kale,2.843,550.0
+unlisted digestibility 85%,1.55,M,2,2662,area,spinach (high light),2.107,116.0
+unlisted digestibility 85%,1.55,M,2,2662,area,wheat,28.303,368.0
+unlisted digestibility 85%,1.55,M,2,2662,light,soybean,22.999,166.0
+unlisted digestibility 85%,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+unlisted digestibility 85%,1.55,M,2,2662,light,potato,1.251,111.0
+unlisted digestibility 85%,1.55,M,2,2662,light,baby kale,2.522,488.0
+unlisted digestibility 85%,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+unlisted digestibility 85%,1.55,M,2,2662,light,wheat,11.052,144.0
+protein WHO 2007 form,1.55,M,2,2662,area,soybean,4.986,36.0
+protein WHO 2007 form,1.55,M,2,2662,area,baby kale,2.843,550.0
+protein WHO 2007 form,1.55,M,2,2662,area,spinach (high light),2.109,116.0
+protein WHO 2007 form,1.55,M,2,2662,area,wheat,28.274,368.0
+protein WHO 2007 form,1.55,M,2,2662,light,soybean,22.999,166.0
+protein WHO 2007 form,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+protein WHO 2007 form,1.55,M,2,2662,light,potato,1.251,111.0
+protein WHO 2007 form,1.55,M,2,2662,light,baby kale,2.522,488.0
+protein WHO 2007 form,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+protein WHO 2007 form,1.55,M,2,2662,light,wheat,11.052,144.0
+calcium 950 mg (EFSA),1.55,M,2,2662,area,soybean,4.986,36.0
+calcium 950 mg (EFSA),1.55,M,2,2662,area,baby kale,2.843,550.0
+calcium 950 mg (EFSA),1.55,M,2,2662,area,spinach (high light),2.109,116.0
+calcium 950 mg (EFSA),1.55,M,2,2662,area,wheat,28.274,368.0
+calcium 950 mg (EFSA),1.55,M,2,2662,light,soybean,22.999,166.0
+calcium 950 mg (EFSA),1.55,M,2,2662,light,peanut (low light),1.561,4.0
+calcium 950 mg (EFSA),1.55,M,2,2662,light,potato,1.251,111.0
+calcium 950 mg (EFSA),1.55,M,2,2662,light,baby kale,2.522,488.0
+calcium 950 mg (EFSA),1.55,M,2,2662,light,spinach (low light),4.6,178.0
+calcium 950 mg (EFSA),1.55,M,2,2662,light,wheat,11.052,144.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,area,soybean,4.986,36.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,area,baby kale,2.843,550.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,area,spinach (high light),2.109,116.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,area,wheat,28.274,368.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,light,peanut (low light),1.561,4.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,light,potato,1.251,111.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,light,baby kale,2.522,488.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,light,spinach (low light),4.6,178.0
+"calcium 950 mg, iron 10%",1.55,M,2,2662,light,wheat,11.052,144.0
+iron 10%,1.55,M,3,2662,area,soybean,4.986,36.0
+iron 10%,1.55,M,3,2662,area,baby kale,2.843,550.0
+iron 10%,1.55,M,3,2662,area,spinach (high light),2.109,116.0
+iron 10%,1.55,M,3,2662,area,wheat,28.274,368.0
+iron 10%,1.55,M,3,2662,light,soybean,22.999,166.0
+iron 10%,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+iron 10%,1.55,M,3,2662,light,potato,1.251,111.0
+iron 10%,1.55,M,3,2662,light,baby kale,2.522,488.0
+iron 10%,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+iron 10%,1.55,M,3,2662,light,wheat,11.052,144.0
+zinc moderate,1.55,M,3,2662,area,soybean,6.828,49.0
+zinc moderate,1.55,M,3,2662,area,potato,1.184,105.0
+zinc moderate,1.55,M,3,2662,area,sweet potato,0.098,6.0
+zinc moderate,1.55,M,3,2662,area,baby kale,2.444,472.0
+zinc moderate,1.55,M,3,2662,area,spinach (high light),3.514,193.0
+zinc moderate,1.55,M,3,2662,area,wheat,19.167,249.0
+zinc moderate,1.55,M,3,2662,light,soybean,22.735,164.0
+zinc moderate,1.55,M,3,2662,light,peanut (low light),21.726,49.0
+zinc moderate,1.55,M,3,2662,light,potato,1.13,100.0
+zinc moderate,1.55,M,3,2662,light,sweet potato,0.177,11.0
+zinc moderate,1.55,M,3,2662,light,baby kale,3.414,660.0
+zinc moderate,1.55,M,3,2662,light,spinach (low light),0.142,5.0
+unlisted digestibility 85%,1.55,M,3,2662,area,soybean,4.953,36.0
+unlisted digestibility 85%,1.55,M,3,2662,area,baby kale,2.843,550.0
+unlisted digestibility 85%,1.55,M,3,2662,area,spinach (high light),2.107,116.0
+unlisted digestibility 85%,1.55,M,3,2662,area,wheat,28.303,368.0
+unlisted digestibility 85%,1.55,M,3,2662,light,soybean,22.999,166.0
+unlisted digestibility 85%,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+unlisted digestibility 85%,1.55,M,3,2662,light,potato,1.251,111.0
+unlisted digestibility 85%,1.55,M,3,2662,light,baby kale,2.522,488.0
+unlisted digestibility 85%,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+unlisted digestibility 85%,1.55,M,3,2662,light,wheat,11.052,144.0
+protein WHO 2007 form,1.55,M,3,2662,area,soybean,4.986,36.0
+protein WHO 2007 form,1.55,M,3,2662,area,baby kale,2.843,550.0
+protein WHO 2007 form,1.55,M,3,2662,area,spinach (high light),2.109,116.0
+protein WHO 2007 form,1.55,M,3,2662,area,wheat,28.274,368.0
+protein WHO 2007 form,1.55,M,3,2662,light,soybean,22.999,166.0
+protein WHO 2007 form,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+protein WHO 2007 form,1.55,M,3,2662,light,potato,1.251,111.0
+protein WHO 2007 form,1.55,M,3,2662,light,baby kale,2.522,488.0
+protein WHO 2007 form,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+protein WHO 2007 form,1.55,M,3,2662,light,wheat,11.052,144.0
+calcium 950 mg (EFSA),1.55,M,3,2662,area,soybean,4.986,36.0
+calcium 950 mg (EFSA),1.55,M,3,2662,area,baby kale,2.843,550.0
+calcium 950 mg (EFSA),1.55,M,3,2662,area,spinach (high light),2.109,116.0
+calcium 950 mg (EFSA),1.55,M,3,2662,area,wheat,28.274,368.0
+calcium 950 mg (EFSA),1.55,M,3,2662,light,soybean,22.999,166.0
+calcium 950 mg (EFSA),1.55,M,3,2662,light,peanut (low light),1.561,4.0
+calcium 950 mg (EFSA),1.55,M,3,2662,light,potato,1.251,111.0
+calcium 950 mg (EFSA),1.55,M,3,2662,light,baby kale,2.522,488.0
+calcium 950 mg (EFSA),1.55,M,3,2662,light,spinach (low light),4.6,178.0
+calcium 950 mg (EFSA),1.55,M,3,2662,light,wheat,11.052,144.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,area,soybean,4.986,36.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,area,baby kale,2.843,550.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,area,spinach (high light),2.109,116.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,area,wheat,28.274,368.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,light,peanut (low light),1.561,4.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,light,potato,1.251,111.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,light,baby kale,2.522,488.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,light,spinach (low light),4.6,178.0
+"calcium 950 mg, iron 10%",1.55,M,3,2662,light,wheat,11.052,144.0
+iron 10%,1.55,M,4,2662,area,soybean,22.999,166.0
+iron 10%,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+iron 10%,1.55,M,4,2662,area,sweet potato,1.839,111.0
+iron 10%,1.55,M,4,2662,area,baby kale,3.442,666.0
+iron 10%,1.55,M,4,2662,area,wheat,31.302,407.0
+iron 10%,1.55,M,4,2662,light,soybean,22.999,166.0
+iron 10%,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+iron 10%,1.55,M,4,2662,light,potato,1.251,111.0
+iron 10%,1.55,M,4,2662,light,baby kale,3.442,666.0
+iron 10%,1.55,M,4,2662,light,wheat,26.574,346.0
+zinc moderate,1.55,M,4,2662,area,soybean,22.999,166.0
+zinc moderate,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+zinc moderate,1.55,M,4,2662,area,sweet potato,1.839,111.0
+zinc moderate,1.55,M,4,2662,area,baby kale,3.442,666.0
+zinc moderate,1.55,M,4,2662,area,wheat,31.302,407.0
+zinc moderate,1.55,M,4,2662,light,soybean,22.999,166.0
+zinc moderate,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+zinc moderate,1.55,M,4,2662,light,potato,1.251,111.0
+zinc moderate,1.55,M,4,2662,light,baby kale,3.442,666.0
+zinc moderate,1.55,M,4,2662,light,wheat,26.574,346.0
+unlisted digestibility 85%,1.55,M,4,2662,area,soybean,22.999,166.0
+unlisted digestibility 85%,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+unlisted digestibility 85%,1.55,M,4,2662,area,sweet potato,1.839,111.0
+unlisted digestibility 85%,1.55,M,4,2662,area,baby kale,3.442,666.0
+unlisted digestibility 85%,1.55,M,4,2662,area,wheat,31.302,407.0
+unlisted digestibility 85%,1.55,M,4,2662,light,soybean,22.999,166.0
+unlisted digestibility 85%,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+unlisted digestibility 85%,1.55,M,4,2662,light,potato,1.251,111.0
+unlisted digestibility 85%,1.55,M,4,2662,light,baby kale,3.442,666.0
+unlisted digestibility 85%,1.55,M,4,2662,light,wheat,26.574,346.0
+protein WHO 2007 form,1.55,M,4,2662,area,soybean,22.999,166.0
+protein WHO 2007 form,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+protein WHO 2007 form,1.55,M,4,2662,area,sweet potato,1.839,111.0
+protein WHO 2007 form,1.55,M,4,2662,area,baby kale,3.442,666.0
+protein WHO 2007 form,1.55,M,4,2662,area,wheat,31.302,407.0
+protein WHO 2007 form,1.55,M,4,2662,light,soybean,22.999,166.0
+protein WHO 2007 form,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+protein WHO 2007 form,1.55,M,4,2662,light,potato,1.251,111.0
+protein WHO 2007 form,1.55,M,4,2662,light,baby kale,3.442,666.0
+protein WHO 2007 form,1.55,M,4,2662,light,wheat,26.574,346.0
+calcium 950 mg (EFSA),1.55,M,4,2662,area,soybean,22.999,166.0
+calcium 950 mg (EFSA),1.55,M,4,2662,area,peanut (high light),15.952,46.0
+calcium 950 mg (EFSA),1.55,M,4,2662,area,sweet potato,1.839,111.0
+calcium 950 mg (EFSA),1.55,M,4,2662,area,baby kale,3.442,666.0
+calcium 950 mg (EFSA),1.55,M,4,2662,area,wheat,31.302,407.0
+calcium 950 mg (EFSA),1.55,M,4,2662,light,soybean,22.999,166.0
+calcium 950 mg (EFSA),1.55,M,4,2662,light,peanut (low light),36.749,83.0
+calcium 950 mg (EFSA),1.55,M,4,2662,light,potato,1.251,111.0
+calcium 950 mg (EFSA),1.55,M,4,2662,light,baby kale,3.442,666.0
+calcium 950 mg (EFSA),1.55,M,4,2662,light,wheat,26.574,346.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,area,baby kale,3.442,666.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,light,baby kale,3.442,666.0
+"calcium 950 mg, iron 10%",1.55,M,4,2662,light,wheat,26.574,346.0
+folate 50% lost from vegetables,1.55,M,1,2662,area,baby kale,1.924,372.0
+folate 50% lost from vegetables,1.55,M,1,2662,area,spinach (high light),5.342,293.0
+folate 50% lost from vegetables,1.55,M,1,2662,light,baby kale,1.924,372.0
+folate 50% lost from vegetables,1.55,M,1,2662,light,spinach (low light),7.591,293.0
+vitamin A 1:6/1:12,1.55,M,1,2662,area,baby kale,3.337,645.0
+vitamin A 1:6/1:12,1.55,M,1,2662,light,baby kale,3.337,645.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,1,2662,area,baby kale,1.924,372.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,1,2662,area,spinach (high light),5.342,293.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,1,2662,light,baby kale,1.924,372.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,1,2662,light,spinach (low light),7.591,293.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,1,2662,area,baby kale,3.337,645.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,1,2662,light,baby kale,3.337,645.0
+folate 50% lost from vegetables,1.55,M,2,2662,area,soybean,4.986,36.0
+folate 50% lost from vegetables,1.55,M,2,2662,area,baby kale,2.843,550.0
+folate 50% lost from vegetables,1.55,M,2,2662,area,spinach (high light),2.109,116.0
+folate 50% lost from vegetables,1.55,M,2,2662,area,wheat,28.274,368.0
+folate 50% lost from vegetables,1.55,M,2,2662,light,soybean,22.999,166.0
+folate 50% lost from vegetables,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+folate 50% lost from vegetables,1.55,M,2,2662,light,potato,1.251,111.0
+folate 50% lost from vegetables,1.55,M,2,2662,light,baby kale,2.522,488.0
+folate 50% lost from vegetables,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+folate 50% lost from vegetables,1.55,M,2,2662,light,wheat,11.052,144.0
+vitamin A 1:6/1:12,1.55,M,2,2662,area,soybean,4.986,36.0
+vitamin A 1:6/1:12,1.55,M,2,2662,area,baby kale,2.843,550.0
+vitamin A 1:6/1:12,1.55,M,2,2662,area,spinach (high light),2.109,116.0
+vitamin A 1:6/1:12,1.55,M,2,2662,area,wheat,28.274,368.0
+vitamin A 1:6/1:12,1.55,M,2,2662,light,soybean,22.999,166.0
+vitamin A 1:6/1:12,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+vitamin A 1:6/1:12,1.55,M,2,2662,light,potato,1.251,111.0
+vitamin A 1:6/1:12,1.55,M,2,2662,light,baby kale,2.522,488.0
+vitamin A 1:6/1:12,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+vitamin A 1:6/1:12,1.55,M,2,2662,light,wheat,11.052,144.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,area,soybean,4.986,36.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,area,baby kale,2.843,550.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,area,spinach (high light),2.109,116.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,area,wheat,28.274,368.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,light,peanut (low light),1.561,4.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,light,potato,1.251,111.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,light,baby kale,2.522,488.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,light,spinach (low light),4.6,178.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,2,2662,light,wheat,11.052,144.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,area,soybean,4.986,36.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,area,baby kale,2.843,550.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,area,spinach (high light),2.109,116.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,area,wheat,28.274,368.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,light,peanut (low light),1.561,4.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,light,potato,1.251,111.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,light,baby kale,2.522,488.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,light,spinach (low light),4.6,178.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,2,2662,light,wheat,11.052,144.0
+folate 50% lost from vegetables,1.55,M,3,2662,area,soybean,4.986,36.0
+folate 50% lost from vegetables,1.55,M,3,2662,area,baby kale,2.843,550.0
+folate 50% lost from vegetables,1.55,M,3,2662,area,spinach (high light),2.109,116.0
+folate 50% lost from vegetables,1.55,M,3,2662,area,wheat,28.274,368.0
+folate 50% lost from vegetables,1.55,M,3,2662,light,soybean,22.999,166.0
+folate 50% lost from vegetables,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+folate 50% lost from vegetables,1.55,M,3,2662,light,potato,1.251,111.0
+folate 50% lost from vegetables,1.55,M,3,2662,light,baby kale,2.522,488.0
+folate 50% lost from vegetables,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+folate 50% lost from vegetables,1.55,M,3,2662,light,wheat,11.052,144.0
+vitamin A 1:6/1:12,1.55,M,3,2662,area,soybean,4.986,36.0
+vitamin A 1:6/1:12,1.55,M,3,2662,area,baby kale,2.843,550.0
+vitamin A 1:6/1:12,1.55,M,3,2662,area,spinach (high light),2.109,116.0
+vitamin A 1:6/1:12,1.55,M,3,2662,area,wheat,28.274,368.0
+vitamin A 1:6/1:12,1.55,M,3,2662,light,soybean,22.999,166.0
+vitamin A 1:6/1:12,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+vitamin A 1:6/1:12,1.55,M,3,2662,light,potato,1.251,111.0
+vitamin A 1:6/1:12,1.55,M,3,2662,light,baby kale,2.522,488.0
+vitamin A 1:6/1:12,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+vitamin A 1:6/1:12,1.55,M,3,2662,light,wheat,11.052,144.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,area,soybean,4.986,36.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,area,baby kale,2.843,550.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,area,spinach (high light),2.109,116.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,area,wheat,28.274,368.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,light,peanut (low light),1.561,4.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,light,potato,1.251,111.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,light,baby kale,2.522,488.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,light,spinach (low light),4.6,178.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,3,2662,light,wheat,11.052,144.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,area,soybean,4.986,36.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,area,baby kale,2.843,550.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,area,spinach (high light),2.109,116.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,area,wheat,28.274,368.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,light,peanut (low light),1.561,4.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,light,potato,1.251,111.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,light,baby kale,2.522,488.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,light,spinach (low light),4.6,178.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,3,2662,light,wheat,11.052,144.0
+folate 50% lost from vegetables,1.55,M,4,2662,area,soybean,22.999,166.0
+folate 50% lost from vegetables,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+folate 50% lost from vegetables,1.55,M,4,2662,area,sweet potato,1.839,111.0
+folate 50% lost from vegetables,1.55,M,4,2662,area,baby kale,3.442,666.0
+folate 50% lost from vegetables,1.55,M,4,2662,area,wheat,31.302,407.0
+folate 50% lost from vegetables,1.55,M,4,2662,light,soybean,22.999,166.0
+folate 50% lost from vegetables,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+folate 50% lost from vegetables,1.55,M,4,2662,light,potato,1.251,111.0
+folate 50% lost from vegetables,1.55,M,4,2662,light,baby kale,3.442,666.0
+folate 50% lost from vegetables,1.55,M,4,2662,light,wheat,26.574,346.0
+vitamin A 1:6/1:12,1.55,M,4,2662,area,soybean,22.999,166.0
+vitamin A 1:6/1:12,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+vitamin A 1:6/1:12,1.55,M,4,2662,area,sweet potato,1.839,111.0
+vitamin A 1:6/1:12,1.55,M,4,2662,area,baby kale,3.442,666.0
+vitamin A 1:6/1:12,1.55,M,4,2662,area,wheat,31.302,407.0
+vitamin A 1:6/1:12,1.55,M,4,2662,light,soybean,22.999,166.0
+vitamin A 1:6/1:12,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+vitamin A 1:6/1:12,1.55,M,4,2662,light,potato,1.251,111.0
+vitamin A 1:6/1:12,1.55,M,4,2662,light,baby kale,3.442,666.0
+vitamin A 1:6/1:12,1.55,M,4,2662,light,wheat,26.574,346.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,area,baby kale,3.442,666.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,light,baby kale,3.442,666.0
+"folate 50% lost from vegetables, iron 10%",1.55,M,4,2662,light,wheat,26.574,346.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,area,baby kale,3.442,666.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,light,baby kale,3.442,666.0
+"vitamin A 1:6/1:12, iron 10%",1.55,M,4,2662,light,wheat,26.574,346.0
+all crops raw,1.55,M,1,2662,area,baby kale,3.337,645.0
+all crops raw,1.55,M,1,2662,light,baby kale,3.337,645.0
+soybean boiled 15/20 min,1.55,M,1,2662,area,baby kale,3.337,645.0
+soybean boiled 15/20 min,1.55,M,1,2662,light,baby kale,3.337,645.0
+EAT-Lancet limits fixed,1.55,M,1,2662,area,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.55,M,1,2662,area,spinach (high light),0.386,21.0
+EAT-Lancet limits fixed,1.55,M,1,2662,light,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.55,M,1,2662,light,spinach (low light),0.549,21.0
+copper EFSA AI,1.55,M,1,2662,area,baby kale,3.337,645.0
+copper EFSA AI,1.55,M,1,2662,light,baby kale,3.337,645.0
+"all crops raw, iron 10%",1.55,M,1,2662,area,baby kale,3.337,645.0
+"all crops raw, iron 10%",1.55,M,1,2662,light,baby kale,3.337,645.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,1,2662,area,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,1,2662,area,spinach (high light),0.386,21.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,1,2662,light,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,1,2662,light,spinach (low light),0.549,21.0
+all crops raw,1.55,M,2,2662,area,soybean,5.219,38.0
+all crops raw,1.55,M,2,2662,area,baby kale,2.796,541.0
+all crops raw,1.55,M,2,2662,area,spinach (high light),2.272,125.0
+all crops raw,1.55,M,2,2662,area,wheat,27.231,354.0
+all crops raw,1.55,M,2,2662,light,soybean,22.999,166.0
+all crops raw,1.55,M,2,2662,light,peanut (low light),11.672,26.0
+all crops raw,1.55,M,2,2662,light,potato,1.251,111.0
+all crops raw,1.55,M,2,2662,light,baby kale,2.974,575.0
+all crops raw,1.55,M,2,2662,light,spinach (low light),2.341,91.0
+all crops raw,1.55,M,2,2662,light,wheat,5.645,73.0
+soybean boiled 15/20 min,1.55,M,2,2662,area,soybean,4.986,36.0
+soybean boiled 15/20 min,1.55,M,2,2662,area,baby kale,2.843,550.0
+soybean boiled 15/20 min,1.55,M,2,2662,area,spinach (high light),2.109,116.0
+soybean boiled 15/20 min,1.55,M,2,2662,area,wheat,28.274,368.0
+soybean boiled 15/20 min,1.55,M,2,2662,light,soybean,22.999,166.0
+soybean boiled 15/20 min,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+soybean boiled 15/20 min,1.55,M,2,2662,light,potato,1.251,111.0
+soybean boiled 15/20 min,1.55,M,2,2662,light,baby kale,2.522,488.0
+soybean boiled 15/20 min,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+soybean boiled 15/20 min,1.55,M,2,2662,light,wheat,11.052,144.0
+EAT-Lancet limits fixed,1.55,M,2,2662,area,soybean,5.405,39.0
+EAT-Lancet limits fixed,1.55,M,2,2662,area,baby kale,2.364,457.0
+EAT-Lancet limits fixed,1.55,M,2,2662,area,spinach (high light),2.603,143.0
+EAT-Lancet limits fixed,1.55,M,2,2662,area,wheat,28.54,371.0
+EAT-Lancet limits fixed,1.55,M,2,2662,light,soybean,20.736,150.0
+EAT-Lancet limits fixed,1.55,M,2,2662,light,peanut (low light),3.526,8.0
+EAT-Lancet limits fixed,1.55,M,2,2662,light,potato,1.128,100.0
+EAT-Lancet limits fixed,1.55,M,2,2662,light,baby kale,2.227,431.0
+EAT-Lancet limits fixed,1.55,M,2,2662,light,spinach (low light),4.382,169.0
+EAT-Lancet limits fixed,1.55,M,2,2662,light,wheat,13.471,175.0
+copper EFSA AI,1.55,M,2,2662,area,soybean,4.986,36.0
+copper EFSA AI,1.55,M,2,2662,area,baby kale,2.843,550.0
+copper EFSA AI,1.55,M,2,2662,area,spinach (high light),2.109,116.0
+copper EFSA AI,1.55,M,2,2662,area,wheat,28.274,368.0
+copper EFSA AI,1.55,M,2,2662,light,soybean,22.999,166.0
+copper EFSA AI,1.55,M,2,2662,light,peanut (low light),1.561,4.0
+copper EFSA AI,1.55,M,2,2662,light,potato,1.251,111.0
+copper EFSA AI,1.55,M,2,2662,light,baby kale,2.522,488.0
+copper EFSA AI,1.55,M,2,2662,light,spinach (low light),4.6,178.0
+copper EFSA AI,1.55,M,2,2662,light,wheat,11.052,144.0
+"all crops raw, iron 10%",1.55,M,2,2662,area,soybean,5.219,38.0
+"all crops raw, iron 10%",1.55,M,2,2662,area,baby kale,2.796,541.0
+"all crops raw, iron 10%",1.55,M,2,2662,area,spinach (high light),2.272,125.0
+"all crops raw, iron 10%",1.55,M,2,2662,area,wheat,27.231,354.0
+"all crops raw, iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"all crops raw, iron 10%",1.55,M,2,2662,light,peanut (low light),11.672,26.0
+"all crops raw, iron 10%",1.55,M,2,2662,light,potato,1.251,111.0
+"all crops raw, iron 10%",1.55,M,2,2662,light,baby kale,2.974,575.0
+"all crops raw, iron 10%",1.55,M,2,2662,light,spinach (low light),2.341,91.0
+"all crops raw, iron 10%",1.55,M,2,2662,light,wheat,5.645,73.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,area,soybean,5.405,39.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,area,baby kale,2.364,457.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,area,spinach (high light),2.603,143.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,area,wheat,28.54,371.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,light,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,light,peanut (low light),3.526,8.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,light,potato,1.128,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,light,baby kale,2.227,431.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,light,spinach (low light),4.382,169.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,2,2662,light,wheat,13.471,175.0
+all crops raw,1.55,M,3,2662,area,soybean,5.219,38.0
+all crops raw,1.55,M,3,2662,area,baby kale,2.796,541.0
+all crops raw,1.55,M,3,2662,area,spinach (high light),2.272,125.0
+all crops raw,1.55,M,3,2662,area,wheat,27.231,354.0
+all crops raw,1.55,M,3,2662,light,soybean,22.999,166.0
+all crops raw,1.55,M,3,2662,light,peanut (low light),11.672,26.0
+all crops raw,1.55,M,3,2662,light,potato,1.251,111.0
+all crops raw,1.55,M,3,2662,light,baby kale,2.974,575.0
+all crops raw,1.55,M,3,2662,light,spinach (low light),2.341,91.0
+all crops raw,1.55,M,3,2662,light,wheat,5.645,73.0
+soybean boiled 15/20 min,1.55,M,3,2662,area,soybean,4.986,36.0
+soybean boiled 15/20 min,1.55,M,3,2662,area,baby kale,2.843,550.0
+soybean boiled 15/20 min,1.55,M,3,2662,area,spinach (high light),2.109,116.0
+soybean boiled 15/20 min,1.55,M,3,2662,area,wheat,28.274,368.0
+soybean boiled 15/20 min,1.55,M,3,2662,light,soybean,22.999,166.0
+soybean boiled 15/20 min,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+soybean boiled 15/20 min,1.55,M,3,2662,light,potato,1.251,111.0
+soybean boiled 15/20 min,1.55,M,3,2662,light,baby kale,2.522,488.0
+soybean boiled 15/20 min,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+soybean boiled 15/20 min,1.55,M,3,2662,light,wheat,11.052,144.0
+EAT-Lancet limits fixed,1.55,M,3,2662,area,soybean,5.405,39.0
+EAT-Lancet limits fixed,1.55,M,3,2662,area,baby kale,2.364,457.0
+EAT-Lancet limits fixed,1.55,M,3,2662,area,spinach (high light),2.603,143.0
+EAT-Lancet limits fixed,1.55,M,3,2662,area,wheat,28.54,371.0
+EAT-Lancet limits fixed,1.55,M,3,2662,light,soybean,20.736,150.0
+EAT-Lancet limits fixed,1.55,M,3,2662,light,peanut (low light),3.526,8.0
+EAT-Lancet limits fixed,1.55,M,3,2662,light,potato,1.128,100.0
+EAT-Lancet limits fixed,1.55,M,3,2662,light,baby kale,2.227,431.0
+EAT-Lancet limits fixed,1.55,M,3,2662,light,spinach (low light),4.382,169.0
+EAT-Lancet limits fixed,1.55,M,3,2662,light,wheat,13.471,175.0
+copper EFSA AI,1.55,M,3,2662,area,soybean,4.986,36.0
+copper EFSA AI,1.55,M,3,2662,area,baby kale,2.843,550.0
+copper EFSA AI,1.55,M,3,2662,area,spinach (high light),2.109,116.0
+copper EFSA AI,1.55,M,3,2662,area,wheat,28.274,368.0
+copper EFSA AI,1.55,M,3,2662,light,soybean,22.999,166.0
+copper EFSA AI,1.55,M,3,2662,light,peanut (low light),1.561,4.0
+copper EFSA AI,1.55,M,3,2662,light,potato,1.251,111.0
+copper EFSA AI,1.55,M,3,2662,light,baby kale,2.522,488.0
+copper EFSA AI,1.55,M,3,2662,light,spinach (low light),4.6,178.0
+copper EFSA AI,1.55,M,3,2662,light,wheat,11.052,144.0
+"all crops raw, iron 10%",1.55,M,3,2662,area,soybean,5.219,38.0
+"all crops raw, iron 10%",1.55,M,3,2662,area,baby kale,2.796,541.0
+"all crops raw, iron 10%",1.55,M,3,2662,area,spinach (high light),2.272,125.0
+"all crops raw, iron 10%",1.55,M,3,2662,area,wheat,27.231,354.0
+"all crops raw, iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"all crops raw, iron 10%",1.55,M,3,2662,light,peanut (low light),11.672,26.0
+"all crops raw, iron 10%",1.55,M,3,2662,light,potato,1.251,111.0
+"all crops raw, iron 10%",1.55,M,3,2662,light,baby kale,2.974,575.0
+"all crops raw, iron 10%",1.55,M,3,2662,light,spinach (low light),2.341,91.0
+"all crops raw, iron 10%",1.55,M,3,2662,light,wheat,5.645,73.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,area,soybean,5.405,39.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,area,baby kale,2.364,457.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,area,spinach (high light),2.603,143.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,area,wheat,28.54,371.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,light,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,light,peanut (low light),3.526,8.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,light,potato,1.128,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,light,baby kale,2.227,431.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,light,spinach (low light),4.382,169.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,3,2662,light,wheat,13.471,175.0
+all crops raw,1.55,M,4,2662,area,soybean,22.999,166.0
+all crops raw,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+all crops raw,1.55,M,4,2662,area,sweet potato,1.839,111.0
+all crops raw,1.55,M,4,2662,area,baby kale,3.442,666.0
+all crops raw,1.55,M,4,2662,area,wheat,31.302,407.0
+all crops raw,1.55,M,4,2662,light,soybean,22.999,166.0
+all crops raw,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+all crops raw,1.55,M,4,2662,light,potato,1.251,111.0
+all crops raw,1.55,M,4,2662,light,baby kale,3.442,666.0
+all crops raw,1.55,M,4,2662,light,wheat,26.574,346.0
+soybean boiled 15/20 min,1.55,M,4,2662,area,soybean,22.999,166.0
+soybean boiled 15/20 min,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+soybean boiled 15/20 min,1.55,M,4,2662,area,sweet potato,1.839,111.0
+soybean boiled 15/20 min,1.55,M,4,2662,area,baby kale,3.442,666.0
+soybean boiled 15/20 min,1.55,M,4,2662,area,wheat,31.302,407.0
+soybean boiled 15/20 min,1.55,M,4,2662,light,soybean,22.999,166.0
+soybean boiled 15/20 min,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+soybean boiled 15/20 min,1.55,M,4,2662,light,potato,1.251,111.0
+soybean boiled 15/20 min,1.55,M,4,2662,light,baby kale,3.442,666.0
+soybean boiled 15/20 min,1.55,M,4,2662,light,wheat,26.574,346.0
+EAT-Lancet limits fixed,1.55,M,4,2662,area,soybean,20.736,150.0
+EAT-Lancet limits fixed,1.55,M,4,2662,area,peanut (high light),22.399,65.0
+EAT-Lancet limits fixed,1.55,M,4,2662,area,sweet potato,1.658,100.0
+EAT-Lancet limits fixed,1.55,M,4,2662,area,baby kale,3.103,600.0
+EAT-Lancet limits fixed,1.55,M,4,2662,area,wheat,31.302,407.0
+EAT-Lancet limits fixed,1.55,M,4,2662,light,soybean,20.736,150.0
+EAT-Lancet limits fixed,1.55,M,4,2662,light,peanut (low light),33.133,75.0
+EAT-Lancet limits fixed,1.55,M,4,2662,light,potato,1.128,100.0
+EAT-Lancet limits fixed,1.55,M,4,2662,light,baby kale,3.103,600.0
+EAT-Lancet limits fixed,1.55,M,4,2662,light,wheat,30.12,392.0
+copper EFSA AI,1.55,M,4,2662,area,soybean,22.999,166.0
+copper EFSA AI,1.55,M,4,2662,area,peanut (high light),15.952,46.0
+copper EFSA AI,1.55,M,4,2662,area,sweet potato,1.839,111.0
+copper EFSA AI,1.55,M,4,2662,area,baby kale,3.442,666.0
+copper EFSA AI,1.55,M,4,2662,area,wheat,31.302,407.0
+copper EFSA AI,1.55,M,4,2662,light,soybean,22.999,166.0
+copper EFSA AI,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+copper EFSA AI,1.55,M,4,2662,light,potato,1.251,111.0
+copper EFSA AI,1.55,M,4,2662,light,baby kale,3.442,666.0
+copper EFSA AI,1.55,M,4,2662,light,wheat,26.574,346.0
+"all crops raw, iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"all crops raw, iron 10%",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"all crops raw, iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"all crops raw, iron 10%",1.55,M,4,2662,area,baby kale,3.442,666.0
+"all crops raw, iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"all crops raw, iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"all crops raw, iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"all crops raw, iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"all crops raw, iron 10%",1.55,M,4,2662,light,baby kale,3.442,666.0
+"all crops raw, iron 10%",1.55,M,4,2662,light,wheat,26.574,346.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,area,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,area,peanut (high light),22.399,65.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,area,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,area,baby kale,3.103,600.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,peanut (low light),33.133,75.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,potato,1.128,100.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,baby kale,3.103,600.0
+"EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,wheat,30.12,392.0
+300 g per vegetable,1.55,M,1,2662,area,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,1,2662,area,spinach (high light),2.008,110.0
+300 g per vegetable,1.55,M,1,2662,light,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,1,2662,light,spinach (low light),2.853,110.0
+"300 g per vegetable, iron 10%",1.55,M,1,2662,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,1,2662,area,spinach (high light),2.008,110.0
+"300 g per vegetable, iron 10%",1.55,M,1,2662,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,1,2662,light,spinach (low light),2.853,110.0
+150 g per vegetable,1.55,M,1,2662,area,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,1,2662,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.55,M,1,2662,area,spinach (low light),0.213,8.0
+150 g per vegetable,1.55,M,1,2662,light,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,1,2662,light,spinach (high light),0.15,8.0
+150 g per vegetable,1.55,M,1,2662,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.55,M,1,2662,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,1,2662,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.55,M,1,2662,area,spinach (low light),0.213,8.0
+"150 g per vegetable, iron 10%",1.55,M,1,2662,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,1,2662,light,spinach (high light),0.15,8.0
+"150 g per vegetable, iron 10%",1.55,M,1,2662,light,spinach (low light),3.88,150.0
+300 g per vegetable,1.55,M,2,2662,area,lettuce,0.557,79.0
+300 g per vegetable,1.55,M,2,2662,area,soybean,5.92,43.0
+300 g per vegetable,1.55,M,2,2662,area,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,2,2662,area,spinach (high light),3.311,182.0
+300 g per vegetable,1.55,M,2,2662,area,wheat,28.858,375.0
+300 g per vegetable,1.55,M,2,2662,light,soybean,22.999,166.0
+300 g per vegetable,1.55,M,2,2662,light,peanut (low light),36.749,83.0
+300 g per vegetable,1.55,M,2,2662,light,potato,0.811,72.0
+300 g per vegetable,1.55,M,2,2662,light,sweet potato,0.647,39.0
+300 g per vegetable,1.55,M,2,2662,light,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,2,2662,light,spinach (high light),1.192,66.0
+300 g per vegetable,1.55,M,2,2662,light,spinach (low light),7.759,300.0
+300 g per vegetable,1.55,M,2,2662,light,wheat,2.731,36.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,area,lettuce,0.557,79.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,area,soybean,5.92,43.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,area,spinach (high light),3.311,182.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,area,wheat,28.858,375.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,peanut (low light),36.749,83.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,potato,0.811,72.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,sweet potato,0.647,39.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,spinach (high light),1.192,66.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,spinach (low light),7.759,300.0
+"300 g per vegetable, iron 10%",1.55,M,2,2662,light,wheat,2.731,36.0
+150 g per vegetable,1.55,M,2,2662,area,lettuce,0.835,118.0
+150 g per vegetable,1.55,M,2,2662,area,soybean,19.162,139.0
+150 g per vegetable,1.55,M,2,2662,area,sweet potato,1.839,111.0
+150 g per vegetable,1.55,M,2,2662,area,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,2,2662,area,pak choi,2.182,150.0
+150 g per vegetable,1.55,M,2,2662,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.55,M,2,2662,area,spinach (low light),2.521,97.0
+150 g per vegetable,1.55,M,2,2662,area,wheat,16.182,210.0
+150 g per vegetable,1.55,M,2,2662,light,lettuce,1.061,150.0
+150 g per vegetable,1.55,M,2,2662,light,dwarf tomato,0.118,13.0
+150 g per vegetable,1.55,M,2,2662,light,soybean,22.999,166.0
+150 g per vegetable,1.55,M,2,2662,light,peanut (low light),36.749,83.0
+150 g per vegetable,1.55,M,2,2662,light,potato,0.488,43.0
+150 g per vegetable,1.55,M,2,2662,light,sweet potato,1.121,68.0
+150 g per vegetable,1.55,M,2,2662,light,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,2,2662,light,pak choi,0.762,52.0
+150 g per vegetable,1.55,M,2,2662,light,spinach (high light),2.73,150.0
+150 g per vegetable,1.55,M,2,2662,light,spinach (low light),3.88,150.0
+150 g per vegetable,1.55,M,2,2662,light,wheat,4.299,56.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,lettuce,0.835,118.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,soybean,19.162,139.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,sweet potato,1.839,111.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,spinach (low light),2.521,97.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,area,wheat,16.182,210.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,dwarf tomato,0.118,13.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,peanut (low light),36.749,83.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,potato,0.488,43.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,sweet potato,1.121,68.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,pak choi,0.762,52.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.55,M,2,2662,light,wheat,4.299,56.0
+300 g per vegetable,1.55,M,3,2662,area,lettuce,0.557,79.0
+300 g per vegetable,1.55,M,3,2662,area,soybean,5.92,43.0
+300 g per vegetable,1.55,M,3,2662,area,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,3,2662,area,spinach (high light),3.311,182.0
+300 g per vegetable,1.55,M,3,2662,area,wheat,28.858,375.0
+300 g per vegetable,1.55,M,3,2662,light,soybean,22.999,166.0
+300 g per vegetable,1.55,M,3,2662,light,peanut (low light),36.749,83.0
+300 g per vegetable,1.55,M,3,2662,light,potato,0.811,72.0
+300 g per vegetable,1.55,M,3,2662,light,sweet potato,0.647,39.0
+300 g per vegetable,1.55,M,3,2662,light,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,3,2662,light,spinach (high light),1.192,66.0
+300 g per vegetable,1.55,M,3,2662,light,spinach (low light),7.759,300.0
+300 g per vegetable,1.55,M,3,2662,light,wheat,2.731,36.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,area,lettuce,0.557,79.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,area,soybean,5.92,43.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,area,spinach (high light),3.311,182.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,area,wheat,28.858,375.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,peanut (low light),36.749,83.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,potato,0.811,72.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,sweet potato,0.647,39.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,spinach (high light),1.192,66.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,spinach (low light),7.759,300.0
+"300 g per vegetable, iron 10%",1.55,M,3,2662,light,wheat,2.731,36.0
+150 g per vegetable,1.55,M,3,2662,area,lettuce,0.835,118.0
+150 g per vegetable,1.55,M,3,2662,area,soybean,19.162,139.0
+150 g per vegetable,1.55,M,3,2662,area,sweet potato,1.839,111.0
+150 g per vegetable,1.55,M,3,2662,area,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,3,2662,area,pak choi,2.182,150.0
+150 g per vegetable,1.55,M,3,2662,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.55,M,3,2662,area,spinach (low light),2.521,97.0
+150 g per vegetable,1.55,M,3,2662,area,wheat,16.182,210.0
+150 g per vegetable,1.55,M,3,2662,light,lettuce,1.061,150.0
+150 g per vegetable,1.55,M,3,2662,light,dwarf tomato,0.118,13.0
+150 g per vegetable,1.55,M,3,2662,light,soybean,22.999,166.0
+150 g per vegetable,1.55,M,3,2662,light,peanut (low light),36.749,83.0
+150 g per vegetable,1.55,M,3,2662,light,potato,0.488,43.0
+150 g per vegetable,1.55,M,3,2662,light,sweet potato,1.121,68.0
+150 g per vegetable,1.55,M,3,2662,light,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,3,2662,light,pak choi,0.762,52.0
+150 g per vegetable,1.55,M,3,2662,light,spinach (high light),2.73,150.0
+150 g per vegetable,1.55,M,3,2662,light,spinach (low light),3.88,150.0
+150 g per vegetable,1.55,M,3,2662,light,wheat,4.299,56.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,lettuce,0.835,118.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,soybean,19.162,139.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,sweet potato,1.839,111.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,spinach (low light),2.521,97.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,area,wheat,16.182,210.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,dwarf tomato,0.118,13.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,peanut (low light),36.749,83.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,potato,0.488,43.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,sweet potato,1.121,68.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,pak choi,0.762,52.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.55,M,3,2662,light,wheat,4.299,56.0
+300 g per vegetable,1.55,M,4,2662,area,lettuce,2.121,300.0
+300 g per vegetable,1.55,M,4,2662,area,dwarf tomato,0.59,66.0
+300 g per vegetable,1.55,M,4,2662,area,soybean,22.999,166.0
+300 g per vegetable,1.55,M,4,2662,area,peanut (high light),20.305,59.0
+300 g per vegetable,1.55,M,4,2662,area,sweet potato,1.839,111.0
+300 g per vegetable,1.55,M,4,2662,area,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,4,2662,area,wheat,31.302,407.0
+300 g per vegetable,1.55,M,4,2662,light,dwarf tomato,0.59,66.0
+300 g per vegetable,1.55,M,4,2662,light,soybean,22.999,166.0
+300 g per vegetable,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+300 g per vegetable,1.55,M,4,2662,light,potato,1.251,111.0
+300 g per vegetable,1.55,M,4,2662,light,baby kale,1.552,300.0
+300 g per vegetable,1.55,M,4,2662,light,spinach (low light),7.759,300.0
+300 g per vegetable,1.55,M,4,2662,light,wheat,27.683,360.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,lettuce,2.121,300.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,dwarf tomato,0.59,66.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,peanut (high light),20.305,59.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,dwarf tomato,0.59,66.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,spinach (low light),7.759,300.0
+"300 g per vegetable, iron 10%",1.55,M,4,2662,light,wheat,27.683,360.0
+150 g per vegetable,1.55,M,4,2662,area,lettuce,1.061,150.0
+150 g per vegetable,1.55,M,4,2662,area,dwarf tomato,1.351,150.0
+150 g per vegetable,1.55,M,4,2662,area,soybean,22.999,166.0
+150 g per vegetable,1.55,M,4,2662,area,peanut (high light),23.965,69.0
+150 g per vegetable,1.55,M,4,2662,area,sweet potato,1.839,111.0
+150 g per vegetable,1.55,M,4,2662,area,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,4,2662,area,wheat,31.302,407.0
+150 g per vegetable,1.55,M,4,2662,light,lettuce,1.061,150.0
+150 g per vegetable,1.55,M,4,2662,light,dwarf tomato,1.351,150.0
+150 g per vegetable,1.55,M,4,2662,light,soybean,22.999,166.0
+150 g per vegetable,1.55,M,4,2662,light,peanut (low light),36.749,83.0
+150 g per vegetable,1.55,M,4,2662,light,potato,1.251,111.0
+150 g per vegetable,1.55,M,4,2662,light,baby kale,0.776,150.0
+150 g per vegetable,1.55,M,4,2662,light,spinach (high light),1.192,66.0
+150 g per vegetable,1.55,M,4,2662,light,spinach (low light),3.88,150.0
+150 g per vegetable,1.55,M,4,2662,light,wheat,28.487,370.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,peanut (high light),23.965,69.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,spinach (high light),1.192,66.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.55,M,4,2662,light,wheat,28.487,370.0
+base,1.75,F,1,2369,area,baby kale,2.935,567.0
+base,1.75,F,1,2369,area,spinach (high light),0.452,25.0
+base,1.75,F,1,2369,light,baby kale,2.935,567.0
+base,1.75,F,1,2369,light,spinach (low light),0.643,25.0
+no intake limits,1.75,F,1,2369,area,baby kale,3.337,645.0
+no intake limits,1.75,F,1,2369,light,baby kale,3.337,645.0
+no intake limits,1.75,F,2,2369,area,baby kale,19.009,3675.0
+no intake limits,1.75,F,2,2369,light,baby kale,19.009,3675.0
+no intake limits,1.75,F,3,2369,area,baby kale,19.009,3675.0
+no intake limits,1.75,F,3,2369,light,baby kale,19.009,3675.0
+no intake limits,1.75,F,4,2369,area,potato,20.294,1800.0
+no intake limits,1.75,F,4,2369,area,baby kale,14.532,2810.0
+no intake limits,1.75,F,4,2369,light,baby kale,35.01,6769.0
+iron 10%,1.75,F,2,2369,area,soybean,16.835,122.0
+iron 10%,1.75,F,2,2369,area,sweet potato,1.637,99.0
+iron 10%,1.75,F,2,2369,area,baby kale,2.702,522.0
+iron 10%,1.75,F,2,2369,area,spinach (high light),1.273,70.0
+iron 10%,1.75,F,2,2369,area,wheat,10.21,133.0
+iron 10%,1.75,F,2,2369,light,soybean,20.081,145.0
+iron 10%,1.75,F,2,2369,light,peanut (low light),21.678,49.0
+iron 10%,1.75,F,2,2369,light,sweet potato,1.637,99.0
+iron 10%,1.75,F,2,2369,light,baby kale,3.063,592.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,area,soybean,16.835,122.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,area,baby kale,2.702,522.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,area,spinach (high light),1.273,70.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,area,wheat,10.21,133.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,light,soybean,20.081,145.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,light,peanut (low light),21.678,49.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,light,sweet potato,1.637,99.0
+"calcium 950 mg, iron 10%",1.75,F,2,2369,light,baby kale,3.063,592.0
+iron 10%,1.75,F,3,2369,area,soybean,16.835,122.0
+iron 10%,1.75,F,3,2369,area,sweet potato,1.637,99.0
+iron 10%,1.75,F,3,2369,area,baby kale,2.702,522.0
+iron 10%,1.75,F,3,2369,area,spinach (high light),1.273,70.0
+iron 10%,1.75,F,3,2369,area,wheat,10.21,133.0
+iron 10%,1.75,F,3,2369,light,soybean,20.081,145.0
+iron 10%,1.75,F,3,2369,light,peanut (low light),21.678,49.0
+iron 10%,1.75,F,3,2369,light,sweet potato,1.637,99.0
+iron 10%,1.75,F,3,2369,light,baby kale,3.063,592.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,area,soybean,16.835,122.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,area,baby kale,2.702,522.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,area,spinach (high light),1.273,70.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,area,wheat,10.21,133.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,light,soybean,20.081,145.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,light,peanut (low light),21.678,49.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,light,sweet potato,1.637,99.0
+"calcium 950 mg, iron 10%",1.75,F,3,2369,light,baby kale,3.063,592.0
+iron 10%,1.75,F,4,2369,area,soybean,20.468,148.0
+iron 10%,1.75,F,4,2369,area,peanut (high light),14.196,41.0
+iron 10%,1.75,F,4,2369,area,sweet potato,1.637,99.0
+iron 10%,1.75,F,4,2369,area,baby kale,3.063,592.0
+iron 10%,1.75,F,4,2369,area,wheat,27.857,362.0
+iron 10%,1.75,F,4,2369,light,soybean,20.468,148.0
+iron 10%,1.75,F,4,2369,light,peanut (low light),32.705,74.0
+iron 10%,1.75,F,4,2369,light,potato,1.113,99.0
+iron 10%,1.75,F,4,2369,light,baby kale,3.063,592.0
+iron 10%,1.75,F,4,2369,light,wheat,23.649,308.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,area,peanut (high light),14.196,41.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,area,baby kale,3.063,592.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,light,baby kale,3.063,592.0
+"calcium 950 mg, iron 10%",1.75,F,4,2369,light,wheat,23.649,308.0
+folate 50% lost from vegetables,1.75,F,1,2369,area,baby kale,1.367,264.0
+folate 50% lost from vegetables,1.75,F,1,2369,area,spinach (high light),5.968,328.0
+folate 50% lost from vegetables,1.75,F,1,2369,light,baby kale,1.367,264.0
+folate 50% lost from vegetables,1.75,F,1,2369,light,spinach (low light),8.481,328.0
+vitamin A 1:6/1:12,1.75,F,1,2369,area,baby kale,2.935,567.0
+vitamin A 1:6/1:12,1.75,F,1,2369,area,spinach (high light),0.452,25.0
+vitamin A 1:6/1:12,1.75,F,1,2369,light,baby kale,2.935,567.0
+vitamin A 1:6/1:12,1.75,F,1,2369,light,spinach (low light),0.643,25.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,1,2369,area,baby kale,1.367,264.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,1,2369,area,spinach (high light),5.968,328.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,1,2369,light,baby kale,1.367,264.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,1,2369,light,spinach (low light),8.481,328.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,1,2369,area,baby kale,2.935,567.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,1,2369,area,spinach (high light),0.452,25.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,1,2369,light,baby kale,2.935,567.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,1,2369,light,spinach (low light),0.643,25.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,area,soybean,16.835,122.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,area,baby kale,2.702,522.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,area,spinach (high light),1.273,70.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,area,wheat,10.21,133.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,light,soybean,20.081,145.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,light,peanut (low light),21.678,49.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,light,sweet potato,1.637,99.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,2,2369,light,baby kale,3.063,592.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,area,soybean,16.835,122.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,area,baby kale,2.702,522.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,area,spinach (high light),1.273,70.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,area,wheat,10.21,133.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,light,soybean,20.081,145.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,light,peanut (low light),21.678,49.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,light,sweet potato,1.637,99.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,2,2369,light,baby kale,3.063,592.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,area,soybean,16.835,122.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,area,baby kale,2.702,522.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,area,spinach (high light),1.273,70.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,area,wheat,10.21,133.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,light,soybean,20.081,145.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,light,peanut (low light),21.678,49.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,light,sweet potato,1.637,99.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,3,2369,light,baby kale,3.063,592.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,area,soybean,16.835,122.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,area,baby kale,2.702,522.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,area,spinach (high light),1.273,70.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,area,wheat,10.21,133.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,light,soybean,20.081,145.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,light,peanut (low light),21.678,49.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,light,sweet potato,1.637,99.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,3,2369,light,baby kale,3.063,592.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,area,peanut (high light),14.196,41.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,area,baby kale,3.063,592.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,light,baby kale,3.063,592.0
+"folate 50% lost from vegetables, iron 10%",1.75,F,4,2369,light,wheat,23.649,308.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,area,peanut (high light),14.196,41.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,area,baby kale,3.063,592.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,light,baby kale,3.063,592.0
+"vitamin A 1:6/1:12, iron 10%",1.75,F,4,2369,light,wheat,23.649,308.0
+all crops raw,1.75,F,1,2369,area,baby kale,2.935,567.0
+all crops raw,1.75,F,1,2369,area,spinach (high light),0.452,25.0
+all crops raw,1.75,F,1,2369,light,baby kale,2.935,567.0
+all crops raw,1.75,F,1,2369,light,spinach (low light),0.643,25.0
+soybean boiled 15/20 min,1.75,F,1,2369,area,baby kale,2.935,567.0
+soybean boiled 15/20 min,1.75,F,1,2369,area,spinach (high light),0.452,25.0
+soybean boiled 15/20 min,1.75,F,1,2369,light,baby kale,2.935,567.0
+soybean boiled 15/20 min,1.75,F,1,2369,light,spinach (low light),0.643,25.0
+EAT-Lancet limits fixed,1.75,F,1,2369,area,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.75,F,1,2369,area,spinach (high light),0.386,21.0
+EAT-Lancet limits fixed,1.75,F,1,2369,light,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.75,F,1,2369,light,spinach (low light),0.549,21.0
+copper EFSA AI,1.75,F,1,2369,area,baby kale,2.935,567.0
+copper EFSA AI,1.75,F,1,2369,area,spinach (high light),0.452,25.0
+copper EFSA AI,1.75,F,1,2369,light,baby kale,2.935,567.0
+copper EFSA AI,1.75,F,1,2369,light,spinach (low light),0.643,25.0
+"all crops raw, iron 10%",1.75,F,1,2369,area,baby kale,2.935,567.0
+"all crops raw, iron 10%",1.75,F,1,2369,area,spinach (high light),0.452,25.0
+"all crops raw, iron 10%",1.75,F,1,2369,light,baby kale,2.935,567.0
+"all crops raw, iron 10%",1.75,F,1,2369,light,spinach (low light),0.643,25.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,1,2369,area,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,1,2369,area,spinach (high light),0.386,21.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,1,2369,light,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,1,2369,light,spinach (low light),0.549,21.0
+"all crops raw, iron 10%",1.75,F,2,2369,area,soybean,11.734,85.0
+"all crops raw, iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"all crops raw, iron 10%",1.75,F,2,2369,area,baby kale,2.7,522.0
+"all crops raw, iron 10%",1.75,F,2,2369,area,spinach (high light),1.277,70.0
+"all crops raw, iron 10%",1.75,F,2,2369,area,wheat,12.575,164.0
+"all crops raw, iron 10%",1.75,F,2,2369,light,soybean,14.274,103.0
+"all crops raw, iron 10%",1.75,F,2,2369,light,peanut (low light),30.006,68.0
+"all crops raw, iron 10%",1.75,F,2,2369,light,sweet potato,1.637,99.0
+"all crops raw, iron 10%",1.75,F,2,2369,light,baby kale,3.063,592.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,area,soybean,16.859,122.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,area,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,area,baby kale,2.746,531.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,area,spinach (high light),1.259,69.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,area,wheat,9.866,128.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,light,soybean,20.037,145.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,light,peanut (low light),20.765,47.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,light,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,2,2369,light,baby kale,3.103,600.0
+"all crops raw, iron 10%",1.75,F,3,2369,area,soybean,11.734,85.0
+"all crops raw, iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"all crops raw, iron 10%",1.75,F,3,2369,area,baby kale,2.7,522.0
+"all crops raw, iron 10%",1.75,F,3,2369,area,spinach (high light),1.277,70.0
+"all crops raw, iron 10%",1.75,F,3,2369,area,wheat,12.575,164.0
+"all crops raw, iron 10%",1.75,F,3,2369,light,soybean,17.643,128.0
+"all crops raw, iron 10%",1.75,F,3,2369,light,peanut (low light),25.174,57.0
+"all crops raw, iron 10%",1.75,F,3,2369,light,sweet potato,1.637,99.0
+"all crops raw, iron 10%",1.75,F,3,2369,light,baby kale,3.063,592.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,area,soybean,16.859,122.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,area,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,area,baby kale,2.746,531.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,area,spinach (high light),1.259,69.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,area,wheat,9.866,128.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,light,soybean,20.037,145.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,light,peanut (low light),20.765,47.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,light,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,3,2369,light,baby kale,3.103,600.0
+"all crops raw, iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"all crops raw, iron 10%",1.75,F,4,2369,area,peanut (high light),14.196,41.0
+"all crops raw, iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"all crops raw, iron 10%",1.75,F,4,2369,area,baby kale,3.063,592.0
+"all crops raw, iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"all crops raw, iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"all crops raw, iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"all crops raw, iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"all crops raw, iron 10%",1.75,F,4,2369,light,baby kale,3.063,592.0
+"all crops raw, iron 10%",1.75,F,4,2369,light,wheat,23.649,308.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,area,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,area,peanut (high light),13.433,39.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,area,sweet potato,1.658,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,area,baby kale,3.103,600.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,peanut (low light),33.133,75.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,potato,1.128,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,baby kale,3.103,600.0
+"EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,wheat,23.23,302.0
+300 g per vegetable,1.75,F,1,2369,area,baby kale,1.552,300.0
+300 g per vegetable,1.75,F,1,2369,area,spinach (high light),2.008,110.0
+300 g per vegetable,1.75,F,1,2369,light,baby kale,1.552,300.0
+300 g per vegetable,1.75,F,1,2369,light,spinach (low light),2.853,110.0
+"300 g per vegetable, iron 10%",1.75,F,1,2369,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,1,2369,area,spinach (high light),2.008,110.0
+"300 g per vegetable, iron 10%",1.75,F,1,2369,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,1,2369,light,spinach (low light),2.853,110.0
+150 g per vegetable,1.75,F,1,2369,area,baby kale,0.776,150.0
+150 g per vegetable,1.75,F,1,2369,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.75,F,1,2369,area,spinach (low light),0.213,8.0
+150 g per vegetable,1.75,F,1,2369,light,baby kale,0.776,150.0
+150 g per vegetable,1.75,F,1,2369,light,spinach (high light),0.15,8.0
+150 g per vegetable,1.75,F,1,2369,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.75,F,1,2369,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,1,2369,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.75,F,1,2369,area,spinach (low light),0.213,8.0
+"150 g per vegetable, iron 10%",1.75,F,1,2369,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,1,2369,light,spinach (high light),0.15,8.0
+"150 g per vegetable, iron 10%",1.75,F,1,2369,light,spinach (low light),3.88,150.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,area,soybean,9.661,70.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,area,spinach (high light),5.319,292.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,area,wheat,18.993,247.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,light,lettuce,2.066,292.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,light,soybean,20.468,148.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,light,peanut (low light),32.705,74.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,light,sweet potato,1.637,99.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,2,2369,light,wheat,1.825,24.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,dwarf tomato,0.317,35.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,soybean,18.179,132.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,spinach (high light),1.95,107.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,area,wheat,17.562,228.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,soybean,20.468,148.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,peanut (low light),32.705,74.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,sweet potato,1.637,99.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,pak choi,1.788,123.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,spinach (low light),0.501,19.0
+"150 g per vegetable, iron 10%",1.75,F,2,2369,light,wheat,5.787,75.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,area,soybean,9.661,70.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,area,spinach (high light),5.319,292.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,area,wheat,18.993,247.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,light,lettuce,2.066,292.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,light,soybean,20.468,148.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,light,peanut (low light),32.705,74.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,light,sweet potato,1.637,99.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,3,2369,light,wheat,1.825,24.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,dwarf tomato,0.317,35.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,soybean,18.179,132.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,spinach (high light),1.95,107.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,area,wheat,17.562,228.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,soybean,20.468,148.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,peanut (low light),32.705,74.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,sweet potato,1.637,99.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,pak choi,1.788,123.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,spinach (low light),0.501,19.0
+"150 g per vegetable, iron 10%",1.75,F,3,2369,light,wheat,5.787,75.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,area,lettuce,2.066,292.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,area,peanut (high light),17.773,51.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,light,spinach (low light),7.559,292.0
+"300 g per vegetable, iron 10%",1.75,F,4,2369,light,wheat,24.474,318.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,peanut (high light),20.535,59.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,pak choi,0.191,13.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,pak choi,0.363,25.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,spinach (low light),3.034,117.0
+"150 g per vegetable, iron 10%",1.75,F,4,2369,light,wheat,25.414,330.0
+base,1.75,M,1,3006,area,baby kale,3.337,645.0
+base,1.75,M,1,3006,light,baby kale,3.337,645.0
+no intake limits,1.75,M,1,3006,area,baby kale,3.337,645.0
+no intake limits,1.75,M,1,3006,light,baby kale,3.337,645.0
+base,1.75,M,2,3006,area,soybean,6.023,44.0
+base,1.75,M,2,3006,area,baby kale,3.439,665.0
+base,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+base,1.75,M,2,3006,area,wheat,26.515,345.0
+base,1.75,M,2,3006,light,soybean,25.971,188.0
+base,1.75,M,2,3006,light,peanut (low light),1.943,4.0
+base,1.75,M,2,3006,light,potato,1.412,125.0
+base,1.75,M,2,3006,light,baby kale,2.852,551.0
+base,1.75,M,2,3006,light,spinach (low light),5.174,200.0
+base,1.75,M,2,3006,light,wheat,7.195,94.0
+no intake limits,1.75,M,2,3006,area,baby kale,18.568,3590.0
+no intake limits,1.75,M,2,3006,light,baby kale,18.568,3590.0
+base,1.75,M,3,3006,area,soybean,6.023,44.0
+base,1.75,M,3,3006,area,baby kale,3.439,665.0
+base,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+base,1.75,M,3,3006,area,wheat,26.515,345.0
+base,1.75,M,3,3006,light,soybean,25.971,188.0
+base,1.75,M,3,3006,light,peanut (low light),1.943,4.0
+base,1.75,M,3,3006,light,potato,1.412,125.0
+base,1.75,M,3,3006,light,baby kale,2.852,551.0
+base,1.75,M,3,3006,light,spinach (low light),5.174,200.0
+base,1.75,M,3,3006,light,wheat,7.195,94.0
+no intake limits,1.75,M,3,3006,area,potato,5.408,480.0
+no intake limits,1.75,M,3,3006,area,baby kale,16.755,3239.0
+no intake limits,1.75,M,3,3006,light,baby kale,22.212,4294.0
+base,1.75,M,4,3006,area,soybean,25.971,188.0
+base,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+base,1.75,M,4,3006,area,sweet potato,2.077,125.0
+base,1.75,M,4,3006,area,baby kale,3.887,752.0
+base,1.75,M,4,3006,area,wheat,35.347,460.0
+base,1.75,M,4,3006,light,soybean,25.971,188.0
+base,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+base,1.75,M,4,3006,light,potato,1.412,125.0
+base,1.75,M,4,3006,light,baby kale,3.887,752.0
+base,1.75,M,4,3006,light,wheat,30.008,390.0
+no intake limits,1.75,M,4,3006,area,potato,27.545,2443.0
+no intake limits,1.75,M,4,3006,area,baby kale,16.629,3215.0
+no intake limits,1.75,M,4,3006,light,baby kale,44.424,8589.0
+iron 10%,1.75,M,2,3006,area,soybean,6.023,44.0
+iron 10%,1.75,M,2,3006,area,baby kale,3.439,665.0
+iron 10%,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+iron 10%,1.75,M,2,3006,area,wheat,26.515,345.0
+iron 10%,1.75,M,2,3006,light,soybean,25.971,188.0
+iron 10%,1.75,M,2,3006,light,peanut (low light),1.943,4.0
+iron 10%,1.75,M,2,3006,light,potato,1.412,125.0
+iron 10%,1.75,M,2,3006,light,baby kale,2.852,551.0
+iron 10%,1.75,M,2,3006,light,spinach (low light),5.174,200.0
+iron 10%,1.75,M,2,3006,light,wheat,7.195,94.0
+zinc moderate,1.75,M,2,3006,area,soybean,9.42,68.0
+zinc moderate,1.75,M,2,3006,area,potato,0.046,4.0
+zinc moderate,1.75,M,2,3006,area,sweet potato,2.01,121.0
+zinc moderate,1.75,M,2,3006,area,baby kale,2.846,550.0
+zinc moderate,1.75,M,2,3006,area,spinach (high light),3.663,201.0
+zinc moderate,1.75,M,2,3006,area,wheat,10.571,137.0
+zinc moderate,1.75,M,2,3006,light,soybean,14.382,104.0
+zinc moderate,1.75,M,2,3006,light,peanut (low light),20.244,46.0
+zinc moderate,1.75,M,2,3006,light,potato,0.834,74.0
+zinc moderate,1.75,M,2,3006,light,sweet potato,0.851,51.0
+zinc moderate,1.75,M,2,3006,light,baby kale,3.812,737.0
+zinc moderate,1.75,M,2,3006,light,spinach (low light),0.373,14.0
+unlisted digestibility 85%,1.75,M,2,3006,area,soybean,6.023,44.0
+unlisted digestibility 85%,1.75,M,2,3006,area,baby kale,3.439,665.0
+unlisted digestibility 85%,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+unlisted digestibility 85%,1.75,M,2,3006,area,wheat,26.515,345.0
+unlisted digestibility 85%,1.75,M,2,3006,light,soybean,25.971,188.0
+unlisted digestibility 85%,1.75,M,2,3006,light,peanut (low light),1.943,4.0
+unlisted digestibility 85%,1.75,M,2,3006,light,potato,1.412,125.0
+unlisted digestibility 85%,1.75,M,2,3006,light,baby kale,2.852,551.0
+unlisted digestibility 85%,1.75,M,2,3006,light,spinach (low light),5.174,200.0
+unlisted digestibility 85%,1.75,M,2,3006,light,wheat,7.195,94.0
+protein WHO 2007 form,1.75,M,2,3006,area,soybean,6.023,44.0
+protein WHO 2007 form,1.75,M,2,3006,area,baby kale,3.439,665.0
+protein WHO 2007 form,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+protein WHO 2007 form,1.75,M,2,3006,area,wheat,26.515,345.0
+protein WHO 2007 form,1.75,M,2,3006,light,soybean,25.971,188.0
+protein WHO 2007 form,1.75,M,2,3006,light,peanut (low light),1.943,4.0
+protein WHO 2007 form,1.75,M,2,3006,light,potato,1.412,125.0
+protein WHO 2007 form,1.75,M,2,3006,light,baby kale,2.852,551.0
+protein WHO 2007 form,1.75,M,2,3006,light,spinach (low light),5.174,200.0
+protein WHO 2007 form,1.75,M,2,3006,light,wheat,7.195,94.0
+calcium 950 mg (EFSA),1.75,M,2,3006,area,soybean,6.023,44.0
+calcium 950 mg (EFSA),1.75,M,2,3006,area,baby kale,3.439,665.0
+calcium 950 mg (EFSA),1.75,M,2,3006,area,spinach (high light),1.578,87.0
+calcium 950 mg (EFSA),1.75,M,2,3006,area,wheat,26.515,345.0
+calcium 950 mg (EFSA),1.75,M,2,3006,light,soybean,25.971,188.0
+calcium 950 mg (EFSA),1.75,M,2,3006,light,peanut (low light),1.943,4.0
+calcium 950 mg (EFSA),1.75,M,2,3006,light,potato,1.412,125.0
+calcium 950 mg (EFSA),1.75,M,2,3006,light,baby kale,2.852,551.0
+calcium 950 mg (EFSA),1.75,M,2,3006,light,spinach (low light),5.174,200.0
+calcium 950 mg (EFSA),1.75,M,2,3006,light,wheat,7.195,94.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,area,soybean,6.023,44.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,area,baby kale,3.439,665.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,area,spinach (high light),1.578,87.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,area,wheat,26.515,345.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,light,peanut (low light),1.943,4.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,light,potato,1.412,125.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,light,baby kale,2.852,551.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,light,spinach (low light),5.174,200.0
+"calcium 950 mg, iron 10%",1.75,M,2,3006,light,wheat,7.195,94.0
+iron 10%,1.75,M,3,3006,area,soybean,6.023,44.0
+iron 10%,1.75,M,3,3006,area,baby kale,3.439,665.0
+iron 10%,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+iron 10%,1.75,M,3,3006,area,wheat,26.515,345.0
+iron 10%,1.75,M,3,3006,light,soybean,25.971,188.0
+iron 10%,1.75,M,3,3006,light,peanut (low light),1.943,4.0
+iron 10%,1.75,M,3,3006,light,potato,1.412,125.0
+iron 10%,1.75,M,3,3006,light,baby kale,2.852,551.0
+iron 10%,1.75,M,3,3006,light,spinach (low light),5.174,200.0
+iron 10%,1.75,M,3,3006,light,wheat,7.195,94.0
+zinc moderate,1.75,M,3,3006,area,soybean,6.567,48.0
+zinc moderate,1.75,M,3,3006,area,potato,1.412,125.0
+zinc moderate,1.75,M,3,3006,area,baby kale,3.245,627.0
+zinc moderate,1.75,M,3,3006,area,spinach (high light),2.259,124.0
+zinc moderate,1.75,M,3,3006,area,wheat,22.26,289.0
+zinc moderate,1.75,M,3,3006,light,soybean,25.971,188.0
+zinc moderate,1.75,M,3,3006,light,peanut (low light),23.811,54.0
+zinc moderate,1.75,M,3,3006,light,potato,1.412,125.0
+zinc moderate,1.75,M,3,3006,light,baby kale,3.887,752.0
+unlisted digestibility 85%,1.75,M,3,3006,area,soybean,6.023,44.0
+unlisted digestibility 85%,1.75,M,3,3006,area,baby kale,3.439,665.0
+unlisted digestibility 85%,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+unlisted digestibility 85%,1.75,M,3,3006,area,wheat,26.515,345.0
+unlisted digestibility 85%,1.75,M,3,3006,light,soybean,25.971,188.0
+unlisted digestibility 85%,1.75,M,3,3006,light,peanut (low light),1.943,4.0
+unlisted digestibility 85%,1.75,M,3,3006,light,potato,1.412,125.0
+unlisted digestibility 85%,1.75,M,3,3006,light,baby kale,2.852,551.0
+unlisted digestibility 85%,1.75,M,3,3006,light,spinach (low light),5.174,200.0
+unlisted digestibility 85%,1.75,M,3,3006,light,wheat,7.195,94.0
+protein WHO 2007 form,1.75,M,3,3006,area,soybean,6.023,44.0
+protein WHO 2007 form,1.75,M,3,3006,area,baby kale,3.439,665.0
+protein WHO 2007 form,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+protein WHO 2007 form,1.75,M,3,3006,area,wheat,26.515,345.0
+protein WHO 2007 form,1.75,M,3,3006,light,soybean,25.971,188.0
+protein WHO 2007 form,1.75,M,3,3006,light,peanut (low light),1.943,4.0
+protein WHO 2007 form,1.75,M,3,3006,light,potato,1.412,125.0
+protein WHO 2007 form,1.75,M,3,3006,light,baby kale,2.852,551.0
+protein WHO 2007 form,1.75,M,3,3006,light,spinach (low light),5.174,200.0
+protein WHO 2007 form,1.75,M,3,3006,light,wheat,7.195,94.0
+calcium 950 mg (EFSA),1.75,M,3,3006,area,soybean,6.023,44.0
+calcium 950 mg (EFSA),1.75,M,3,3006,area,baby kale,3.439,665.0
+calcium 950 mg (EFSA),1.75,M,3,3006,area,spinach (high light),1.578,87.0
+calcium 950 mg (EFSA),1.75,M,3,3006,area,wheat,26.515,345.0
+calcium 950 mg (EFSA),1.75,M,3,3006,light,soybean,25.971,188.0
+calcium 950 mg (EFSA),1.75,M,3,3006,light,peanut (low light),1.943,4.0
+calcium 950 mg (EFSA),1.75,M,3,3006,light,potato,1.412,125.0
+calcium 950 mg (EFSA),1.75,M,3,3006,light,baby kale,2.852,551.0
+calcium 950 mg (EFSA),1.75,M,3,3006,light,spinach (low light),5.174,200.0
+calcium 950 mg (EFSA),1.75,M,3,3006,light,wheat,7.195,94.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,area,soybean,6.023,44.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,area,baby kale,3.439,665.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,area,spinach (high light),1.578,87.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,area,wheat,26.515,345.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,light,peanut (low light),1.943,4.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,light,potato,1.412,125.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,light,baby kale,2.852,551.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,light,spinach (low light),5.174,200.0
+"calcium 950 mg, iron 10%",1.75,M,3,3006,light,wheat,7.195,94.0
+iron 10%,1.75,M,4,3006,area,soybean,25.971,188.0
+iron 10%,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+iron 10%,1.75,M,4,3006,area,sweet potato,2.077,125.0
+iron 10%,1.75,M,4,3006,area,baby kale,3.887,752.0
+iron 10%,1.75,M,4,3006,area,wheat,35.347,460.0
+iron 10%,1.75,M,4,3006,light,soybean,25.971,188.0
+iron 10%,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+iron 10%,1.75,M,4,3006,light,potato,1.412,125.0
+iron 10%,1.75,M,4,3006,light,baby kale,3.887,752.0
+iron 10%,1.75,M,4,3006,light,wheat,30.008,390.0
+zinc moderate,1.75,M,4,3006,area,soybean,25.971,188.0
+zinc moderate,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+zinc moderate,1.75,M,4,3006,area,sweet potato,2.077,125.0
+zinc moderate,1.75,M,4,3006,area,baby kale,3.887,752.0
+zinc moderate,1.75,M,4,3006,area,wheat,35.347,460.0
+zinc moderate,1.75,M,4,3006,light,soybean,25.971,188.0
+zinc moderate,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+zinc moderate,1.75,M,4,3006,light,potato,1.412,125.0
+zinc moderate,1.75,M,4,3006,light,baby kale,3.887,752.0
+zinc moderate,1.75,M,4,3006,light,wheat,30.008,390.0
+unlisted digestibility 85%,1.75,M,4,3006,area,soybean,25.971,188.0
+unlisted digestibility 85%,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+unlisted digestibility 85%,1.75,M,4,3006,area,sweet potato,2.077,125.0
+unlisted digestibility 85%,1.75,M,4,3006,area,baby kale,3.887,752.0
+unlisted digestibility 85%,1.75,M,4,3006,area,wheat,35.347,460.0
+unlisted digestibility 85%,1.75,M,4,3006,light,soybean,25.971,188.0
+unlisted digestibility 85%,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+unlisted digestibility 85%,1.75,M,4,3006,light,potato,1.412,125.0
+unlisted digestibility 85%,1.75,M,4,3006,light,baby kale,3.887,752.0
+unlisted digestibility 85%,1.75,M,4,3006,light,wheat,30.008,390.0
+protein WHO 2007 form,1.75,M,4,3006,area,soybean,25.971,188.0
+protein WHO 2007 form,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+protein WHO 2007 form,1.75,M,4,3006,area,sweet potato,2.077,125.0
+protein WHO 2007 form,1.75,M,4,3006,area,baby kale,3.887,752.0
+protein WHO 2007 form,1.75,M,4,3006,area,wheat,35.347,460.0
+protein WHO 2007 form,1.75,M,4,3006,light,soybean,25.971,188.0
+protein WHO 2007 form,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+protein WHO 2007 form,1.75,M,4,3006,light,potato,1.412,125.0
+protein WHO 2007 form,1.75,M,4,3006,light,baby kale,3.887,752.0
+protein WHO 2007 form,1.75,M,4,3006,light,wheat,30.008,390.0
+calcium 950 mg (EFSA),1.75,M,4,3006,area,soybean,25.971,188.0
+calcium 950 mg (EFSA),1.75,M,4,3006,area,peanut (high light),18.013,52.0
+calcium 950 mg (EFSA),1.75,M,4,3006,area,sweet potato,2.077,125.0
+calcium 950 mg (EFSA),1.75,M,4,3006,area,baby kale,3.887,752.0
+calcium 950 mg (EFSA),1.75,M,4,3006,area,wheat,35.347,460.0
+calcium 950 mg (EFSA),1.75,M,4,3006,light,soybean,25.971,188.0
+calcium 950 mg (EFSA),1.75,M,4,3006,light,peanut (low light),41.498,94.0
+calcium 950 mg (EFSA),1.75,M,4,3006,light,potato,1.412,125.0
+calcium 950 mg (EFSA),1.75,M,4,3006,light,baby kale,3.887,752.0
+calcium 950 mg (EFSA),1.75,M,4,3006,light,wheat,30.008,390.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,area,baby kale,3.887,752.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,light,baby kale,3.887,752.0
+"calcium 950 mg, iron 10%",1.75,M,4,3006,light,wheat,30.008,390.0
+folate 50% lost from vegetables,1.75,M,1,3006,area,baby kale,2.578,498.0
+folate 50% lost from vegetables,1.75,M,1,3006,area,spinach (high light),4.606,253.0
+folate 50% lost from vegetables,1.75,M,1,3006,light,baby kale,2.578,498.0
+folate 50% lost from vegetables,1.75,M,1,3006,light,spinach (low light),6.546,253.0
+vitamin A 1:6/1:12,1.75,M,1,3006,area,baby kale,3.337,645.0
+vitamin A 1:6/1:12,1.75,M,1,3006,light,baby kale,3.337,645.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,1,3006,area,baby kale,2.578,498.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,1,3006,area,spinach (high light),4.606,253.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,1,3006,light,baby kale,2.578,498.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,1,3006,light,spinach (low light),6.546,253.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,1,3006,area,baby kale,3.337,645.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,1,3006,light,baby kale,3.337,645.0
+folate 50% lost from vegetables,1.75,M,2,3006,area,soybean,6.023,44.0
+folate 50% lost from vegetables,1.75,M,2,3006,area,baby kale,3.439,665.0
+folate 50% lost from vegetables,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+folate 50% lost from vegetables,1.75,M,2,3006,area,wheat,26.515,345.0
+folate 50% lost from vegetables,1.75,M,2,3006,light,soybean,25.971,188.0
+folate 50% lost from vegetables,1.75,M,2,3006,light,peanut (low light),1.943,4.0
+folate 50% lost from vegetables,1.75,M,2,3006,light,potato,1.412,125.0
+folate 50% lost from vegetables,1.75,M,2,3006,light,baby kale,2.852,551.0
+folate 50% lost from vegetables,1.75,M,2,3006,light,spinach (low light),5.174,200.0
+folate 50% lost from vegetables,1.75,M,2,3006,light,wheat,7.195,94.0
+vitamin A 1:6/1:12,1.75,M,2,3006,area,soybean,6.023,44.0
+vitamin A 1:6/1:12,1.75,M,2,3006,area,baby kale,3.439,665.0
+vitamin A 1:6/1:12,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+vitamin A 1:6/1:12,1.75,M,2,3006,area,wheat,26.515,345.0
+vitamin A 1:6/1:12,1.75,M,2,3006,light,soybean,25.971,188.0
+vitamin A 1:6/1:12,1.75,M,2,3006,light,peanut (low light),1.943,4.0
+vitamin A 1:6/1:12,1.75,M,2,3006,light,potato,1.412,125.0
+vitamin A 1:6/1:12,1.75,M,2,3006,light,baby kale,2.852,551.0
+vitamin A 1:6/1:12,1.75,M,2,3006,light,spinach (low light),5.174,200.0
+vitamin A 1:6/1:12,1.75,M,2,3006,light,wheat,7.195,94.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,area,soybean,6.023,44.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,area,baby kale,3.439,665.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,area,spinach (high light),1.578,87.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,area,wheat,26.515,345.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,light,peanut (low light),1.943,4.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,light,potato,1.412,125.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,light,baby kale,2.852,551.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,light,spinach (low light),5.174,200.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,2,3006,light,wheat,7.195,94.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,area,soybean,6.023,44.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,area,baby kale,3.439,665.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,area,spinach (high light),1.578,87.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,area,wheat,26.515,345.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,light,peanut (low light),1.943,4.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,light,potato,1.412,125.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,light,baby kale,2.852,551.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,light,spinach (low light),5.174,200.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,2,3006,light,wheat,7.195,94.0
+folate 50% lost from vegetables,1.75,M,3,3006,area,soybean,6.023,44.0
+folate 50% lost from vegetables,1.75,M,3,3006,area,baby kale,3.439,665.0
+folate 50% lost from vegetables,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+folate 50% lost from vegetables,1.75,M,3,3006,area,wheat,26.515,345.0
+folate 50% lost from vegetables,1.75,M,3,3006,light,soybean,25.971,188.0
+folate 50% lost from vegetables,1.75,M,3,3006,light,peanut (low light),1.943,4.0
+folate 50% lost from vegetables,1.75,M,3,3006,light,potato,1.412,125.0
+folate 50% lost from vegetables,1.75,M,3,3006,light,baby kale,2.852,551.0
+folate 50% lost from vegetables,1.75,M,3,3006,light,spinach (low light),5.174,200.0
+folate 50% lost from vegetables,1.75,M,3,3006,light,wheat,7.195,94.0
+vitamin A 1:6/1:12,1.75,M,3,3006,area,soybean,6.023,44.0
+vitamin A 1:6/1:12,1.75,M,3,3006,area,baby kale,3.439,665.0
+vitamin A 1:6/1:12,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+vitamin A 1:6/1:12,1.75,M,3,3006,area,wheat,26.515,345.0
+vitamin A 1:6/1:12,1.75,M,3,3006,light,soybean,25.971,188.0
+vitamin A 1:6/1:12,1.75,M,3,3006,light,peanut (low light),1.943,4.0
+vitamin A 1:6/1:12,1.75,M,3,3006,light,potato,1.412,125.0
+vitamin A 1:6/1:12,1.75,M,3,3006,light,baby kale,2.852,551.0
+vitamin A 1:6/1:12,1.75,M,3,3006,light,spinach (low light),5.174,200.0
+vitamin A 1:6/1:12,1.75,M,3,3006,light,wheat,7.195,94.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,area,soybean,6.023,44.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,area,baby kale,3.439,665.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,area,spinach (high light),1.578,87.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,area,wheat,26.515,345.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,light,peanut (low light),1.943,4.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,light,potato,1.412,125.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,light,baby kale,2.852,551.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,light,spinach (low light),5.174,200.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,3,3006,light,wheat,7.195,94.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,area,soybean,6.023,44.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,area,baby kale,3.439,665.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,area,spinach (high light),1.578,87.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,area,wheat,26.515,345.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,light,peanut (low light),1.943,4.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,light,potato,1.412,125.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,light,baby kale,2.852,551.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,light,spinach (low light),5.174,200.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,3,3006,light,wheat,7.195,94.0
+folate 50% lost from vegetables,1.75,M,4,3006,area,soybean,25.971,188.0
+folate 50% lost from vegetables,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+folate 50% lost from vegetables,1.75,M,4,3006,area,sweet potato,2.077,125.0
+folate 50% lost from vegetables,1.75,M,4,3006,area,baby kale,3.887,752.0
+folate 50% lost from vegetables,1.75,M,4,3006,area,wheat,35.347,460.0
+folate 50% lost from vegetables,1.75,M,4,3006,light,soybean,25.971,188.0
+folate 50% lost from vegetables,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+folate 50% lost from vegetables,1.75,M,4,3006,light,potato,1.412,125.0
+folate 50% lost from vegetables,1.75,M,4,3006,light,baby kale,3.887,752.0
+folate 50% lost from vegetables,1.75,M,4,3006,light,wheat,30.008,390.0
+vitamin A 1:6/1:12,1.75,M,4,3006,area,soybean,25.971,188.0
+vitamin A 1:6/1:12,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+vitamin A 1:6/1:12,1.75,M,4,3006,area,sweet potato,2.077,125.0
+vitamin A 1:6/1:12,1.75,M,4,3006,area,baby kale,3.887,752.0
+vitamin A 1:6/1:12,1.75,M,4,3006,area,wheat,35.347,460.0
+vitamin A 1:6/1:12,1.75,M,4,3006,light,soybean,25.971,188.0
+vitamin A 1:6/1:12,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+vitamin A 1:6/1:12,1.75,M,4,3006,light,potato,1.412,125.0
+vitamin A 1:6/1:12,1.75,M,4,3006,light,baby kale,3.887,752.0
+vitamin A 1:6/1:12,1.75,M,4,3006,light,wheat,30.008,390.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,area,baby kale,3.887,752.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,light,baby kale,3.887,752.0
+"folate 50% lost from vegetables, iron 10%",1.75,M,4,3006,light,wheat,30.008,390.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,area,baby kale,3.887,752.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,light,baby kale,3.887,752.0
+"vitamin A 1:6/1:12, iron 10%",1.75,M,4,3006,light,wheat,30.008,390.0
+all crops raw,1.75,M,1,3006,area,baby kale,3.337,645.0
+all crops raw,1.75,M,1,3006,light,baby kale,3.337,645.0
+soybean boiled 15/20 min,1.75,M,1,3006,area,baby kale,3.337,645.0
+soybean boiled 15/20 min,1.75,M,1,3006,light,baby kale,3.337,645.0
+EAT-Lancet limits fixed,1.75,M,1,3006,area,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.75,M,1,3006,area,spinach (high light),0.386,21.0
+EAT-Lancet limits fixed,1.75,M,1,3006,light,baby kale,2.994,579.0
+EAT-Lancet limits fixed,1.75,M,1,3006,light,spinach (low light),0.549,21.0
+copper EFSA AI,1.75,M,1,3006,area,baby kale,3.337,645.0
+copper EFSA AI,1.75,M,1,3006,light,baby kale,3.337,645.0
+"all crops raw, iron 10%",1.75,M,1,3006,area,baby kale,3.337,645.0
+"all crops raw, iron 10%",1.75,M,1,3006,light,baby kale,3.337,645.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,1,3006,area,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,1,3006,area,spinach (high light),0.386,21.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,1,3006,light,baby kale,2.994,579.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,1,3006,light,spinach (low light),0.549,21.0
+all crops raw,1.75,M,2,3006,area,soybean,6.183,45.0
+all crops raw,1.75,M,2,3006,area,baby kale,3.386,655.0
+all crops raw,1.75,M,2,3006,area,spinach (high light),1.762,97.0
+all crops raw,1.75,M,2,3006,area,wheat,25.382,330.0
+all crops raw,1.75,M,2,3006,light,soybean,25.971,188.0
+all crops raw,1.75,M,2,3006,light,peanut (low light),10.398,24.0
+all crops raw,1.75,M,2,3006,light,potato,1.412,125.0
+all crops raw,1.75,M,2,3006,light,baby kale,3.42,661.0
+all crops raw,1.75,M,2,3006,light,spinach (low light),2.336,90.0
+all crops raw,1.75,M,2,3006,light,wheat,1.771,23.0
+soybean boiled 15/20 min,1.75,M,2,3006,area,soybean,6.023,44.0
+soybean boiled 15/20 min,1.75,M,2,3006,area,baby kale,3.439,665.0
+soybean boiled 15/20 min,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+soybean boiled 15/20 min,1.75,M,2,3006,area,wheat,26.515,345.0
+soybean boiled 15/20 min,1.75,M,2,3006,light,soybean,25.971,188.0
+soybean boiled 15/20 min,1.75,M,2,3006,light,potato,1.412,125.0
+soybean boiled 15/20 min,1.75,M,2,3006,light,baby kale,2.89,559.0
+soybean boiled 15/20 min,1.75,M,2,3006,light,spinach (low light),4.985,193.0
+soybean boiled 15/20 min,1.75,M,2,3006,light,wheat,7.642,99.0
+EAT-Lancet limits fixed,1.75,M,2,3006,area,soybean,6.778,49.0
+EAT-Lancet limits fixed,1.75,M,2,3006,area,baby kale,2.335,451.0
+EAT-Lancet limits fixed,1.75,M,2,3006,area,spinach (high light),2.704,149.0
+EAT-Lancet limits fixed,1.75,M,2,3006,area,wheat,27.32,355.0
+EAT-Lancet limits fixed,1.75,M,2,3006,light,soybean,20.736,150.0
+EAT-Lancet limits fixed,1.75,M,2,3006,light,peanut (low light),3.526,8.0
+EAT-Lancet limits fixed,1.75,M,2,3006,light,potato,1.128,100.0
+EAT-Lancet limits fixed,1.75,M,2,3006,light,baby kale,2.227,431.0
+EAT-Lancet limits fixed,1.75,M,2,3006,light,spinach (low light),4.382,169.0
+EAT-Lancet limits fixed,1.75,M,2,3006,light,wheat,13.471,175.0
+copper EFSA AI,1.75,M,2,3006,area,soybean,6.023,44.0
+copper EFSA AI,1.75,M,2,3006,area,baby kale,3.439,665.0
+copper EFSA AI,1.75,M,2,3006,area,spinach (high light),1.578,87.0
+copper EFSA AI,1.75,M,2,3006,area,wheat,26.515,345.0
+copper EFSA AI,1.75,M,2,3006,light,soybean,25.971,188.0
+copper EFSA AI,1.75,M,2,3006,light,peanut (low light),1.943,4.0
+copper EFSA AI,1.75,M,2,3006,light,potato,1.412,125.0
+copper EFSA AI,1.75,M,2,3006,light,baby kale,2.852,551.0
+copper EFSA AI,1.75,M,2,3006,light,spinach (low light),5.174,200.0
+copper EFSA AI,1.75,M,2,3006,light,wheat,7.195,94.0
+"all crops raw, iron 10%",1.75,M,2,3006,area,soybean,6.183,45.0
+"all crops raw, iron 10%",1.75,M,2,3006,area,baby kale,3.386,655.0
+"all crops raw, iron 10%",1.75,M,2,3006,area,spinach (high light),1.762,97.0
+"all crops raw, iron 10%",1.75,M,2,3006,area,wheat,25.382,330.0
+"all crops raw, iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"all crops raw, iron 10%",1.75,M,2,3006,light,peanut (low light),10.398,24.0
+"all crops raw, iron 10%",1.75,M,2,3006,light,potato,1.412,125.0
+"all crops raw, iron 10%",1.75,M,2,3006,light,baby kale,3.42,661.0
+"all crops raw, iron 10%",1.75,M,2,3006,light,spinach (low light),2.336,90.0
+"all crops raw, iron 10%",1.75,M,2,3006,light,wheat,1.771,23.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,area,soybean,6.778,49.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,area,baby kale,2.335,451.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,area,spinach (high light),2.704,149.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,area,wheat,27.32,355.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,light,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,light,peanut (low light),3.526,8.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,light,potato,1.128,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,light,baby kale,2.227,431.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,light,spinach (low light),4.382,169.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,2,3006,light,wheat,13.471,175.0
+all crops raw,1.75,M,3,3006,area,soybean,6.183,45.0
+all crops raw,1.75,M,3,3006,area,baby kale,3.386,655.0
+all crops raw,1.75,M,3,3006,area,spinach (high light),1.762,97.0
+all crops raw,1.75,M,3,3006,area,wheat,25.382,330.0
+all crops raw,1.75,M,3,3006,light,soybean,25.971,188.0
+all crops raw,1.75,M,3,3006,light,peanut (low light),23.811,54.0
+all crops raw,1.75,M,3,3006,light,potato,1.412,125.0
+all crops raw,1.75,M,3,3006,light,baby kale,3.887,752.0
+soybean boiled 15/20 min,1.75,M,3,3006,area,soybean,6.023,44.0
+soybean boiled 15/20 min,1.75,M,3,3006,area,baby kale,3.439,665.0
+soybean boiled 15/20 min,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+soybean boiled 15/20 min,1.75,M,3,3006,area,wheat,26.515,345.0
+soybean boiled 15/20 min,1.75,M,3,3006,light,soybean,25.971,188.0
+soybean boiled 15/20 min,1.75,M,3,3006,light,peanut (low light),1.46,3.0
+soybean boiled 15/20 min,1.75,M,3,3006,light,potato,1.412,125.0
+soybean boiled 15/20 min,1.75,M,3,3006,light,baby kale,2.862,553.0
+soybean boiled 15/20 min,1.75,M,3,3006,light,spinach (low light),5.127,198.0
+soybean boiled 15/20 min,1.75,M,3,3006,light,wheat,7.306,95.0
+EAT-Lancet limits fixed,1.75,M,3,3006,area,soybean,6.778,49.0
+EAT-Lancet limits fixed,1.75,M,3,3006,area,baby kale,2.335,451.0
+EAT-Lancet limits fixed,1.75,M,3,3006,area,spinach (high light),2.704,149.0
+EAT-Lancet limits fixed,1.75,M,3,3006,area,wheat,27.32,355.0
+EAT-Lancet limits fixed,1.75,M,3,3006,light,soybean,20.736,150.0
+EAT-Lancet limits fixed,1.75,M,3,3006,light,peanut (low light),3.526,8.0
+EAT-Lancet limits fixed,1.75,M,3,3006,light,potato,1.128,100.0
+EAT-Lancet limits fixed,1.75,M,3,3006,light,baby kale,2.227,431.0
+EAT-Lancet limits fixed,1.75,M,3,3006,light,spinach (low light),4.382,169.0
+EAT-Lancet limits fixed,1.75,M,3,3006,light,wheat,13.471,175.0
+copper EFSA AI,1.75,M,3,3006,area,soybean,6.023,44.0
+copper EFSA AI,1.75,M,3,3006,area,baby kale,3.439,665.0
+copper EFSA AI,1.75,M,3,3006,area,spinach (high light),1.578,87.0
+copper EFSA AI,1.75,M,3,3006,area,wheat,26.515,345.0
+copper EFSA AI,1.75,M,3,3006,light,soybean,25.971,188.0
+copper EFSA AI,1.75,M,3,3006,light,peanut (low light),1.943,4.0
+copper EFSA AI,1.75,M,3,3006,light,potato,1.412,125.0
+copper EFSA AI,1.75,M,3,3006,light,baby kale,2.852,551.0
+copper EFSA AI,1.75,M,3,3006,light,spinach (low light),5.174,200.0
+copper EFSA AI,1.75,M,3,3006,light,wheat,7.195,94.0
+"all crops raw, iron 10%",1.75,M,3,3006,area,soybean,6.183,45.0
+"all crops raw, iron 10%",1.75,M,3,3006,area,baby kale,3.386,655.0
+"all crops raw, iron 10%",1.75,M,3,3006,area,spinach (high light),1.762,97.0
+"all crops raw, iron 10%",1.75,M,3,3006,area,wheat,25.382,330.0
+"all crops raw, iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"all crops raw, iron 10%",1.75,M,3,3006,light,peanut (low light),23.811,54.0
+"all crops raw, iron 10%",1.75,M,3,3006,light,potato,1.412,125.0
+"all crops raw, iron 10%",1.75,M,3,3006,light,baby kale,3.887,752.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,area,soybean,6.778,49.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,area,baby kale,2.335,451.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,area,spinach (high light),2.704,149.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,area,wheat,27.32,355.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,light,soybean,20.736,150.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,light,peanut (low light),3.526,8.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,light,potato,1.128,100.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,light,baby kale,2.227,431.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,light,spinach (low light),4.382,169.0
+"EAT-Lancet limits fixed, iron 10%",1.75,M,3,3006,light,wheat,13.471,175.0
+all crops raw,1.75,M,4,3006,area,soybean,25.971,188.0
+all crops raw,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+all crops raw,1.75,M,4,3006,area,sweet potato,2.077,125.0
+all crops raw,1.75,M,4,3006,area,baby kale,3.887,752.0
+all crops raw,1.75,M,4,3006,area,wheat,35.347,460.0
+all crops raw,1.75,M,4,3006,light,soybean,25.971,188.0
+all crops raw,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+all crops raw,1.75,M,4,3006,light,potato,1.412,125.0
+all crops raw,1.75,M,4,3006,light,baby kale,3.887,752.0
+all crops raw,1.75,M,4,3006,light,wheat,30.008,390.0
+soybean boiled 15/20 min,1.75,M,4,3006,area,soybean,25.971,188.0
+soybean boiled 15/20 min,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+soybean boiled 15/20 min,1.75,M,4,3006,area,sweet potato,2.077,125.0
+soybean boiled 15/20 min,1.75,M,4,3006,area,baby kale,3.887,752.0
+soybean boiled 15/20 min,1.75,M,4,3006,area,wheat,35.347,460.0
+soybean boiled 15/20 min,1.75,M,4,3006,light,soybean,25.971,188.0
+soybean boiled 15/20 min,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+soybean boiled 15/20 min,1.75,M,4,3006,light,potato,1.412,125.0
+soybean boiled 15/20 min,1.75,M,4,3006,light,baby kale,3.887,752.0
+soybean boiled 15/20 min,1.75,M,4,3006,light,wheat,30.008,390.0
+copper EFSA AI,1.75,M,4,3006,area,soybean,25.971,188.0
+copper EFSA AI,1.75,M,4,3006,area,peanut (high light),18.013,52.0
+copper EFSA AI,1.75,M,4,3006,area,sweet potato,2.077,125.0
+copper EFSA AI,1.75,M,4,3006,area,baby kale,3.887,752.0
+copper EFSA AI,1.75,M,4,3006,area,wheat,35.347,460.0
+copper EFSA AI,1.75,M,4,3006,light,soybean,25.971,188.0
+copper EFSA AI,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+copper EFSA AI,1.75,M,4,3006,light,potato,1.412,125.0
+copper EFSA AI,1.75,M,4,3006,light,baby kale,3.887,752.0
+copper EFSA AI,1.75,M,4,3006,light,wheat,30.008,390.0
+"all crops raw, iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"all crops raw, iron 10%",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"all crops raw, iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"all crops raw, iron 10%",1.75,M,4,3006,area,baby kale,3.887,752.0
+"all crops raw, iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"all crops raw, iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"all crops raw, iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"all crops raw, iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"all crops raw, iron 10%",1.75,M,4,3006,light,baby kale,3.887,752.0
+"all crops raw, iron 10%",1.75,M,4,3006,light,wheat,30.008,390.0
+300 g per vegetable,1.75,M,1,3006,area,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,1,3006,area,spinach (high light),2.008,110.0
+300 g per vegetable,1.75,M,1,3006,light,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,1,3006,light,spinach (low light),2.853,110.0
+"300 g per vegetable, iron 10%",1.75,M,1,3006,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,1,3006,area,spinach (high light),2.008,110.0
+"300 g per vegetable, iron 10%",1.75,M,1,3006,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,1,3006,light,spinach (low light),2.853,110.0
+150 g per vegetable,1.75,M,1,3006,area,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,1,3006,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.75,M,1,3006,area,spinach (low light),0.213,8.0
+150 g per vegetable,1.75,M,1,3006,light,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,1,3006,light,spinach (high light),0.15,8.0
+150 g per vegetable,1.75,M,1,3006,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.75,M,1,3006,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,1,3006,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.75,M,1,3006,area,spinach (low light),0.213,8.0
+"150 g per vegetable, iron 10%",1.75,M,1,3006,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,1,3006,light,spinach (high light),0.15,8.0
+"150 g per vegetable, iron 10%",1.75,M,1,3006,light,spinach (low light),3.88,150.0
+300 g per vegetable,1.75,M,2,3006,area,lettuce,0.168,24.0
+300 g per vegetable,1.75,M,2,3006,area,soybean,7.317,53.0
+300 g per vegetable,1.75,M,2,3006,area,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,2,3006,area,spinach (high light),3.468,191.0
+300 g per vegetable,1.75,M,2,3006,area,wheat,27.793,361.0
+300 g per vegetable,1.75,M,2,3006,light,soybean,25.971,188.0
+300 g per vegetable,1.75,M,2,3006,light,peanut (low light),30.681,69.0
+300 g per vegetable,1.75,M,2,3006,light,potato,0.274,24.0
+300 g per vegetable,1.75,M,2,3006,light,sweet potato,1.675,101.0
+300 g per vegetable,1.75,M,2,3006,light,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,2,3006,light,spinach (high light),2.757,152.0
+300 g per vegetable,1.75,M,2,3006,light,spinach (low light),7.759,300.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,area,lettuce,0.168,24.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,area,soybean,7.317,53.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,area,spinach (high light),3.468,191.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,area,wheat,27.793,361.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,peanut (low light),30.681,69.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,potato,0.274,24.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,sweet potato,1.675,101.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,spinach (high light),2.757,152.0
+"300 g per vegetable, iron 10%",1.75,M,2,3006,light,spinach (low light),7.759,300.0
+150 g per vegetable,1.75,M,2,3006,area,lettuce,1.061,150.0
+150 g per vegetable,1.75,M,2,3006,area,dwarf tomato,0.699,78.0
+150 g per vegetable,1.75,M,2,3006,area,soybean,18.137,131.0
+150 g per vegetable,1.75,M,2,3006,area,sweet potato,1.582,95.0
+150 g per vegetable,1.75,M,2,3006,area,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,2,3006,area,pak choi,2.182,150.0
+150 g per vegetable,1.75,M,2,3006,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.75,M,2,3006,area,spinach (low light),1.913,74.0
+150 g per vegetable,1.75,M,2,3006,area,wheat,16.878,219.0
+150 g per vegetable,1.75,M,2,3006,light,lettuce,1.061,150.0
+150 g per vegetable,1.75,M,2,3006,light,dwarf tomato,1.351,150.0
+150 g per vegetable,1.75,M,2,3006,light,soybean,25.971,188.0
+150 g per vegetable,1.75,M,2,3006,light,peanut (low light),41.498,94.0
+150 g per vegetable,1.75,M,2,3006,light,potato,0.578,51.0
+150 g per vegetable,1.75,M,2,3006,light,sweet potato,1.227,74.0
+150 g per vegetable,1.75,M,2,3006,light,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,2,3006,light,pak choi,0.022,2.0
+150 g per vegetable,1.75,M,2,3006,light,spinach (high light),2.73,150.0
+150 g per vegetable,1.75,M,2,3006,light,spinach (low light),3.88,150.0
+150 g per vegetable,1.75,M,2,3006,light,wheat,0.172,2.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,dwarf tomato,0.699,78.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,soybean,18.137,131.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,sweet potato,1.582,95.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,spinach (low light),1.913,74.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,area,wheat,16.878,219.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,peanut (low light),41.498,94.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,potato,0.578,51.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,sweet potato,1.227,74.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,pak choi,0.022,2.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.75,M,2,3006,light,wheat,0.172,2.0
+300 g per vegetable,1.75,M,3,3006,area,lettuce,0.168,24.0
+300 g per vegetable,1.75,M,3,3006,area,soybean,7.317,53.0
+300 g per vegetable,1.75,M,3,3006,area,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,3,3006,area,spinach (high light),3.468,191.0
+300 g per vegetable,1.75,M,3,3006,area,wheat,27.793,361.0
+300 g per vegetable,1.75,M,3,3006,light,soybean,25.971,188.0
+300 g per vegetable,1.75,M,3,3006,light,peanut (low light),30.681,69.0
+300 g per vegetable,1.75,M,3,3006,light,potato,0.274,24.0
+300 g per vegetable,1.75,M,3,3006,light,sweet potato,1.675,101.0
+300 g per vegetable,1.75,M,3,3006,light,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,3,3006,light,spinach (high light),2.757,152.0
+300 g per vegetable,1.75,M,3,3006,light,spinach (low light),7.759,300.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,area,lettuce,0.168,24.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,area,soybean,7.317,53.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,area,spinach (high light),3.468,191.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,area,wheat,27.793,361.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,peanut (low light),30.681,69.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,potato,0.274,24.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,sweet potato,1.675,101.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,spinach (high light),2.757,152.0
+"300 g per vegetable, iron 10%",1.75,M,3,3006,light,spinach (low light),7.759,300.0
+150 g per vegetable,1.75,M,3,3006,area,lettuce,1.061,150.0
+150 g per vegetable,1.75,M,3,3006,area,dwarf tomato,0.699,78.0
+150 g per vegetable,1.75,M,3,3006,area,soybean,18.137,131.0
+150 g per vegetable,1.75,M,3,3006,area,sweet potato,1.582,95.0
+150 g per vegetable,1.75,M,3,3006,area,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,3,3006,area,pak choi,2.182,150.0
+150 g per vegetable,1.75,M,3,3006,area,spinach (high light),2.73,150.0
+150 g per vegetable,1.75,M,3,3006,area,spinach (low light),1.913,74.0
+150 g per vegetable,1.75,M,3,3006,area,wheat,16.878,219.0
+150 g per vegetable,1.75,M,3,3006,light,lettuce,1.061,150.0
+150 g per vegetable,1.75,M,3,3006,light,dwarf tomato,1.351,150.0
+150 g per vegetable,1.75,M,3,3006,light,soybean,25.971,188.0
+150 g per vegetable,1.75,M,3,3006,light,peanut (low light),41.498,94.0
+150 g per vegetable,1.75,M,3,3006,light,potato,0.578,51.0
+150 g per vegetable,1.75,M,3,3006,light,sweet potato,1.227,74.0
+150 g per vegetable,1.75,M,3,3006,light,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,3,3006,light,pak choi,0.022,2.0
+150 g per vegetable,1.75,M,3,3006,light,spinach (high light),2.73,150.0
+150 g per vegetable,1.75,M,3,3006,light,spinach (low light),3.88,150.0
+150 g per vegetable,1.75,M,3,3006,light,wheat,0.172,2.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,dwarf tomato,0.699,78.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,soybean,18.137,131.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,sweet potato,1.582,95.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,pak choi,2.182,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,spinach (low light),1.913,74.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,area,wheat,16.878,219.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,peanut (low light),41.498,94.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,potato,0.578,51.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,sweet potato,1.227,74.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,pak choi,0.022,2.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.75,M,3,3006,light,wheat,0.172,2.0
+300 g per vegetable,1.75,M,4,3006,area,lettuce,2.121,300.0
+300 g per vegetable,1.75,M,4,3006,area,dwarf tomato,1.365,152.0
+300 g per vegetable,1.75,M,4,3006,area,soybean,25.971,188.0
+300 g per vegetable,1.75,M,4,3006,area,peanut (high light),23.262,67.0
+300 g per vegetable,1.75,M,4,3006,area,sweet potato,2.077,125.0
+300 g per vegetable,1.75,M,4,3006,area,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,4,3006,area,wheat,35.347,460.0
+300 g per vegetable,1.75,M,4,3006,light,dwarf tomato,1.365,152.0
+300 g per vegetable,1.75,M,4,3006,light,soybean,25.971,188.0
+300 g per vegetable,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+300 g per vegetable,1.75,M,4,3006,light,potato,1.412,125.0
+300 g per vegetable,1.75,M,4,3006,light,baby kale,1.552,300.0
+300 g per vegetable,1.75,M,4,3006,light,spinach (low light),7.759,300.0
+300 g per vegetable,1.75,M,4,3006,light,wheat,31.46,409.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,lettuce,2.121,300.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,dwarf tomato,1.365,152.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,peanut (high light),23.262,67.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,dwarf tomato,1.365,152.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,baby kale,1.552,300.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,spinach (low light),7.759,300.0
+"300 g per vegetable, iron 10%",1.75,M,4,3006,light,wheat,31.46,409.0
+150 g per vegetable,1.75,M,4,3006,area,lettuce,1.061,150.0
+150 g per vegetable,1.75,M,4,3006,area,dwarf tomato,1.351,150.0
+150 g per vegetable,1.75,M,4,3006,area,soybean,25.971,188.0
+150 g per vegetable,1.75,M,4,3006,area,peanut (high light),27.868,80.0
+150 g per vegetable,1.75,M,4,3006,area,sweet potato,2.077,125.0
+150 g per vegetable,1.75,M,4,3006,area,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,4,3006,area,wheat,35.347,460.0
+150 g per vegetable,1.75,M,4,3006,light,lettuce,1.061,150.0
+150 g per vegetable,1.75,M,4,3006,light,dwarf tomato,1.351,150.0
+150 g per vegetable,1.75,M,4,3006,light,soybean,25.971,188.0
+150 g per vegetable,1.75,M,4,3006,light,peanut (low light),41.498,94.0
+150 g per vegetable,1.75,M,4,3006,light,potato,1.412,125.0
+150 g per vegetable,1.75,M,4,3006,light,baby kale,0.776,150.0
+150 g per vegetable,1.75,M,4,3006,light,spinach (high light),2.73,150.0
+150 g per vegetable,1.75,M,4,3006,light,spinach (low light),3.88,150.0
+150 g per vegetable,1.75,M,4,3006,light,wheat,32.172,418.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,peanut (high light),27.868,80.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,lettuce,1.061,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,dwarf tomato,1.351,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,baby kale,0.776,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,spinach (high light),2.73,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,spinach (low light),3.88,150.0
+"150 g per vegetable, iron 10%",1.75,M,4,3006,light,wheat,32.172,418.0
