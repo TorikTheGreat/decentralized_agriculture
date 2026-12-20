@@ -72,6 +72,8 @@ RNI = {"vitA": (500, 600), "vitE": (7.5, 10.0), "vitK": (55, 65), "vitC": (45, 4
 IRON = {5: (58.8, 27.4), 10: (29.4, 13.7)}
 ZINC = {"low": (9.8, 14.0), "moderate": (4.9, 7.0)}
 PROTEIN = (0.83 * 58.5, 0.83 * 68.1)          # g/d, EFSA PRI x reference weights
+# FAO/WHO zinc, magnesium, vitamin K are set for 55 / 65 kg; SN8 sensitivity scales them to 58.5 / 68.1 kg
+WSCALE = (58.5 / 55.0, 68.1 / 65.0)
 PATTERN = dict(His=16, Ile=30, Leu=61, Lys=48, SAA=23, AAA=41, Thr=25, Trp=6.6, Val=40)  # mg/g protein
 TIER1 = ["vitC", "vitA", "vitK", "folate"]
 MICRO = ["vitA", "vitE", "vitK", "vitC", "thiamin", "riboflavin", "niacin", "vitB6", "pantothenate",
@@ -110,7 +112,9 @@ def settings(scen):
                 soy=501 if "soybean boiled 15/20" in scen else 541,
                 cu=(1.3, 1.6) if "copper EFSA" in scen else None,
                 limits=("none" if scen == "no intake limits" else "fixed" if "limits fixed" in scen else "scaled"),
-                cap=300 if scen.startswith("300 g per vegetable") else 150 if scen.startswith("150 g per vegetable") else None)
+                cap=300 if scen.startswith("300 g per vegetable") else 150 if scen.startswith("150 g per vegetable") else None,
+                fem_eq=scen.startswith("woman's iron-rich food limits as man's"),
+                ws=scen.startswith("zinc, magnesium, vitamin K scaled to body weight"))
 
 
 def supply(c, g, st, rt):
@@ -157,11 +161,13 @@ def requirements(sex, tier, st, kcal):
             req[n] = st["cu"][s]
         else:
             req[n] = RNI[n][s]
+        if st["ws"] and n in ("zinc", "magnesium", "vitK"):
+            req[n] *= WSCALE[s]
     if tier >= 2:
         req["LA"] = 0.025 * kcal / 9.0     # fao2010fats p.58, g/d at 9 kcal/g
         req["ALA"] = 0.005 * kcal / 9.0
     if tier == 4:
-        req["fat"] = 0.15 * kcal / 9.0     # fao2010fats p.55
+        req["fat"] = (0.20 if sex == "F" else 0.15) * kcal / 9.0     # fao2010fats p.14 (20 %E women of reproductive age), p.55
     return req
 
 
@@ -201,14 +207,19 @@ def main():
             f = kcal / 2400 if st["limits"] == "scaled" else 1.0
             for grp, cap in CAP_G.items():
                 tot = sum(v for k, v in g.items() if GROUP[k] == grp)
-                if tot > cap * f * 1.0005:
+                fg = kcal_req("M", pal) / 2400 if (st["fem_eq"] and sex == "F" and grp in ("veg", "leg", "nut")) else f
+                if tot > cap * fg * 1.0005:
                     print("LIMIT FAIL", key, grp, round(tot)); fails += 1
             gk = sum(v * c[k]["kcal"] / 100 for k, v in g.items() if GROUP[k] == "grain")
             if gk > 0.5 * kcal * 1.0005:
                 print("GRAIN FAIL", key, round(gk)); fails += 1
             if st["cap"]:
+                spp = {}
                 for k, v in g.items():
-                    if GROUP[k] == "veg" and v > st["cap"] * 1.0005:
+                    if GROUP[k] == "veg":
+                        spp[k.split(" (")[0]] = spp.get(k.split(" (")[0], 0.0) + v
+                for k, v in spp.items():
+                    if v > st["cap"] * 1.0005:
                         print("CAP FAIL", key, k, round(v)); fails += 1
         sup = supply(c, g, st, rt)
         for n, need in requirements(sex, tier, st, kcal).items():
@@ -222,6 +233,9 @@ def main():
                 print("KCAL FAIL", key, round(sup["kcal"])); fails += 1
         mol = sum(a * Y[k][3] for k, a in m.items())
         r = res[key]
+        for n, col in [("manganese", "manganese_mg_d"), ("phosphorus", "phosphorus_mg_d")]:
+            if abs(sup[n] - float(r[col])) > 0.02 + 0.002 * sup[n]:
+                print("SUPPLY COLUMN FAIL", key, n, round(sup[n], 2), r[col]); fails += 1
         for col, ed in [("MWh @1.14", 1.14), ("MWh @2.96", 2.96)]:
             mwh = mol * 365 / (3.6 * ed) / 1000
             if abs(mwh - float(r[col])) > 0.01 + 0.001 * mwh:

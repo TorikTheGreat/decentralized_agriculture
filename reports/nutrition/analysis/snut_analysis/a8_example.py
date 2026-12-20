@@ -51,8 +51,14 @@ EXTRA_REQ = {"potassium": (3510, 3510), "phosphorus": (550, 550), "copper": (1.1
              "manganese": (3.0, 3.0), "fibre": (25.0, 25.0)}
 COPPER_EFSA = (1.3, 1.6)
 EFA_PCT = {"LA": 0.025, "ALA": 0.005}
-FAT_MIN_PCT = 0.15
+FAT_MIN_PCT = {"F": 0.20, "M": 0.15}  # fao2010fats p.14: 20 %E women of reproductive age, 15 %E most individuals
 KCAL_PER_G_FAT = 9.0
+# FAO/WHO set zinc, magnesium and vitamin K per kg of body weight for 55 kg (women) and 65 kg (men)
+# (faowho2004vitmin Table 12.4 p.240 zinc; Table 11.2 magnesium; vitamin K 1 ug/kg); the reference
+# weights used for energy and protein are 58.5 / 68.1 kg (efsa2017drv). Sensitivity (SN8): scale the
+# three values to the reference weights.
+FAO_WEIGHT = {"F": 55.0, "M": 65.0}
+WEIGHT_SCALED = ("zinc", "magnesium", "vitK")
 
 # Cooking (decided 2026-12-19): staples counted cooked with USDA true-retention factors
 # (usda2007retention, Release 6; factor = nutrient in cooked food / nutrient in raw food, weight
@@ -60,7 +66,7 @@ KCAL_PER_G_FAT = 9.0
 # No USDA factor exists for vitamin E, vitamin K, pantothenic acid, manganese, protein, amino
 # acids, fibre, fat or energy: these are assumed fully retained (OUR ASSUMPTION; optimistic for
 # vitamin E and pantothenic acid, which set the Tier 2 area).
-RETN_CODE = {"soybean": 541,               # LEGUMES, CKD 2/2.5HRS, BOILED, DRAINED (most conservative class)
+RETN_CODE = {"soybean": 541,               # LEGUMES, CKD 2/2.5HRS, BOILED, DRAINED (longest plain-boiled, drained class)
              "peanut (low light)": 2203,   # NUTS, ROASTED
              "peanut (high light)": 2203,
              "wheat": 301,                 # FLOUR/MEAL, BAKED (no whole-grain kernel entry)
@@ -259,7 +265,7 @@ _RT = None
 
 
 def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", unlisted=None, calcium=None,
-             folate_factor=1.0, cooking="base", copper=None):
+             folate_factor=1.0, cooking="base", copper=None, weight_scale=False):
     """Return (names, supply matrix per m2 per year, requirement per year).
     protein_form "FAO2013": total protein >= R and digestible AA_j >= pattern_j R (DIAAS rule);
     "WHO2007": digestible protein >= R and digestible AA_j >= pattern_j R (PD-CAAS rule:
@@ -286,6 +292,9 @@ def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", u
         req[n] = v[k]
     if copper:
         req["copper"] = copper[k]
+    if weight_scale:
+        for n in WEIGHT_SCALED:
+            req[n] = req[n] * I.BODY_WEIGHT[sex] / FAO_WEIGHT[sex]
     if calcium:
         req["calcium"] = calcium  # efsa2015calcium Table 8 p.40: PRI 950 mg/d, adults >= 25 y
     names, b, rows = [], [], []
@@ -305,7 +314,7 @@ def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", u
         for n, pct in EFA_PCT.items():
             add(n, [c["kg_m2_yr"] * c["p"][n] for c in crops], pct * kcal / KCAL_PER_G_FAT * 365.0)
     if tier == 4:  # total fat >= 15 %E (L-AMDR)
-        add("fat", [c["kg_m2_yr"] * c["p"]["fat"] for c in crops], FAT_MIN_PCT * kcal / KCAL_PER_G_FAT * 365.0)
+        add("fat", [c["kg_m2_yr"] * c["p"]["fat"] for c in crops], FAT_MIN_PCT[sex] * kcal / KCAL_PER_G_FAT * 365.0)
     if tier >= 2:
         R = req["protein"]  # g per day
         f = (lambda c: 1.0) if protein_form == "FAO2013" else (lambda c: d(c["crop"]))
@@ -330,11 +339,17 @@ def limit_rows(crops, limits, kcal_ref):
     for grp, lim in limits.items():
         if grp == "_scale":
             continue
-        if grp == "per_vegetable":  # cap on any ONE vegetable, fresh g per day (assumption, 2026-12-19)
+        if grp == "per_vegetable":  # cap on any ONE vegetable species, fresh g per day (assumption, 2026-12-19);
+            # entries of the same species at different light levels share one cap (SN7 fix)
+            species = {}
             for j, c in enumerate(crops):
                 if GROUP[c["crop"]] == "vegetables":
-                    row = np.zeros(len(crops)); row[j] = c["kg_m2_yr"] * 1000.0
-                    A.append(row); ub.append(lim * 365.0)
+                    species.setdefault(c["crop"].split(" (")[0], []).append(j)
+            for idx in species.values():
+                row = np.zeros(len(crops))
+                for j in idx:
+                    row[j] = crops[j]["kg_m2_yr"] * 1000.0
+                A.append(row); ub.append(lim * 365.0)
             continue
         idx = [j for j, c in enumerate(crops) if GROUP[c["crop"]] == grp]
         if not idx:
@@ -407,7 +422,7 @@ def main():
               f"  water {c['water']:.0f}%  AA missing: {c['aa_missing'] or '-'}")
 
     base = dict(cook="base", cu=None, iron="iron_5", zinc="zinc_low", limits=BASE_LIMITS, pform="FAO2013", unl=None, ca=None,
-                fol=1.0, va=vitA)
+                fol=1.0, va=vitA, ws=False)
     scen = []
     for pal in I.PAL:
      for sex in ["F", "M"]:
@@ -420,7 +435,9 @@ def main():
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="unlisted digestibility 85%", sex=sex, tier=tier, unl=0.85),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="protein WHO 2007 form", sex=sex, tier=tier, pform="WHO2007"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="calcium 950 mg (EFSA)", sex=sex, tier=tier, ca=950),
-                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="calcium 950 mg, iron 10%", sex=sex, tier=tier, ca=950, iron="iron_10")]
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="calcium 950 mg, iron 10%", sex=sex, tier=tier, ca=950, iron="iron_10"),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="unlisted digestibility 85%, iron 10%", sex=sex, tier=tier, unl=0.85, iron="iron_10"),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="protein WHO 2007 form, iron 10%", sex=sex, tier=tier, pform="WHO2007", iron="iron_10")]
          for tier in [1, 2, 3, 4]:
              scen += [dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="folate 50% lost from vegetables", sex=sex, tier=tier, fol=0.5),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="vitamin A 1:6/1:12", sex=sex, tier=tier, va=I.VITA_FACTORS["RE 1:6/1:12 (Annex)"]),
@@ -430,8 +447,15 @@ def main():
          for tier in [1, 2, 3, 4]:
              scen += [dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="all crops raw", sex=sex, tier=tier, cook="raw"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="soybean boiled 15/20 min", sex=sex, tier=tier, cook="soy short boil"),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="soybean boiled 15/20 min, iron 10%", sex=sex, tier=tier, cook="soy short boil", iron="iron_10"),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc moderate, iron 10%", sex=sex, tier=tier, zinc="zinc_moderate", iron="iron_10"),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="woman's iron-rich food limits as man's", sex=sex, tier=tier, fem_eq=(sex == "F")),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="woman's iron-rich food limits as man's, iron 10%", sex=sex, tier=tier, fem_eq=(sex == "F"), iron="iron_10"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="EAT-Lancet limits fixed", sex=sex, tier=tier, limits="EAT-Lancet fixed (not scaled)"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="copper EFSA AI", sex=sex, tier=tier, cu=COPPER_EFSA),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="copper EFSA AI, iron 10%", sex=sex, tier=tier, cu=COPPER_EFSA, iron="iron_10"),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc, magnesium, vitamin K scaled to body weight", sex=sex, tier=tier, ws=True),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc, magnesium, vitamin K scaled to body weight, iron 10%", sex=sex, tier=tier, ws=True, iron="iron_10"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="all crops raw, iron 10%", sex=sex, tier=tier, cook="raw", iron="iron_10"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="EAT-Lancet limits fixed, iron 10%", sex=sex, tier=tier, limits="EAT-Lancet fixed (not scaled)", iron="iron_10")]
          for tier in [1, 2, 3, 4]:
@@ -444,9 +468,15 @@ def main():
     out, mix = [], []
     for s in scen:
         names, S, b = rows_for(crops, s["sex"], s["tier"], s["kcal"], s["iron"], s["zinc"], s["va"],
-                               s["pform"], s["unl"], s["ca"], s["fol"], s["cook"], s["cu"])
+                               s["pform"], s["unl"], s["ca"], s["fol"], s["cook"], s["cu"], s["ws"])
         for obj in ["area", "light"]:
-            r = minimise(crops, names, S, b, obj, LIMITS[s["limits"]], s["kcal"])
+            lim = LIMITS[s["limits"]]
+            if s.get("fem_eq"):  # woman's iron-rich food limits equal to the man's (rockstrom2025eatlancetapp p.29)
+                f_m = I.kcal_for("M", s["pal"]) / EAT_REF_KCAL
+                lim = {k: (v * f_m if k in ("vegetables", "legumes", "nuts and peanuts") else
+                           (v * s["kcal"] / EAT_REF_KCAL if not isinstance(v, tuple) and k != "_scale" else v))
+                       for k, v in lim.items() if k != "_scale"}
+            r = minimise(crops, names, S, b, obj, lim, s["kcal"])
             row = dict(scenario=s["name"], pal=s["pal"], sex=s["sex"], tier=s["tier"], kcal=s["kcal"], objective=obj)
             if r is None:
                 out.append({**row, "m2": "infeasible"})
@@ -454,7 +484,13 @@ def main():
                 continue
             kwh = {f"MWh @{v}": round(lamp_kwh(r["mol_d"], v) / 1000, 2) for v in ETA_DELTA.values()}
             photos = sorted({crops[j]["photo"] for j in range(len(crops)) if r["x"][j] > 1e-6})
+            codes = {} if s["cook"] == "raw" else dict(RETN_CODE)
+            if s["cook"] == "soy short boil":
+                codes["soybean"] = SOY_SHORT_BOIL
+            sup = {n: round(sum(r["x"][j] * c["kg_m2_yr"] * c["p"][n] * retention(_RT, codes.get(c["crop"]), n)
+                                for j, c in enumerate(crops)) / 365.0, 2) for n in ("manganese", "phosphorus")}
             out.append({**row, "m2": round(r["area"], 2), "mol_per_d": round(r["mol_d"], 1),
+                        "manganese_mg_d": sup["manganese"], "phosphorus_mg_d": sup["phosphorus"],
                         "photoperiods_h": "/".join(map(str, photos)), "binding": ";".join(r["binding"]), **kwh})
             for j, c in enumerate(crops):
                 if r["x"][j] > 1e-6:
