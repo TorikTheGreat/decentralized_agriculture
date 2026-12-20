@@ -461,6 +461,10 @@ def main():
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="all crops raw, iron 10%", sex=sex, tier=tier, cook="raw", iron="iron_10"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="EAT-Lancet limits fixed, iron 10%", sex=sex, tier=tier, limits="EAT-Lancet fixed (not scaled)", iron="iron_10")]
          for tier in [1, 2, 3, 4]:
+             for ky, kn in ((54.0, "best"), (45.0, "mean")):
+                 scen.append(dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name=f"kale {ky:.0f} kg/yr (companion trial, {kn})", sex=sex, tier=tier, kale=ky))
+                 scen.append(dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name=f"kale {ky:.0f} kg/yr (companion trial, {kn}), iron 10%", sex=sex, tier=tier, kale=ky, iron="iron_10"))
+         for tier in [1, 2, 3, 4]:
              for cap in (300, 150):
                  scen.append(dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name=f"{cap} g per vegetable", sex=sex, tier=tier,
                                   limits=f"EAT-Lancet + {cap} g per vegetable"))
@@ -469,7 +473,11 @@ def main():
 
     out, mix = [], []
     for s in scen:
-        names, S, b = rows_for(crops, s["sex"], s["tier"], s["kcal"], s["iron"], s["zinc"], s["va"],
+        # kale-yield alternative (SN6-N20, decided 2026-12-20): companion trial zauli2024kale p.6, Fig.4A
+        # (54 kg/m2/yr best spectrum, 45 mean of the other three; 215 umol x 16 h = 12.384 mol/d)
+        cr = crops if not s.get("kale") else [dict(c, kg_m2_yr=s["kale"], dli=12.384) if c["crop"] == "baby kale" else c
+                                             for c in crops]
+        names, S, b = rows_for(cr, s["sex"], s["tier"], s["kcal"], s["iron"], s["zinc"], s["va"],
                                s["pform"], s["unl"], s["ca"], s["fol"], s["cook"], s["cu"], s["ws"], s["drop"])
         for obj in ["area", "light"]:
             lim = LIMITS[s["limits"]]
@@ -478,30 +486,30 @@ def main():
                 lim = {k: (v * f_m if k in ("vegetables", "legumes", "nuts and peanuts") else
                            (v * s["kcal"] / EAT_REF_KCAL if not isinstance(v, tuple) and k != "_scale" else v))
                        for k, v in lim.items() if k != "_scale"}
-            r = minimise(crops, names, S, b, obj, lim, s["kcal"])
+            r = minimise(cr, names, S, b, obj, lim, s["kcal"])
             row = dict(scenario=s["name"], pal=s["pal"], sex=s["sex"], tier=s["tier"], kcal=s["kcal"], objective=obj)
             if r is None:
                 out.append({**row, "m2": "infeasible"})
                 print(f"{s['name']:<27}{s['sex']} T{s['tier']} {s['kcal']} min-{obj:<5} INFEASIBLE")
                 continue
             kwh = {f"MWh @{v}": round(lamp_kwh(r["mol_d"], v) / 1000, 2) for v in ETA_DELTA.values()}
-            photos = sorted({crops[j]["photo"] for j in range(len(crops)) if r["x"][j] > 1e-6})
+            photos = sorted({cr[j]["photo"] for j in range(len(cr)) if r["x"][j] > 1e-6})
             codes = {} if s["cook"] == "raw" else dict(RETN_CODE)
             if s["cook"] == "soy short boil":
                 codes["soybean"] = SOY_SHORT_BOIL
             sup = {n: round(sum(r["x"][j] * c["kg_m2_yr"] * c["p"][n] * retention(_RT, codes.get(c["crop"]), n)
-                                for j, c in enumerate(crops)) / 365.0, 2) for n in ("manganese", "phosphorus", "iron")}
+                                for j, c in enumerate(cr)) / 365.0, 2) for n in ("manganese", "phosphorus", "iron")}
             out.append({**row, "m2": round(r["area"], 2), "mol_per_d": round(r["mol_d"], 1),
                         "manganese_mg_d": sup["manganese"], "phosphorus_mg_d": sup["phosphorus"], "iron_mg_d": sup["iron"],
                         "photoperiods_h": "/".join(map(str, photos)), "binding": ";".join(r["binding"]), **kwh})
-            for j, c in enumerate(crops):
+            for j, c in enumerate(cr):
                 if r["x"][j] > 1e-6:
                     mix.append({**row, "crop": c["crop"], "m2": round(r["x"][j], 3),
                                 "g_fresh_per_day": round(r["x"][j] * c["kg_m2_yr"] * 1000 / 365, 0)})
             print(f"{s['name']:<27}{s['sex']} T{s['tier']} {s['kcal']} min-{obj:<5} {r['area']:7.2f} m2 "
                   f"{r['mol_d']:7.1f} mol/d  photo {photos} [{', '.join(r['binding'])}] "
-                  + ", ".join(f"{crops[j]['crop']} {r['x'][j]:.2f} ({r['x'][j] * crops[j]['kg_m2_yr'] * 1000 / 365:.0f} g/d)"
-                              for j in range(len(crops)) if r['x'][j] > 1e-6))
+                  + ", ".join(f"{cr[j]['crop']} {r['x'][j]:.2f} ({r['x'][j] * cr[j]['kg_m2_yr'] * 1000 / 365:.0f} g/d)"
+                              for j in range(len(cr)) if r['x'][j] > 1e-6))
 
     cover = []
     for pal in I.PAL:

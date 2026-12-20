@@ -115,6 +115,7 @@ def settings(scen):
                 cap=300 if scen.startswith("300 g per vegetable") else 150 if scen.startswith("150 g per vegetable") else None,
                 fem_eq=scen.startswith("woman's iron-rich food limits as man's"),
                 noiron=scen.startswith("iron not targeted"),
+                kale=54.0 if scen.startswith("kale 54") else 45.0 if scen.startswith("kale 45") else None,  # zauli2024kale p.6
                 ws=not scen.startswith("zinc, magnesium, vitamin K unscaled"))
 
 
@@ -205,7 +206,11 @@ def main():
         if kcal != kcal_req(sex, pal):
             print("ENERGY REQ FAIL", key, kcal_req(sex, pal)); fails += 1
         st = settings(scen)
-        g = {k: a * gpd[k] for k, a in m.items()}
+        gk = dict(gpd)
+        dli = {k: Y[k][3] for k in Y}
+        if st["kale"]:
+            gk["baby kale"] = st["kale"] * 1000 / 365; dli["baby kale"] = 215 * 16 * 3600 / 1e6
+        g = {k: a * gk[k] for k, a in m.items()}
         if st["limits"] != "none":
             f = kcal / 2400 if st["limits"] == "scaled" else 1.0
             for grp, cap in CAP_G.items():
@@ -234,7 +239,7 @@ def main():
             share = 0.5 if tier == 3 else 1.0
             if sup["kcal"] < share * kcal * 0.999:
                 print("KCAL FAIL", key, round(sup["kcal"])); fails += 1
-        mol = sum(a * Y[k][3] for k, a in m.items())
+        mol = sum(a * dli[k] for k, a in m.items())
         r = res[key]
         for n, col in [("manganese", "manganese_mg_d"), ("phosphorus", "phosphorus_mg_d"), ("iron", "iron_mg_d")]:
             if abs(sup[n] - float(r[col])) > 0.02 + 0.002 * sup[n]:

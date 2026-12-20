@@ -205,6 +205,38 @@ copper EFSA AI,1.55,F,4,2098,light,infeasible,,,,,,,,,
 "all crops raw, iron 10%",1.55,F,4,2098,light,71.73,2318.7,20.38,2292.28,41.38,12/13/16/20,kcal,206.22,130.6,79.42
 "EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,area,55.31,2387.2,22.62,2187.9,38.75,12/13/14/16/20,kcal,212.32,134.47,81.77
 "EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,74.96,2176.6,19.63,2085.82,38.46,12/13/16/20,kcal,193.58,122.6,74.55
+"kale 54 kg/yr (companion trial, best)",1.55,F,1,2098,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best)",1.55,F,1,2098,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,1,2098,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,1,2098,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean)",1.55,F,1,2098,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean)",1.55,F,1,2098,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,1,2098,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,1,2098,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best)",1.55,F,2,2098,area,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best)",1.55,F,2,2098,light,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,area,35.72,1381.5,14.91,1495.56,29.4,12/13/14/16/20,vitE;pantothenate;iron,122.86,77.81,47.32
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,light,56.5,1167.0,11.19,1373.38,29.4,12/13/14/16/20,pantothenate;iron,103.79,65.73,39.97
+"kale 45 kg/yr (companion trial, mean)",1.55,F,2,2098,area,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean)",1.55,F,2,2098,light,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,area,36.33,1388.9,14.91,1495.56,29.4,12/13/14/16/20,vitE;pantothenate;iron,123.53,78.24,47.58
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,light,57.11,1174.6,11.19,1373.38,29.4,12/13/14/16/20,pantothenate;iron,104.47,66.16,40.23
+"kale 54 kg/yr (companion trial, best)",1.55,F,3,2098,area,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best)",1.55,F,3,2098,light,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,area,35.72,1381.5,14.91,1495.56,29.4,12/13/14/16/20,vitE;pantothenate;iron,122.86,77.81,47.32
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,light,56.5,1167.0,11.19,1373.38,29.4,12/13/14/16/20,pantothenate;iron,103.79,65.73,39.97
+"kale 45 kg/yr (companion trial, mean)",1.55,F,3,2098,area,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean)",1.55,F,3,2098,light,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,area,36.33,1388.9,14.91,1495.56,29.4,12/13/14/16/20,vitE;pantothenate;iron,123.53,78.24,47.58
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,light,57.11,1174.6,11.19,1373.38,29.4,12/13/14/16/20,pantothenate;iron,104.47,66.16,40.23
+"kale 54 kg/yr (companion trial, best)",1.55,F,4,2098,area,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best)",1.55,F,4,2098,light,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,area,60.36,2548.6,21.84,2098.87,36.23,12/13/14/16/20,kcal,226.67,143.56,87.3
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,light,72.56,2328.2,20.38,2055.86,36.2,12/13/16/20,kcal,207.06,131.14,79.75
+"kale 45 kg/yr (companion trial, mean)",1.55,F,4,2098,area,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean)",1.55,F,4,2098,light,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,area,61.07,2557.4,21.84,2098.87,36.23,12/13/14/16/20,kcal,227.45,144.05,87.6
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,light,73.27,2337.0,20.38,2055.86,36.2,12/13/16/20,kcal,207.84,131.64,80.05
 300 g per vegetable,1.55,F,1,2098,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64
 300 g per vegetable,1.55,F,1,2098,light,4.4,42.5,3.75,219.05,7.79,12/16,folate,3.78,2.39,1.46
 "300 g per vegetable, iron 10%",1.55,F,1,2098,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64
@@ -443,6 +475,38 @@ copper EFSA AI,1.55,M,4,2662,light,91.02,2942.0,25.86,2608.54,45.93,12/13/16/20,
 "all crops raw, iron 10%",1.55,M,4,2662,light,91.02,2942.0,25.86,2908.51,52.5,12/13/16/20,kcal,261.65,165.71,100.77
 "EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,area,79.2,3353.5,27.02,2585.87,43.78,12/13/14/16/20,kcal,298.25,188.89,114.87
 "EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,88.22,3065.3,26.51,2582.55,43.96,12/13/16/20,kcal,272.62,172.66,104.99
+"kale 54 kg/yr (companion trial, best)",1.55,M,1,2662,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best)",1.55,M,1,2662,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,1,2662,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,1,2662,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean)",1.55,M,1,2662,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean)",1.55,M,1,2662,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,1,2662,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,1,2662,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,area,40.82,2225.3,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,197.92,125.35,76.22
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,light,46.4,1523.5,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,135.49,85.81,52.18
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,area,40.82,2225.3,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,197.92,125.35,76.22
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,light,46.4,1523.5,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,135.49,85.81,52.18
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,area,41.59,2234.9,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,198.77,125.89,76.55
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,light,46.98,1530.6,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,136.13,86.21,52.43
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,area,41.59,2234.9,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,198.77,125.89,76.55
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,light,46.98,1530.6,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,136.13,86.21,52.43
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,area,40.82,2225.3,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,197.92,125.35,76.22
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,light,46.4,1523.5,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,135.49,85.81,52.18
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,area,40.82,2225.3,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,197.92,125.35,76.22
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,light,46.4,1523.5,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,135.49,85.81,52.18
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,area,41.59,2234.9,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,198.77,125.89,76.55
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,light,46.98,1530.6,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,136.13,86.21,52.43
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,area,41.59,2234.9,22.8,1695.16,28.34,12/13/16/20,vitE;zinc;LA,198.77,125.89,76.55
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,light,46.98,1530.6,17.2,1838.37,39.18,12/13/16/20,pantothenate;zinc,136.13,86.21,52.43
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,area,76.59,3233.8,27.71,2663.11,45.97,12/13/14/16/20,kcal,287.61,182.15,110.77
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,light,92.07,2954.1,25.86,2608.54,45.93,12/13/16/20,kcal,262.73,166.39,101.19
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,area,76.59,3233.8,27.71,2663.11,45.97,12/13/14/16/20,kcal,287.61,182.15,110.77
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,light,92.07,2954.1,25.86,2608.54,45.93,12/13/16/20,kcal,262.73,166.39,101.19
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,area,77.49,3244.9,27.71,2663.11,45.97,12/13/14/16/20,kcal,288.6,182.78,111.15
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,light,92.97,2965.2,25.86,2608.54,45.93,12/13/16/20,kcal,263.72,167.02,101.57
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,area,77.49,3244.9,27.71,2663.11,45.97,12/13/14/16/20,kcal,288.6,182.78,111.15
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,light,92.97,2965.2,25.86,2608.54,45.93,12/13/16/20,kcal,263.72,167.02,101.57
 300 g per vegetable,1.55,M,1,2662,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64
 300 g per vegetable,1.55,M,1,2662,light,4.4,42.5,3.75,219.05,7.79,12/16,folate,3.78,2.39,1.46
 "300 g per vegetable, iron 10%",1.55,M,1,2662,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64
@@ -681,6 +745,38 @@ copper EFSA AI,1.75,F,4,2369,light,infeasible,,,,,,,,,
 "all crops raw, iron 10%",1.75,F,4,2369,light,81.0,2618.2,23.01,2588.38,46.72,12/13/16/20,kcal,232.85,147.47,89.68
 "EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,area,66.79,2851.5,24.74,2379.13,41.17,12/13/14/16/20,kcal,253.61,160.62,97.67
 "EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,81.33,2603.6,22.94,2324.49,41.1,12/13/16/20,kcal,231.56,146.65,89.18
+"kale 54 kg/yr (companion trial, best)",1.75,F,1,2369,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best)",1.75,F,1,2369,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,1,2369,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,1,2369,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean)",1.75,F,1,2369,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean)",1.75,F,1,2369,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,1,2369,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,1,2369,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best)",1.75,F,2,2369,area,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best)",1.75,F,2,2369,light,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,area,33.49,1197.8,14.04,1433.88,29.4,12/13/14/16/20,vitE;pantothenate;iron,106.53,67.47,41.03
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,light,48.72,921.0,10.41,1359.25,29.86,12/13/14/16,pantothenate;zinc,81.91,51.88,31.55
+"kale 45 kg/yr (companion trial, mean)",1.75,F,2,2369,area,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean)",1.75,F,2,2369,light,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,area,34.19,1206.5,14.04,1433.88,29.4,12/13/14/16/20,vitE;pantothenate;iron,107.3,67.96,41.33
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,light,49.52,930.9,10.41,1359.25,29.86,12/13/14/16,pantothenate;zinc,82.79,52.43,31.89
+"kale 54 kg/yr (companion trial, best)",1.75,F,3,2369,area,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best)",1.75,F,3,2369,light,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,area,33.49,1197.8,14.04,1433.88,29.4,12/13/14/16/20,vitE;pantothenate;iron,106.53,67.47,41.03
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,light,48.72,921.0,10.41,1359.25,29.86,12/13/14/16,pantothenate;zinc,81.91,51.88,31.55
+"kale 45 kg/yr (companion trial, mean)",1.75,F,3,2369,area,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean)",1.75,F,3,2369,light,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,area,34.19,1206.5,14.04,1433.88,29.4,12/13/14/16/20,vitE;pantothenate;iron,107.3,67.96,41.33
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,light,49.52,930.9,10.41,1359.25,29.86,12/13/14/16,pantothenate;zinc,82.79,52.43,31.89
+"kale 54 kg/yr (companion trial, best)",1.75,F,4,2369,area,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best)",1.75,F,4,2369,light,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,area,68.16,2877.9,24.66,2369.99,40.91,12/13/14/16/20,kcal,255.95,162.1,98.58
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,light,81.94,2628.9,23.01,2321.42,40.87,12/13/16/20,kcal,233.81,148.08,90.05
+"kale 45 kg/yr (companion trial, mean)",1.75,F,4,2369,area,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean)",1.75,F,4,2369,light,infeasible,,,,,,,,,
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,area,68.96,2887.8,24.66,2369.99,40.91,12/13/14/16/20,kcal,256.83,162.66,98.91
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,light,82.74,2638.8,23.01,2321.42,40.87,12/13/16/20,kcal,234.69,148.64,90.39
 300 g per vegetable,1.75,F,1,2369,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64
 300 g per vegetable,1.75,F,1,2369,light,4.4,42.5,3.75,219.05,7.79,12/16,folate,3.78,2.39,1.46
 "300 g per vegetable, iron 10%",1.75,F,1,2369,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64
@@ -919,6 +1015,38 @@ copper EFSA AI,1.75,M,4,3006,light,102.78,3322.2,29.2,2945.63,51.86,12/13/16/20,
 "all crops raw, iron 10%",1.75,M,4,3006,light,102.78,3322.2,29.2,3284.37,59.28,12/13/16/20,kcal,295.47,187.13,113.79
 "EAT-Lancet limits fixed, iron 10%",1.75,M,4,3006,area,infeasible,,,,,,,,,
 "EAT-Lancet limits fixed, iron 10%",1.75,M,4,3006,light,infeasible,,,,,,,,,
+"kale 54 kg/yr (companion trial, best)",1.75,M,1,3006,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best)",1.75,M,1,3006,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,1,3006,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,1,3006,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean)",1.75,M,1,3006,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean)",1.75,M,1,3006,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,1,3006,area,3.75,52.5,1.85,101.03,5.59,12,folate,4.67,2.96,1.8
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,1,3006,light,5.33,42.7,1.85,101.03,5.59,12,folate,3.79,2.4,1.46
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,area,40.35,2131.4,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,189.57,120.06,73.01
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,light,46.74,1353.3,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,120.36,76.23,46.36
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,area,40.35,2131.4,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,189.57,120.06,73.01
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,light,46.74,1353.3,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,120.36,76.23,46.36
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,area,41.28,2142.9,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,190.59,120.7,73.4
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,light,47.41,1361.5,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,121.09,76.69,46.64
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,area,41.28,2142.9,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,190.59,120.7,73.4
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,light,47.41,1361.5,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,121.09,76.69,46.64
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,area,40.35,2131.4,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,189.57,120.06,73.01
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,light,46.74,1353.3,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,120.36,76.23,46.36
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,area,40.35,2131.4,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,189.57,120.06,73.01
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,light,46.74,1353.3,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,120.36,76.23,46.36
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,area,41.28,2142.9,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,190.59,120.7,73.4
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,light,47.41,1361.5,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,121.09,76.69,46.64
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,area,41.28,2142.9,22.87,1720.8,29.56,12/13/16/20,vitE;zinc;LA,190.59,120.7,73.4
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,light,47.41,1361.5,16.6,1872.1,41.86,12/13/16/20,pantothenate;zinc,121.09,76.69,46.64
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,area,86.49,3651.7,31.29,3007.25,51.91,12/13/14/16/20,kcal,324.77,205.69,125.08
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,light,103.97,3335.8,29.2,2945.63,51.86,12/13/16/20,kcal,296.68,187.9,114.26
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,area,86.49,3651.7,31.29,3007.25,51.91,12/13/14/16/20,kcal,324.77,205.69,125.08
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,light,103.97,3335.8,29.2,2945.63,51.86,12/13/16/20,kcal,296.68,187.9,114.26
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,area,87.5,3664.3,31.29,3007.25,51.91,12/13/14/16/20,kcal,325.89,206.4,125.51
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,light,104.99,3348.4,29.2,2945.63,51.86,12/13/16/20,kcal,297.8,188.61,114.69
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,area,87.5,3664.3,31.29,3007.25,51.91,12/13/14/16/20,kcal,325.89,206.4,125.51
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,light,104.99,3348.4,29.2,2945.63,51.86,12/13/16/20,kcal,297.8,188.61,114.69
 300 g per vegetable,1.75,M,1,3006,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64
 300 g per vegetable,1.75,M,1,3006,light,4.4,42.5,3.75,219.05,7.79,12/16,folate,3.78,2.39,1.46
 "300 g per vegetable, iron 10%",1.75,M,1,3006,area,3.56,47.8,3.75,219.05,7.79,12/16,folate,4.25,2.69,1.64

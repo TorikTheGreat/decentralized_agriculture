@@ -518,6 +518,78 @@ copper EFSA AI,1.55,F,1,2098,light,spinach (low light),1.466,57.0
 "EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,potato,1.128,100.0
 "EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,baby kale,3.103,600.0
 "EAT-Lancet limits fixed, iron 10%",1.55,F,4,2098,light,wheat,16.856,219.0
+"kale 54 kg/yr (companion trial, best)",1.55,F,1,2098,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best)",1.55,F,1,2098,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,1,2098,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,1,2098,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean)",1.55,F,1,2098,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean)",1.55,F,1,2098,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,1,2098,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,1,2098,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,area,soybean,16.629,120.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,area,baby kale,3.026,448.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,area,spinach (high light),1.398,77.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,area,wheat,13.223,172.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,light,baby kale,3.063,453.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,light,spinach (low light),1.843,71.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,2,2098,light,wheat,3.056,40.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,area,soybean,16.629,120.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,area,sweet potato,1.45,87.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,area,baby kale,3.631,448.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,area,spinach (high light),1.398,77.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,area,wheat,13.223,172.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,light,soybean,18.126,131.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,light,peanut (low light),28.963,66.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,light,sweet potato,1.45,87.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,light,baby kale,3.676,453.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,light,spinach (low light),1.843,71.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,2,2098,light,wheat,3.056,40.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,area,soybean,16.629,120.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,area,baby kale,3.026,448.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,area,spinach (high light),1.398,77.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,area,wheat,13.223,172.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,light,baby kale,3.063,453.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,light,spinach (low light),1.843,71.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,3,2098,light,wheat,3.056,40.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,area,soybean,16.629,120.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,area,sweet potato,1.45,87.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,area,baby kale,3.631,448.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,area,spinach (high light),1.398,77.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,area,wheat,13.223,172.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,light,soybean,18.126,131.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,light,peanut (low light),28.963,66.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,light,sweet potato,1.45,87.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,light,baby kale,3.676,453.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,light,spinach (low light),1.843,71.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,3,2098,light,wheat,3.056,40.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,area,peanut (high light),12.572,36.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,area,baby kale,3.545,524.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,light,baby kale,3.545,524.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,F,4,2098,light,wheat,20.944,272.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,area,soybean,18.126,131.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,area,peanut (high light),12.572,36.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,area,sweet potato,1.45,87.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,area,baby kale,4.254,524.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,area,wheat,24.67,321.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,light,soybean,18.126,131.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,light,peanut (low light),28.963,66.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,light,potato,0.986,87.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,light,baby kale,4.254,524.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,F,4,2098,light,wheat,20.944,272.0
 300 g per vegetable,1.55,F,1,2098,area,baby kale,1.552,300.0
 300 g per vegetable,1.55,F,1,2098,area,spinach (high light),2.008,110.0
 300 g per vegetable,1.55,F,1,2098,light,baby kale,1.552,300.0
@@ -1449,6 +1521,126 @@ copper EFSA AI,1.55,M,4,2662,light,wheat,26.574,346.0
 "EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,potato,1.128,100.0
 "EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,baby kale,3.103,600.0
 "EAT-Lancet limits fixed, iron 10%",1.55,M,4,2662,light,wheat,30.12,392.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,1,2662,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,1,2662,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,1,2662,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,1,2662,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,1,2662,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,1,2662,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,1,2662,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,1,2662,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,area,soybean,4.626,33.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,area,baby kale,3.855,570.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,area,spinach (high light),1.731,95.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,area,wheat,30.61,398.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,light,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,light,potato,1.251,111.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,light,baby kale,2.879,426.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,light,spinach (low light),6.197,240.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,2,2662,light,wheat,13.074,170.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,area,soybean,4.626,33.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,area,baby kale,3.855,570.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,area,spinach (high light),1.731,95.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,area,wheat,30.61,398.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,light,potato,1.251,111.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,light,baby kale,2.879,426.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,light,spinach (low light),6.197,240.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,2,2662,light,wheat,13.074,170.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,area,soybean,4.626,33.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,area,baby kale,4.626,570.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,area,spinach (high light),1.731,95.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,area,wheat,30.61,398.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,light,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,light,potato,1.251,111.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,light,baby kale,3.454,426.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,light,spinach (low light),6.197,240.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,2,2662,light,wheat,13.074,170.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,area,soybean,4.626,33.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,area,baby kale,4.626,570.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,area,spinach (high light),1.731,95.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,area,wheat,30.61,398.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,light,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,light,potato,1.251,111.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,light,baby kale,3.454,426.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,light,spinach (low light),6.197,240.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,2,2662,light,wheat,13.074,170.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,area,soybean,4.626,33.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,area,baby kale,3.855,570.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,area,spinach (high light),1.731,95.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,area,wheat,30.61,398.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,light,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,light,potato,1.251,111.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,light,baby kale,2.879,426.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,light,spinach (low light),6.197,240.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,3,2662,light,wheat,13.074,170.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,area,soybean,4.626,33.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,area,baby kale,3.855,570.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,area,spinach (high light),1.731,95.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,area,wheat,30.61,398.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,light,potato,1.251,111.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,light,baby kale,2.879,426.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,light,spinach (low light),6.197,240.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,3,2662,light,wheat,13.074,170.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,area,soybean,4.626,33.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,area,baby kale,4.626,570.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,area,spinach (high light),1.731,95.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,area,wheat,30.61,398.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,light,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,light,potato,1.251,111.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,light,baby kale,3.454,426.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,light,spinach (low light),6.197,240.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,3,2662,light,wheat,13.074,170.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,area,soybean,4.626,33.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,area,baby kale,4.626,570.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,area,spinach (high light),1.731,95.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,area,wheat,30.61,398.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,light,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,light,potato,1.251,111.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,light,baby kale,3.454,426.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,light,spinach (low light),6.197,240.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,3,2662,light,wheat,13.074,170.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,area,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,area,baby kale,4.498,666.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,area,wheat,31.302,407.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,light,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,light,potato,1.251,111.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,light,baby kale,4.498,666.0
+"kale 54 kg/yr (companion trial, best)",1.55,M,4,2662,light,wheat,26.574,346.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,area,baby kale,4.498,666.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,light,baby kale,4.498,666.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.55,M,4,2662,light,wheat,26.574,346.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,area,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,area,baby kale,5.398,666.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,area,wheat,31.302,407.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,light,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,light,potato,1.251,111.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,light,baby kale,5.398,666.0
+"kale 45 kg/yr (companion trial, mean)",1.55,M,4,2662,light,wheat,26.574,346.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,area,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,area,peanut (high light),15.952,46.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,area,sweet potato,1.839,111.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,area,baby kale,5.398,666.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,area,wheat,31.302,407.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,light,soybean,22.999,166.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,light,peanut (low light),36.749,83.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,light,potato,1.251,111.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,light,baby kale,5.398,666.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.55,M,4,2662,light,wheat,26.574,346.0
 300 g per vegetable,1.55,M,1,2662,area,baby kale,1.552,300.0
 300 g per vegetable,1.55,M,1,2662,area,spinach (high light),2.008,110.0
 300 g per vegetable,1.55,M,1,2662,light,baby kale,1.552,300.0
@@ -2139,6 +2331,74 @@ copper EFSA AI,1.75,F,1,2369,light,spinach (low light),0.643,25.0
 "EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,potato,1.128,100.0
 "EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,baby kale,3.103,600.0
 "EAT-Lancet limits fixed, iron 10%",1.75,F,4,2369,light,wheat,23.23,302.0
+"kale 54 kg/yr (companion trial, best)",1.75,F,1,2369,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best)",1.75,F,1,2369,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,1,2369,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,1,2369,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean)",1.75,F,1,2369,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean)",1.75,F,1,2369,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,1,2369,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,1,2369,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,area,soybean,16.835,122.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,area,baby kale,3.53,522.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,area,spinach (high light),1.273,70.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,area,wheat,10.21,133.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,light,soybean,20.468,148.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,light,peanut (low light),22.674,51.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,light,potato,0.139,12.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,light,sweet potato,1.433,86.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,2,2369,light,baby kale,4.003,592.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,area,soybean,16.835,122.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,area,sweet potato,1.637,99.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,area,baby kale,4.236,522.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,area,spinach (high light),1.273,70.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,area,wheat,10.21,133.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,light,soybean,20.468,148.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,light,peanut (low light),22.674,51.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,light,potato,0.139,12.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,light,sweet potato,1.433,86.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,2,2369,light,baby kale,4.804,592.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,area,soybean,16.835,122.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,area,baby kale,3.53,522.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,area,spinach (high light),1.273,70.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,area,wheat,10.21,133.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,light,soybean,20.468,148.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,light,peanut (low light),22.674,51.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,light,potato,0.139,12.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,light,sweet potato,1.433,86.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,3,2369,light,baby kale,4.003,592.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,area,soybean,16.835,122.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,area,sweet potato,1.637,99.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,area,baby kale,4.236,522.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,area,spinach (high light),1.273,70.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,area,wheat,10.21,133.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,light,soybean,20.468,148.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,light,peanut (low light),22.674,51.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,light,potato,0.139,12.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,light,sweet potato,1.433,86.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,3,2369,light,baby kale,4.804,592.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,area,peanut (high light),14.196,41.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,area,baby kale,4.003,592.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,light,baby kale,4.003,592.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,F,4,2369,light,wheat,23.649,308.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,area,soybean,20.468,148.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,area,peanut (high light),14.196,41.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,area,sweet potato,1.637,99.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,area,baby kale,4.804,592.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,area,wheat,27.857,362.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,light,soybean,20.468,148.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,light,peanut (low light),32.705,74.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,light,potato,1.113,99.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,light,baby kale,4.804,592.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,F,4,2369,light,wheat,23.649,308.0
 300 g per vegetable,1.75,F,1,2369,area,baby kale,1.552,300.0
 300 g per vegetable,1.75,F,1,2369,area,spinach (high light),2.008,110.0
 300 g per vegetable,1.75,F,1,2369,light,baby kale,1.552,300.0
@@ -3046,6 +3306,126 @@ copper EFSA AI,1.75,M,4,3006,light,wheat,30.008,390.0
 "all crops raw, iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
 "all crops raw, iron 10%",1.75,M,4,3006,light,baby kale,3.887,752.0
 "all crops raw, iron 10%",1.75,M,4,3006,light,wheat,30.008,390.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,1,3006,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,1,3006,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,1,3006,area,spinach (high light),3.753,206.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,1,3006,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,1,3006,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,1,3006,light,spinach (low light),5.333,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,1,3006,area,spinach (high light),3.753,206.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,1,3006,light,spinach (low light),5.333,206.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,area,soybean,5.696,41.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,area,baby kale,4.633,685.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,area,spinach (high light),1.202,66.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,area,wheat,28.822,375.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,light,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,light,potato,1.412,125.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,light,baby kale,3.32,491.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,light,spinach (low light),6.735,260.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,2,3006,light,wheat,9.305,121.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,area,soybean,5.696,41.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,area,baby kale,4.633,685.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,area,spinach (high light),1.202,66.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,area,wheat,28.822,375.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,light,potato,1.412,125.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,light,baby kale,3.32,491.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,light,spinach (low light),6.735,260.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,2,3006,light,wheat,9.305,121.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,area,soybean,5.696,41.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,area,baby kale,5.56,685.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,area,spinach (high light),1.202,66.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,area,wheat,28.822,375.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,light,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,light,potato,1.412,125.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,light,baby kale,3.984,491.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,light,spinach (low light),6.735,260.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,2,3006,light,wheat,9.305,121.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,area,soybean,5.696,41.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,area,baby kale,5.56,685.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,area,spinach (high light),1.202,66.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,area,wheat,28.822,375.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,light,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,light,potato,1.412,125.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,light,baby kale,3.984,491.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,light,spinach (low light),6.735,260.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,2,3006,light,wheat,9.305,121.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,area,soybean,5.696,41.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,area,baby kale,4.633,685.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,area,spinach (high light),1.202,66.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,area,wheat,28.822,375.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,light,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,light,potato,1.412,125.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,light,baby kale,3.32,491.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,light,spinach (low light),6.735,260.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,3,3006,light,wheat,9.305,121.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,area,soybean,5.696,41.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,area,baby kale,4.633,685.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,area,spinach (high light),1.202,66.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,area,wheat,28.822,375.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,light,potato,1.412,125.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,light,baby kale,3.32,491.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,light,spinach (low light),6.735,260.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,3,3006,light,wheat,9.305,121.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,area,soybean,5.696,41.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,area,baby kale,5.56,685.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,area,spinach (high light),1.202,66.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,area,wheat,28.822,375.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,light,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,light,potato,1.412,125.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,light,baby kale,3.984,491.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,light,spinach (low light),6.735,260.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,3,3006,light,wheat,9.305,121.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,area,soybean,5.696,41.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,area,baby kale,5.56,685.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,area,spinach (high light),1.202,66.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,area,wheat,28.822,375.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,light,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,light,potato,1.412,125.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,light,baby kale,3.984,491.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,light,spinach (low light),6.735,260.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,3,3006,light,wheat,9.305,121.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,area,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,area,baby kale,5.08,751.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,area,wheat,35.347,460.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,light,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,light,potato,1.412,125.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,light,baby kale,5.08,751.0
+"kale 54 kg/yr (companion trial, best)",1.75,M,4,3006,light,wheat,30.008,390.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,area,baby kale,5.08,751.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,light,baby kale,5.08,751.0
+"kale 54 kg/yr (companion trial, best), iron 10%",1.75,M,4,3006,light,wheat,30.008,390.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,area,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,area,baby kale,6.096,752.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,area,wheat,35.347,460.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,light,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,light,potato,1.412,125.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,light,baby kale,6.096,752.0
+"kale 45 kg/yr (companion trial, mean)",1.75,M,4,3006,light,wheat,30.008,390.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,area,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,area,peanut (high light),18.013,52.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,area,sweet potato,2.077,125.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,area,baby kale,6.096,752.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,area,wheat,35.347,460.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,light,soybean,25.971,188.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,light,peanut (low light),41.498,94.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,light,potato,1.412,125.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,light,baby kale,6.096,752.0
+"kale 45 kg/yr (companion trial, mean), iron 10%",1.75,M,4,3006,light,wheat,30.008,390.0
 300 g per vegetable,1.75,M,1,3006,area,baby kale,1.552,300.0
 300 g per vegetable,1.75,M,1,3006,area,spinach (high light),2.008,110.0
 300 g per vegetable,1.75,M,1,3006,light,baby kale,1.552,300.0
