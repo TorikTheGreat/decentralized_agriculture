@@ -289,9 +289,12 @@ def main():
                      dict(base, name="protein WHO 2007 form", sex=sex, tier=tier, pform="WHO2007"),
                      dict(base, name="calcium 950 mg (EFSA)", sex=sex, tier=tier, ca=950),
                      dict(base, name="calcium 950 mg, iron 10%", sex=sex, tier=tier, ca=950, iron="iron_10")]
-        for tier in [1, 2, 4]:
+        for tier in [1, 2, 3, 4]:
             scen += [dict(base, name="folate 50% lost", sex=sex, tier=tier, fol=0.5),
-                     dict(base, name="vitamin A 1:6/1:12", sex=sex, tier=tier, va=I.VITA_FACTORS["RE 1:6/1:12 (Annex)"])]
+                     dict(base, name="vitamin A 1:6/1:12", sex=sex, tier=tier, va=I.VITA_FACTORS["RE 1:6/1:12 (Annex)"]),
+                     dict(base, name="folate 50% lost, iron 10%", sex=sex, tier=tier, fol=0.5, iron="iron_10"),
+                     dict(base, name="vitamin A 1:6/1:12, iron 10%", sex=sex, tier=tier, iron="iron_10",
+                          va=I.VITA_FACTORS["RE 1:6/1:12 (Annex)"])]
         for tier in [3, 4]:
             for k in [2100, 2800]:
                 scen.append(dict(base, name=f"{k} kcal", sex=sex, tier=tier, kcal=k))

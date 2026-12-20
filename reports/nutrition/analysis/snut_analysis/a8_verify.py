@@ -174,6 +174,13 @@ def main():
         for n, need in requirements(r["sex"], tier, st).items():
             if sup[n] < (t - 0.0005) * need * 0.999:  # min_share is rounded to 3 decimals
                 print("COVER FAIL", r["sex"], tier, r["budget_m2"], n, round(sup[n] / need, 3), t); fails += 1
+        if tier >= 2:  # protein and digestible amino acids, as in a8 (FAO 2013 form)
+            P = PROTEIN[0 if r["sex"] == "F" else 1]
+            if sup["protein"] < (t - 0.0005) * P * 0.999:
+                print("COVER PROTEIN FAIL", r["sex"], tier, r["budget_m2"]); fails += 1
+            for a, mgpg in PATTERN.items():
+                if sup["aa"][a] < (t - 0.0005) * mgpg * P * 0.999:
+                    print("COVER AA FAIL", r["sex"], tier, r["budget_m2"], a); fails += 1
         if tier == 4:
             if sup["kcal"] < (t - 0.0005) * 2400 * 0.999:
                 print("COVER KCAL FAIL", r["sex"], tier, r["budget_m2"]); fails += 1

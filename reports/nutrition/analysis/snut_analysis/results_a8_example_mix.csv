@@ -76,6 +76,70 @@ vitamin A 1:6/1:12,F,1,2400,area,soybean,1.032,7.0
 vitamin A 1:6/1:12,F,1,2400,area,baby kale,3.103,600.0
 vitamin A 1:6/1:12,F,1,2400,light,soybean,1.032,7.0
 vitamin A 1:6/1:12,F,1,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,1,2400,area,soybean,15.777,114.0
+"folate 50% lost, iron 10%",F,1,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,1,2400,light,soybean,15.777,114.0
+"folate 50% lost, iron 10%",F,1,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,1,2400,area,soybean,1.032,7.0
+"vitamin A 1:6/1:12, iron 10%",F,1,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,1,2400,light,soybean,1.032,7.0
+"vitamin A 1:6/1:12, iron 10%",F,1,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,2,2400,area,soybean,13.572,98.0
+"folate 50% lost, iron 10%",F,2,2400,area,peanut (high light),6.304,18.0
+"folate 50% lost, iron 10%",F,2,2400,area,sweet potato,1.658,100.0
+"folate 50% lost, iron 10%",F,2,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,2,2400,area,wheat,7.097,92.0
+"folate 50% lost, iron 10%",F,2,2400,light,soybean,14.242,103.0
+"folate 50% lost, iron 10%",F,2,2400,light,peanut (low light),29.076,66.0
+"folate 50% lost, iron 10%",F,2,2400,light,sweet potato,1.658,100.0
+"folate 50% lost, iron 10%",F,2,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,soybean,13.572,98.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,peanut (high light),6.304,18.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,sweet potato,1.658,100.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,area,wheat,7.097,92.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,soybean,14.242,103.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,peanut (low light),29.076,66.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,sweet potato,1.658,100.0
+"vitamin A 1:6/1:12, iron 10%",F,2,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,3,2400,area,soybean,12.805,93.0
+"folate 50% lost, iron 10%",F,3,2400,area,peanut (high light),5.151,15.0
+"folate 50% lost, iron 10%",F,3,2400,area,sweet potato,1.658,100.0
+"folate 50% lost, iron 10%",F,3,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,3,2400,area,wheat,9.565,124.0
+"folate 50% lost, iron 10%",F,3,2400,light,soybean,19.389,140.0
+"folate 50% lost, iron 10%",F,3,2400,light,peanut (low light),21.694,49.0
+"folate 50% lost, iron 10%",F,3,2400,light,sweet potato,1.658,100.0
+"folate 50% lost, iron 10%",F,3,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,soybean,12.805,93.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,peanut (high light),5.151,15.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,sweet potato,1.658,100.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,area,wheat,9.565,124.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,soybean,19.389,140.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,peanut (low light),21.694,49.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,sweet potato,1.658,100.0
+"vitamin A 1:6/1:12, iron 10%",F,3,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,4,2400,area,soybean,20.736,150.0
+"folate 50% lost, iron 10%",F,4,2400,area,peanut (high light),14.382,41.0
+"folate 50% lost, iron 10%",F,4,2400,area,sweet potato,1.658,100.0
+"folate 50% lost, iron 10%",F,4,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,4,2400,area,wheat,28.221,367.0
+"folate 50% lost, iron 10%",F,4,2400,light,soybean,20.736,150.0
+"folate 50% lost, iron 10%",F,4,2400,light,peanut (low light),33.133,75.0
+"folate 50% lost, iron 10%",F,4,2400,light,potato,1.128,100.0
+"folate 50% lost, iron 10%",F,4,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",F,4,2400,light,wheat,23.959,312.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,soybean,20.736,150.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,peanut (high light),14.382,41.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,sweet potato,1.658,100.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,area,wheat,28.221,367.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,soybean,20.736,150.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,peanut (low light),33.133,75.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,potato,1.128,100.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",F,4,2400,light,wheat,23.959,312.0
 base,M,1,2400,area,soybean,1.032,7.0
 base,M,1,2400,area,baby kale,3.103,600.0
 base,M,1,2400,light,soybean,1.032,7.0
@@ -294,6 +358,14 @@ vitamin A 1:6/1:12,M,1,2400,area,soybean,1.032,7.0
 vitamin A 1:6/1:12,M,1,2400,area,baby kale,3.103,600.0
 vitamin A 1:6/1:12,M,1,2400,light,soybean,1.032,7.0
 vitamin A 1:6/1:12,M,1,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,1,2400,area,soybean,15.777,114.0
+"folate 50% lost, iron 10%",M,1,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,1,2400,light,soybean,15.777,114.0
+"folate 50% lost, iron 10%",M,1,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,1,2400,area,soybean,1.032,7.0
+"vitamin A 1:6/1:12, iron 10%",M,1,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,1,2400,light,soybean,1.032,7.0
+"vitamin A 1:6/1:12, iron 10%",M,1,2400,light,baby kale,3.103,600.0
 folate 50% lost,M,2,2400,area,soybean,9.034,65.0
 folate 50% lost,M,2,2400,area,peanut (high light),11.063,32.0
 folate 50% lost,M,2,2400,area,baby kale,3.103,600.0
@@ -312,6 +384,60 @@ vitamin A 1:6/1:12,M,2,2400,light,peanut (low light),20.087,45.0
 vitamin A 1:6/1:12,M,2,2400,light,potato,1.128,100.0
 vitamin A 1:6/1:12,M,2,2400,light,baby kale,3.103,600.0
 vitamin A 1:6/1:12,M,2,2400,light,wheat,7.366,96.0
+"folate 50% lost, iron 10%",M,2,2400,area,soybean,9.034,65.0
+"folate 50% lost, iron 10%",M,2,2400,area,peanut (high light),11.063,32.0
+"folate 50% lost, iron 10%",M,2,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,2,2400,area,wheat,21.538,280.0
+"folate 50% lost, iron 10%",M,2,2400,light,soybean,20.736,150.0
+"folate 50% lost, iron 10%",M,2,2400,light,peanut (low light),20.087,45.0
+"folate 50% lost, iron 10%",M,2,2400,light,potato,1.128,100.0
+"folate 50% lost, iron 10%",M,2,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,2,2400,light,wheat,7.366,96.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,soybean,4.396,32.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,peanut (high light),9.397,27.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,area,wheat,26.754,348.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,soybean,20.736,150.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,peanut (low light),20.087,45.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,potato,1.128,100.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,2,2400,light,wheat,7.366,96.0
+folate 50% lost,M,3,2400,area,soybean,9.034,65.0
+folate 50% lost,M,3,2400,area,peanut (high light),11.063,32.0
+folate 50% lost,M,3,2400,area,baby kale,3.103,600.0
+folate 50% lost,M,3,2400,area,wheat,21.538,280.0
+folate 50% lost,M,3,2400,light,soybean,20.736,150.0
+folate 50% lost,M,3,2400,light,peanut (low light),20.087,45.0
+folate 50% lost,M,3,2400,light,potato,1.128,100.0
+folate 50% lost,M,3,2400,light,baby kale,3.103,600.0
+folate 50% lost,M,3,2400,light,wheat,7.366,96.0
+vitamin A 1:6/1:12,M,3,2400,area,soybean,5.05,37.0
+vitamin A 1:6/1:12,M,3,2400,area,peanut (high light),9.632,28.0
+vitamin A 1:6/1:12,M,3,2400,area,baby kale,3.103,600.0
+vitamin A 1:6/1:12,M,3,2400,area,wheat,26.018,338.0
+vitamin A 1:6/1:12,M,3,2400,light,soybean,20.736,150.0
+vitamin A 1:6/1:12,M,3,2400,light,peanut (low light),20.087,45.0
+vitamin A 1:6/1:12,M,3,2400,light,potato,1.128,100.0
+vitamin A 1:6/1:12,M,3,2400,light,baby kale,3.103,600.0
+vitamin A 1:6/1:12,M,3,2400,light,wheat,7.366,96.0
+"folate 50% lost, iron 10%",M,3,2400,area,soybean,9.034,65.0
+"folate 50% lost, iron 10%",M,3,2400,area,peanut (high light),11.063,32.0
+"folate 50% lost, iron 10%",M,3,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,3,2400,area,wheat,21.538,280.0
+"folate 50% lost, iron 10%",M,3,2400,light,soybean,20.736,150.0
+"folate 50% lost, iron 10%",M,3,2400,light,peanut (low light),20.087,45.0
+"folate 50% lost, iron 10%",M,3,2400,light,potato,1.128,100.0
+"folate 50% lost, iron 10%",M,3,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,3,2400,light,wheat,7.366,96.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,soybean,4.396,32.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,peanut (high light),9.397,27.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,area,wheat,26.754,348.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,soybean,20.736,150.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,peanut (low light),20.087,45.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,potato,1.128,100.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,3,2400,light,wheat,7.366,96.0
 folate 50% lost,M,4,2400,area,soybean,20.736,150.0
 folate 50% lost,M,4,2400,area,peanut (high light),14.382,41.0
 folate 50% lost,M,4,2400,area,sweet potato,1.658,100.0
@@ -332,6 +458,26 @@ vitamin A 1:6/1:12,M,4,2400,light,peanut (low light),33.133,75.0
 vitamin A 1:6/1:12,M,4,2400,light,potato,1.128,100.0
 vitamin A 1:6/1:12,M,4,2400,light,baby kale,3.103,600.0
 vitamin A 1:6/1:12,M,4,2400,light,wheat,23.959,312.0
+"folate 50% lost, iron 10%",M,4,2400,area,soybean,20.736,150.0
+"folate 50% lost, iron 10%",M,4,2400,area,peanut (high light),14.382,41.0
+"folate 50% lost, iron 10%",M,4,2400,area,sweet potato,1.658,100.0
+"folate 50% lost, iron 10%",M,4,2400,area,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,4,2400,area,wheat,28.221,367.0
+"folate 50% lost, iron 10%",M,4,2400,light,soybean,20.736,150.0
+"folate 50% lost, iron 10%",M,4,2400,light,peanut (low light),33.133,75.0
+"folate 50% lost, iron 10%",M,4,2400,light,potato,1.128,100.0
+"folate 50% lost, iron 10%",M,4,2400,light,baby kale,3.103,600.0
+"folate 50% lost, iron 10%",M,4,2400,light,wheat,23.959,312.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,soybean,20.736,150.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,peanut (high light),14.382,41.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,sweet potato,1.658,100.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,area,wheat,28.221,367.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,soybean,20.736,150.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,peanut (low light),33.133,75.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,potato,1.128,100.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,baby kale,3.103,600.0
+"vitamin A 1:6/1:12, iron 10%",M,4,2400,light,wheat,23.959,312.0
 2100 kcal,M,3,2100,area,soybean,6.228,45.0
 2100 kcal,M,3,2100,area,peanut (high light),10.056,29.0
 2100 kcal,M,3,2100,area,baby kale,3.103,600.0

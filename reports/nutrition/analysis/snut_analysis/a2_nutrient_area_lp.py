@@ -184,7 +184,8 @@ def main():
         p = usda_profile(con, desc_exact=desc)
         for n in NID:
             tot[n] = tot.get(n, 0.0) + kg * p[n]
-        tot["vitA_RE"] = tot.get("vitA_RE", 0.0) + kg * vitA_RE(p, I.VITA_FACTORS[base_A])
+        # Baldi contrast uses the report's vitamin A base case, 1:14/1:28 (faowho2004vitmin p.26), decided 2026-12-06
+        tot["vitA_RE"] = tot.get("vitA_RE", 0.0) + kg * vitA_RE(p, I.VITA_FACTORS["1:14/1:28 (p.26)"])
     kg_total = sum(k for _, _, k, _ in I.BALDI_PLOT)
     rows = []
     for sex in ["F", "M"]:
