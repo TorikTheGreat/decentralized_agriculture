@@ -72,7 +72,7 @@ RNI = {"vitA": (500, 600), "vitE": (7.5, 10.0), "vitK": (55, 65), "vitC": (45, 4
 IRON = {5: (58.8, 27.4), 10: (29.4, 13.7)}
 ZINC = {"low": (9.8, 14.0), "moderate": (4.9, 7.0)}
 PROTEIN = (0.83 * 58.5, 0.83 * 68.1)          # g/d, EFSA PRI x reference weights
-# FAO/WHO zinc, magnesium, vitamin K are set for 55 / 65 kg; SN8 sensitivity scales them to 58.5 / 68.1 kg
+# FAO/WHO zinc, magnesium, vitamin K are set for 55 / 65 kg; base case scales them to 58.5 / 68.1 kg (SN8-D2)
 WSCALE = (58.5 / 55.0, 68.1 / 65.0)
 PATTERN = dict(His=16, Ile=30, Leu=61, Lys=48, SAA=23, AAA=41, Thr=25, Trp=6.6, Val=40)  # mg/g protein
 TIER1 = ["vitC", "vitA", "vitK", "folate"]
@@ -114,7 +114,7 @@ def settings(scen):
                 limits=("none" if scen == "no intake limits" else "fixed" if "limits fixed" in scen else "scaled"),
                 cap=300 if scen.startswith("300 g per vegetable") else 150 if scen.startswith("150 g per vegetable") else None,
                 fem_eq=scen.startswith("woman's iron-rich food limits as man's"),
-                ws=scen.startswith("zinc, magnesium, vitamin K scaled to body weight"))
+                ws=not scen.startswith("zinc, magnesium, vitamin K unscaled"))
 
 
 def supply(c, g, st, rt):

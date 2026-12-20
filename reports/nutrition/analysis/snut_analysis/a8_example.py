@@ -55,8 +55,8 @@ FAT_MIN_PCT = {"F": 0.20, "M": 0.15}  # fao2010fats p.14: 20 %E women of reprodu
 KCAL_PER_G_FAT = 9.0
 # FAO/WHO set zinc, magnesium and vitamin K per kg of body weight for 55 kg (women) and 65 kg (men)
 # (faowho2004vitmin Table 12.4 p.240 zinc; Table 11.2 magnesium; vitamin K 1 ug/kg); the reference
-# weights used for energy and protein are 58.5 / 68.1 kg (efsa2017drv). Sensitivity (SN8): scale the
-# three values to the reference weights.
+# weights used for energy and protein are 58.5 / 68.1 kg (efsa2017drv). Base case (decided 2026-12-20, SN8-D2):
+# the three values are scaled to the reference weights; the unscaled FAO/WHO values are an alternative.
 FAO_WEIGHT = {"F": 55.0, "M": 65.0}
 WEIGHT_SCALED = ("zinc", "magnesium", "vitK")
 
@@ -265,7 +265,7 @@ _RT = None
 
 
 def rows_for(crops, sex, tier, kcal, iron, zinc, vitA, protein_form="FAO2013", unlisted=None, calcium=None,
-             folate_factor=1.0, cooking="base", copper=None, weight_scale=False):
+             folate_factor=1.0, cooking="base", copper=None, weight_scale=True):
     """Return (names, supply matrix per m2 per year, requirement per year).
     protein_form "FAO2013": total protein >= R and digestible AA_j >= pattern_j R (DIAAS rule);
     "WHO2007": digestible protein >= R and digestible AA_j >= pattern_j R (PD-CAAS rule:
@@ -422,7 +422,7 @@ def main():
               f"  water {c['water']:.0f}%  AA missing: {c['aa_missing'] or '-'}")
 
     base = dict(cook="base", cu=None, iron="iron_5", zinc="zinc_low", limits=BASE_LIMITS, pform="FAO2013", unl=None, ca=None,
-                fol=1.0, va=vitA, ws=False)
+                fol=1.0, va=vitA, ws=True)
     scen = []
     for pal in I.PAL:
      for sex in ["F", "M"]:
@@ -454,8 +454,8 @@ def main():
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="EAT-Lancet limits fixed", sex=sex, tier=tier, limits="EAT-Lancet fixed (not scaled)"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="copper EFSA AI", sex=sex, tier=tier, cu=COPPER_EFSA),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="copper EFSA AI, iron 10%", sex=sex, tier=tier, cu=COPPER_EFSA, iron="iron_10"),
-                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc, magnesium, vitamin K scaled to body weight", sex=sex, tier=tier, ws=True),
-                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc, magnesium, vitamin K scaled to body weight, iron 10%", sex=sex, tier=tier, ws=True, iron="iron_10"),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc, magnesium, vitamin K unscaled (55/65 kg)", sex=sex, tier=tier, ws=False),
+                      dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="zinc, magnesium, vitamin K unscaled (55/65 kg), iron 10%", sex=sex, tier=tier, ws=False, iron="iron_10"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="all crops raw, iron 10%", sex=sex, tier=tier, cook="raw", iron="iron_10"),
                       dict(base, pal=pal, kcal=I.kcal_for(sex, pal), name="EAT-Lancet limits fixed, iron 10%", sex=sex, tier=tier, limits="EAT-Lancet fixed (not scaled)", iron="iron_10")]
          for tier in [1, 2, 3, 4]:
